@@ -9,3 +9,4 @@
 > * https://jjj.bio.vu.nl/models/bachmann2/
 * google search
 > * "bachmann et al sbml model"
+> * "bachmann model jak stat simulation"
