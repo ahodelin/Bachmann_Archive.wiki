@@ -30,3 +30,11 @@
 - ***[3 SBGN-Standards für grafische Repräsentation](https://github.com/ahodelin/Bachmann_Archive/wiki/3SBGN_Standard)***
 - ***[Tool für das Zeichnen der SBGN-Map](https://github.com/ahodelin/Bachmann_Archive/wiki/Tool_Zeichnen)***
 - ***[SBGN-Map Zeichnen & Orientierung an den 10 simple Rules](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Zeichen)***
+
+**[Gruppe 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
+
+- ***[Experimente im Paper](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)***
+- ***[Experimente Reproduzieren? Ja/Nein](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente_Reprod)***
+- ***[SBML -> SED-ML](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)***
+- ***[SED-ML Testen](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)***
+- ***[Integration COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)***
