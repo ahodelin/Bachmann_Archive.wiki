@@ -1,0 +1,5 @@
+# Gruppe 1
+
+Die Aufgaben der Gruppe 1 sind die Sichtung vorhandener Materialien, Analysis der Komposition des COMBINE Archives, die Bereitstellung der Dokumentationstemplate und Prüfung der Zwischenergebnisse.
+
+Um diese Ziele zu Erreichen sollte man recherchieren welche Quellen für das Bachmann-Modell existieren bereits, zusammen mit SBML und extra Dateiformate,  die Überprüfung der Reproduzibarkeit des Model und die Software-Tools, die benutz wurden. Es ist auch ein Bestandteil der Aufgaben der Gruppe die Einrichtung dieses GitHub Repository und analysieren wie ein Fully Featured COMBINE Archive gebaut ist. Noch dazu sollte man in diese Gruppe die Kommunikationskanäle festzustellen, die Entwicklung eines groben Zeiplans, Bereistellung eines Template für die Dokumentation und die regelmäßige Prüfung der Zwischenergebnisse. Am Emde sollte man eine Tesversion eines COMBINE Archive erzeugen.
