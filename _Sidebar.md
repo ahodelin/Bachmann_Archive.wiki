@@ -23,3 +23,10 @@
 - ***[Metadaten](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2)*** 
 - ***[Verbesserung der semantischen Annotation (Annotationswerkzeug?)](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)***
 - ***[Finalisierung SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)***
+
+**[Gruppe 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3)**
+
+- ***[SBGN-Maps für das Bachmann-Modell](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Maps)***
+- ***[3 SBGN-Standards für grafische Repräsentation](https://github.com/ahodelin/Bachmann_Archive/wiki/3SBGN_Standard)***
+- ***[Tool für das Zeichnen der SBGN-Map](https://github.com/ahodelin/Bachmann_Archive/wiki/Tool_Zeichnen)***
+- ***[SBGN-Map Zeichnen & Orientierung an den 10 simple Rules](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Zeichen)***
