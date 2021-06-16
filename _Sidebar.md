@@ -13,3 +13,13 @@
 - ***[Bereitstellung eines Templates für die Dokumentation](https://github.com/ahodelin/Bachmann_Archive/wiki/Templates)***
 - ***[Prüfung der Zwischenergebnisse](https://github.com/ahodelin/Bachmann_Archive/wiki/Pr_Zwerg)***
 - ***[COMBINE Archivs (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)***
+
+**[Gruppe 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
+
+- ***[SBML-Modelle](https://github.com/ahodelin/Bachmann_Archive/wiki/SBML_Model)***
+- ***[Unterscheid zwieschen Modelle (Versionierungstool?)](https://github.com/ahodelin/Bachmann_Archive/wiki/SBML_Model)***
+- ***["beste" Version?](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version)*** 
+- ***[Womit lässt sie sich simulieren?](https://github.com/ahodelin/Bachmann_Archive/wiki/Simulation_G2)*** 
+- ***[Metadaten](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2)*** 
+- ***[Verbesserung der semantischen Annotation (Annotationswerkzeug?)](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)***
+- ***[Finalisierung SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)***
