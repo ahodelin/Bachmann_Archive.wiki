@@ -8,8 +8,8 @@
 ### Synopsis of the work results
 
 1. Method description 
-1.1 Tools used
-1.2 Used environment
+  1.1 Tools used
+  1.2 Used environment
 
 2. Procedure description
 2.1 Metadata definition / inclusion
