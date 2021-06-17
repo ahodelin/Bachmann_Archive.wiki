@@ -11,7 +11,7 @@ The publication of the Bachmann model contains a processual diagram of the model
 
 
 ## References
-**[1]** Schölzel, C., Blesius, V., Ernst, G. _et al._ Characteristics of mathematical modeling languages that facilitate model reuse in systems biology: a software engineering perspective. npj _Syst Biol Appl_ **7**, 27 (2021). [https://doi.org/10.1038/s41540-021-00182-w](https://doi.org/10.1038/s41540-021-00182-w)
+**[1]** Schölzel, C., Blesius, V., Ernst, G. _et al._ Characteristics of mathematical modeling languages that facilitate model reuse in systems biology: a software engineering perspective. _npj Syst Biol Appl_ **7**, 27 (2021). [https://doi.org/10.1038/s41540-021-00182-w](https://doi.org/10.1038/s41540-021-00182-w)
 
 **[2]** Novère, N., Hucka, M., Mi, H. _et al._ The Systems Biology Graphical Notation. _Nat Biotechnol_ **27**, 735–741 (2009). [https://doi.org/10.1038/nbt.1558](https://doi.org/10.1038/nbt.1558)
 
