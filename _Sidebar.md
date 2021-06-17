@@ -1,5 +1,5 @@
 **[Home](https://github.com/ahodelin/Bachmann_Archive/wiki)**
-
+***
 **[Gruppe 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1)**
 
 - ***[Quellen für das Bachmann-Modell](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)***
@@ -13,7 +13,7 @@
 - ***[Bereitstellung eines Templates für die Dokumentation](https://github.com/ahodelin/Bachmann_Archive/wiki/Templates)***
 - ***[Prüfung der Zwischenergebnisse](https://github.com/ahodelin/Bachmann_Archive/wiki/Pr_Zwerg)***
 - ***[COMBINE Archivs (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)***
-
+***
 **[Gruppe 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
 
 - ***[SBML-Modelle](https://github.com/ahodelin/Bachmann_Archive/wiki/SBML_Model)***
@@ -23,14 +23,14 @@
 - ***[Metadaten](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2)*** 
 - ***[Verbesserung der semantischen Annotation (Annotationswerkzeug?)](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)***
 - ***[Finalisierung SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)***
-
+***
 **[Gruppe 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3)**
 
 - ***[SBGN-Maps für das Bachmann-Modell](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Maps)***
 - ***[3 SBGN-Standards für grafische Repräsentation](https://github.com/ahodelin/Bachmann_Archive/wiki/3SBGN_Standard)***
 - ***[Tool für das Zeichnen der SBGN-Map](https://github.com/ahodelin/Bachmann_Archive/wiki/Tool_Zeichnen)***
 - ***[SBGN-Map Zeichnen & Orientierung an den 10 simple Rules](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Zeichen)***
-
+***
 **[Gruppe 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
 
 - ***[Experimente im Paper](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)***
