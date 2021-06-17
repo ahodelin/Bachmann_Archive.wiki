@@ -2,9 +2,6 @@
 
 **[Administative-Overview](https://github.com/ahodelin/Bachmann_Archive/wiki/Administative-Overview)**
 
-**[Communication-Channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Communication-Channels)**
-
-
 **[Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1)**
 
 - ***[Source of Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)***
@@ -12,11 +9,11 @@
   - ***[Reproducibility](https://github.com/ahodelin/Bachmann_Archive/wiki/Reproduzierbarkeit)***
 - ***[Software tools for simulation](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation)***
 - ***[How to build a Fully Featured COMBINE Archive?](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)***
-- ***[Communication channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Comm_Chann)***
+- ***[Communication channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Communication-Channels)***
 - ***[Schedule (draft)](https://github.com/ahodelin/Bachmann_Archive/wiki/Zeitplan_Ent)***
 - ***[Provision of a template for documentation](https://github.com/ahodelin/Bachmann_Archive/wiki/Templates)***
 - ***[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Pr_Zwerg)***
-- ***[COMBINE Archivs (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)***
+- ***[COMBINE Archive (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)***
 ***
 **[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
 
