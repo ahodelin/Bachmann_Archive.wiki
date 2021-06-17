@@ -1,7 +1,7 @@
 ## Background
 
 Figurative representation of data is a key factor to the rapid perception of information from it. This is reflected by a growing number of not only textual but visual abstracts of scientific publications. For mathematical models in systems biology, a graphical representation of the model is even a necessary condition for the understandability of the model, as argued by Schölzel _et al._ ([[1]](https://doi.org/10.1038/s41540-021-00182-w)). The provision of the graphical representation of a model in a standardized, unambiguous form fosters the reusability and exchangeability of the model.
-The publication of the Bachmann model contains a processual diagram of the model, which not uses a standard graphical notation (see below). Therefore, we provide a Systems Biology Graphical Notation (SBGN) ([[2]](https://doi.org/10.1038/nbt.1558)) map within the COMBINE archive.
+The publication of the Bachmann model contains a processual diagram of the model, which not uses a standard graphical notation (see below). We were not able to find any stardidizad graphical representation of the model in a model repository. Therefore, we provide a Systems Biology Graphical Notation (SBGN) ([[2]](https://doi.org/10.1038/nbt.1558)) map within the COMBINE archive.
 
 ### Figure 2 from Bachmann _et al._ 2011 ([[3]](https://doi.org/10.1038/msb.2011.50))
 ![](https://raw.githubusercontent.com/ahodelin/Bachmann_Archive/gruppe3_sbgn/model/sbgn/msb201150-fig-0002-m.jpg?raw=true)
