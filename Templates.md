@@ -8,7 +8,7 @@
 ### Synopsis of the work results
 
 1. Method description 
-  1.1 Tools used
+⋅⋅1.1 Tools used
   1.2 Used environment
 
 2. Procedure description
