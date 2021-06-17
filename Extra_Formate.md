@@ -1,11 +1,11 @@
-# SBML und Extra Dateien
+# SBML and Extra Files
 
 - JWS Online
-  - [bachmann.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/bachmann.xml): SBML Datei des Models in [JWS Online](https://jjj.mib.ac.uk/models/bachmann/sbml/?download=1)
+  - [bachmann.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/bachmann.xml): SBML of the model on [JWS Online](https://jjj.mib.ac.uk/models/bachmann/sbml/?download=1)
 
 - BioModels (Bachmann2011_JAK2-STAT5_FeedbackControl)
-  - [BIOMD0000000347_url.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347_url.xml): SBML Datei des Models in [BioModels](https://www.ebi.ac.uk/biomodels/BIOMD0000000347#Files)
-  - [BIOMD0000000347-20210616-000251.omex](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347-20210616-000251.omex): COMBINE Archive des Model
+  - [BIOMD0000000347_url.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347_url.xml): SBML file of the model on [BioModels](https://www.ebi.ac.uk/biomodels/BIOMD0000000347#Files)
+  - [BIOMD0000000347-20210616-000251.omex](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347-20210616-000251.omex): COMBINE Archive of the model
   - [BIOMD0000000347.xpp](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.xpp)
   - [BIOMD0000000347.pdf](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.pdf)
   - [BIOMD0000000347-biopax3.owl](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347-biopax3.owl)
