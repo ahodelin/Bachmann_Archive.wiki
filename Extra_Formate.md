@@ -17,4 +17,7 @@
   - [BIOMD0000000347.svg](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.svg)
   
 - BioModels (Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range)
- - []
+  - [Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)
+  - [Bachmann2011.cps](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.cps)
+  - [Bachmann2011.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.sedml)
+  - [BIOMD0000000861-20210617-080121.omex](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000861-20210617-080121.omex): COMBINE Archive
