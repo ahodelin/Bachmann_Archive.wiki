@@ -7,7 +7,7 @@
   - ***[Reproducibility](https://github.com/ahodelin/Bachmann_Archive/wiki/Reproduzierbarkeit)***
 - ***[Software tools for simulation](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation)***
 - ***[How to build a Fully Featured COMBINE Archive?](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)***
-- ***[Communication channels](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)***
+- ***[Communication channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Comm_Chann)***
 - ***[Schedule (draft)](https://github.com/ahodelin/Bachmann_Archive/wiki/Zeitplan_Ent)***
 - ***[Provision of a template for documentation](https://github.com/ahodelin/Bachmann_Archive/wiki/Templates)***
 - ***[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Pr_Zwerg)***
