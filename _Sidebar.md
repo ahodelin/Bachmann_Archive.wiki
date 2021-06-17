@@ -6,7 +6,6 @@
   - ***[SBML und Extra Formate](https://github.com/ahodelin/Bachmann_Archive/wiki/Extra_Formate)***
   - ***[Reproduzierbarkeit](https://github.com/ahodelin/Bachmann_Archive/wiki/Reproduzierbarkeit)***
 - ***[Software-Tools für Simulation](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation)***
-- ***[Einrichtung GitHub](https://github.com/ahodelin/Bachmann_Archive/wiki/Einri_GitHub)***
 - ***[Wie baut man ein Fully Featured COMBINE Archive?](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)***
 - ***[Kommunikationskanäle](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)***
 - ***[Zeitplans (Entwurf)](https://github.com/ahodelin/Bachmann_Archive/wiki/Zeitplan_Ent)***
