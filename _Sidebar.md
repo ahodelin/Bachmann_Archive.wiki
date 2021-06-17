@@ -1,6 +1,8 @@
 **[Home](https://github.com/ahodelin/Bachmann_Archive/wiki)**
 
 **[Administative-Overview](https://github.com/ahodelin/Bachmann_Archive/wiki/Administative-Overview)**
+**[Communication-Channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Communication-Channels)**
+
 
 **[Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1)**
 
