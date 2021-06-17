@@ -1,7 +1,7 @@
-## Struktur von COMBINE-Archive
+## Structure of COMBINE-Archive
 
-Die Dateien in für die Darstellung sind in Ordner organisiert.
-- documentation: Dateien für die Beschreibung des Modells, Eingenschaften und die Papers von Bachmann *et. al* und M. Scharm and D. Waltemath.
-- model: Diese Dateien beschreiben und kodieren das biologische System.
-- experiment: In diesem Ordner sind die Dateien für die Durchführung der Experimente.
-- result: Hier sin die Ergebnisse der Experimente
+The files are organized into folders as follows:
+- *documentation*: files describing the model and its characteristics, e.g. the original publication by Bachmann *et al.*.
+- *model*: files describing and encoding the biological system, e.g. the model in SBML format or graphic representations.
+- *experiment*: files describing and encoding the experimental setup, e.g. SED-ML simulation descriptions.
+- *result*: files obtained from running *in silico* experiments, including plots and tables.
