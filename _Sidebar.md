@@ -33,7 +33,7 @@
 **[Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
 
 - ***[Experiments in paper](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)***
-- ***[Experiments reproduce? Ja/Nein](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente_Reprod)***
+- ***[Experiments reproduce? Yes/No](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente_Reprod)***
 - ***[SBML -> SED-ML](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)***
 - ***[SED-ML test](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)***
 - ***[Integration COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)***
