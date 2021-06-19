@@ -17,7 +17,7 @@
 ***
 **[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
 
-- ***[SBML Model](https://github.com/ahodelin/Bachmann_Archive/wiki/SBML_Model)***
+- ***[Finding SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)***
 - ***[Difference between models (version tool?)](https://github.com/ahodelin/Bachmann_Archive/wiki/SBML_Model)***
 - ***["best" Version?](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version)*** 
 - ***[What can we use to simulate?](https://github.com/ahodelin/Bachmann_Archive/wiki/Simulation_G2)*** 
