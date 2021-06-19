@@ -2,7 +2,9 @@
 After retrieving the different .xml-files we aimed to crosscheck its contents. We therefore use the open source software [Notepad ++, V8.1](https://notepad-plus-plus.org/), which can be [downloaded here](https://notepad-plus-plus.org/downloads/v8.1/).
 
 ## pimping the software tool
-The software is a free (as in “free speech” and also as in “free beer”:beer:) source code editor and Notepad replacement that supports several languages. Running in the MS Windows environment, its use is governed by GNU General Public License. What you might want to additionally install is a plugin called "***compare***". Simply navigate to 'plugins' --> 'plugins admin' and search for 'compare'. After installing the plugin and opening two of the -xml-files you will be able to check out the differences between both files.
+The software is a free (as in “free speech” and also as in “free beer”:beer:) source code editor and Notepad replacement that supports several languages. Running in the MS Windows environment, its use is governed by GNU General Public License. What you might want to additionally install is a plugin called "***compare***". 
+
+Simply navigate to 'plugins' --> 'plugins admin' and search for 'compare'. After installing the plugin and opening two of the -xml-files you will be able to check out the differences between both files.
 
 ## compare
 Having both .xml-files open in the comparison view we are now able to start a first comparison.
@@ -11,7 +13,10 @@ Having both .xml-files open in the comparison view we are now able to start a fi
 * 1968 lines, length 77.493
 2. `bachmann2011.xml`:
 * 3686 lines, length 156.362
+
 Ok, there might be a slight difference between the content, friendo! Yes, man, there is! The bachmann2011.xml contains a lot of additional 'Copasi'-information. Although we were not able to decipher all of the additional / missing Information there is metainformation in addition to the core-model information. E.g. there are Meta-IDs provides for Species in the `BIOMD0000000347_url.xml`, that we could not find in `bachmann2011.xml` where as obseravtions for `stoichomertry` could not be made in the `BIOMD0000000347_url.xml`.
+
+
 
 ## just for fun
 Attempt to compare files with [web-API of bives](http://bives.bio.informatik.uni-rostock.de/)
