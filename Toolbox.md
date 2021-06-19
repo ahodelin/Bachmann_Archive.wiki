@@ -1,1 +1,2 @@
-* [Notepad ++, V8.1](https://notepad-plus-plus.org/), which can be [downloaded here](https://notepad-plus-plus.org/downloads/v8.1/)
+* [Notepad ++, V8.1](https://notepad-plus-plus.org/), free source code editor and Notepad replacement that supports several languages, [downloaded here](https://notepad-plus-plus.org/downloads/v8.1/)
+* [COPASI, V4.33.246](http://copasi.org/): Biochemical System Simulator, [downloaded here](http://copasi.org/Download/)
