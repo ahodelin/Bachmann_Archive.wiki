@@ -3,6 +3,9 @@ This public repository is the collaborative work of the participants of the modu
 
 Our goal is to provide the [**Bachmann Model**](https://www.embopress.org/doi/epdf/10.1038/msb.2011.50), a showcase biomodel, as a fully-featured [COMBINE archive](https://combinearchive.org/index/), a standardized container for data files related to biological simulation studies described by Scharm & Waltemath in [A fully featured COMBINE archive of a simulation study on syncytial mitotic cycles in Drosophila embryos](https://doi.org/10.12688/f1000research.9379.1).
 
+![image](https://user-images.githubusercontent.com/77018941/122654468-fcdc9900-d14b-11eb-84fe-b7e9df952b36.png)
+
+
 We use this Wiki for the data management, documentation and easy understanding of the Bachmann Model as a Fully Featured COMBINE Archive.
 
 We need a teamwork to build the Bachmann Model as a Fully Featured COMBINE Archive. The teams of two or three members have different functions.
