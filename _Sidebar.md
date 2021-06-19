@@ -19,7 +19,7 @@
 
 - ***[Finding of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)***
 - ***[Comparison of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Comparison-of-SMBL-models)***
-- ***["best" Version?](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version)*** 
+- ***[The chosen one](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version)*** 
 - ***[What can we use to simulate?](https://github.com/ahodelin/Bachmann_Archive/wiki/Simulation_G2)*** 
 - ***[Metadata](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2)*** 
 - ***[Improvement of semantic annotation (Annotation tools?)](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)***
