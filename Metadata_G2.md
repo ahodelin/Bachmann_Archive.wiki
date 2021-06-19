@@ -1,16 +1,15 @@
 ## collection of metadata discovered in .sbml- and .cps-files
 
-* Link to Original Paper
+* 
 * proper citation in Metadata
 * Copasi-TAgs
-* SBO-TErms
 * annotations by author of file
 * [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) which stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
 
 Besinde the annotations decribing the parameters of the model itself we found several meta-annotations e.g.
   * Pubmed-Identifier: `<rdf:Description>
         <CopasiMT:isDescribedBy rdf:resource="urn:miriam:pubmed:21772264"/>
-   </rdf:Description>`
+   </rdf:Description>` as link to original paper
   * vCards: `<rdf:Description>
         <vCard:EMAIL>johannes.p.meyer@gmail.com</vCard:EMAIL>
         <vCard:N>
@@ -27,3 +26,4 @@ Besinde the annotations decribing the parameters of the model itself we found se
       </rdf:Description>`
   * Taxonomies, e.g. `taxonomy:10090` describing `Mus musculus(house mouse), species, rodents`
   * [SBO](https://www.ebi.ac.uk/sbo/main/SBO:0000330)-terms, e.g. `SBO:0000330` describing `dephosphorylation`
+  * [DCMI](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/W3CDTF/) terms, e.g. `dcterms:W3CDTF` describing the set of dates and times constructed according to the W3C Date and Time Formats Specification.
