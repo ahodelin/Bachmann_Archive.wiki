@@ -11,7 +11,7 @@ Having both .xml-files open in the comparison view we are now able to start a fi
 * 1968 lines, length 77.493
 2. `bachmann2011.xml`:
 * 3686 lines, length 156.362
-Ok, there might be a slight difference between the content, friendo! Yes, man, there is! The bachmann2011.xml contains a lot of additional 'Copasi'-information. Although we were not able to decipher all of the additional / missing Information there is metainformation in addition to the core-model information. E.g. there are Meta-IDs provides for Species in the `BIOMD0000000347_url.xml, that we could not find in `bachmann2011.xml where as obseravtions for `stoichomertry` could not be made in the `BIOMD0000000347_url.xml`.
+Ok, there might be a slight difference between the content, friendo! Yes, man, there is! The bachmann2011.xml contains a lot of additional 'Copasi'-information. Although we were not able to decipher all of the additional / missing Information there is metainformation in addition to the core-model information. E.g. there are Meta-IDs provides for Species in the `BIOMD0000000347_url.xml`, that we could not find in `bachmann2011.xml` where as obseravtions for `stoichomertry` could not be made in the `BIOMD0000000347_url.xml`.
 
 ## just for fun
 Attempt to compare files with [web-API of bives](http://bives.bio.informatik.uni-rostock.de/)
