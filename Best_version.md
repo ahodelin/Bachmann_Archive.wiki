@@ -4,7 +4,7 @@ Weighting up the subliminal wish of [group 4](https://github.com/ahodelin/Bachma
 
 The main reasons can be merged as follows:
 
-The `bachmann2011.xml` [BIOMD0000000861](https://www.ebi.ac.uk/biomodels/BIOMD0000000861) 
+The `bachmann2011.xml` ([BIOMD0000000861](https://www.ebi.ac.uk/biomodels/BIOMD0000000861))
 * is already linked to [SED-ML](https://en.wikipedia.org/wiki/SED-ML)-file
 * contains metadata for copasi
 * easy to run with copasi
