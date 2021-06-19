@@ -1,24 +1,21 @@
 # Model Collection
 ## search
-To Check for available [SBML](https://de.wikipedia.org/wiki/Systems_Biology_Markup_Language)-Versions of the [Bachmann model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772111/) we conducted a literature review and search engine quests using 
+To check for available [SBML](https://de.wikipedia.org/wiki/Systems_Biology_Markup_Language)-Versions of the [Bachmann model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772111/) we conducted a search within two common bio modelling archives (see below) and a search engine quest using 
 * ["bachmann et al sbml model"](https://www.google.com/search?q=bachmann+et+al+sbml+model&client=firefox-b-e&ei=rfbNYIiGAYSZsAfQxobwAg&oq=bachmann+et+al+sbml+model&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABMgUIIRCgAVCED1iED2C_EGgBcAB4AIABmgGIAawCkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwjIkOaJ7KPxAhWEDOwKHVCjAS4Q4dUDCA0&uact=5) and
 * ["bachmann model jak stat simulation"](https://www.google.com/search?q=bachmann+model+jak+stat+simulation&client=firefox-b-e&ei=4_bNYNCmKcLnsAfYupuYBQ&oq=bachmann+model+jak+stat+simulation&gs_lcp=Cgdnd3Mtd2l6EANQ2RdY2Rdgzx1oAXAAeACAAXuIAe8BkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwiQpO6j7KPxAhXCM-wKHVjdBlMQ4dUDCA0&uact=5).
 
 ## results
 The following sources could be identified and are itemized with textual link and SBML-source (bullet list).
 
-1. Model contained in supplement of original paper published in [Molecular Systems Biology 7:516](https://www.embopress.org/doi/full/10.1038/msb.2011.50) 
-> * 'original' [SBML-Model](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip)
-2. Models contained in the [BioModels Database](https://www.ebi.ac.uk/biomodels/), which is a repository of mathematical models of biological and biomedical systems. It hosts a vast selection of existing mechanistic models in standard formats. Two model sources could be identified:
+1. Model contained in supplement of original paper published in [Molecular Systems Biology 7:516](https://www.embopress.org/doi/full/10.1038/msb.2011.50) ('original' [:tada: **SBML-Model**](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip))
+2. The [BioModels](https://www.ebi.ac.uk/biomodels/) database, which is a repository of mathematical models of biological and biomedical systems hosts a vast selection of existing mechanistic models in standard formats. The search term 'bachmann' revealed 10-SBML-results, two of which contained the model for the Bachmann model could be identified:
 
-> 2.1. [Bachmann2011_JAK2-STAT5_FeedbackControl] (https://www.ebi.ac.uk/biomodels/BIOMD0000000347)
-> * [BIOMD0000000347_url.xml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml)
+* 2.1. [Bachmann2011_JAK2-STAT5_FeedbackControl](https://www.ebi.ac.uk/biomodels/BIOMD0000000347) ([**:tada: BIOMD0000000347_url.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml))
 
-> 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861)
-> * [Bachmann2011.xml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml)
+* 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861) ([**:tada: Bachmann2011.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml))
 
-3. JWS online
-> * https://jjj.bio.vu.nl/models/bachmann/#model_panel
+3. The [JWS online](https://jjj.bio.vu.nl/) database, which is giving access to curated models of biological systems, allowing the users to run these models in a web browser and providing assistance to manuscript reviewers by storing and curating kinetic models awaiting publication contained two sources for the Bachmann model
+* https://jjj.bio.vu.nl/models/bachmann/#model_panel
 > * https://jjj.bio.vu.nl/models/bachmann2/
 * google search
 > * "bachmann et al sbml model"
