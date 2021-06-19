@@ -8,6 +8,9 @@ Simply navigate to 'plugins' --> 'plugins admin' and search for 'compare'. After
 
 ## compare
 Having both .xml-files open in the comparison view we are now able to start a first comparison.
+
+![image](https://user-images.githubusercontent.com/77018941/122654399-66a87300-d14b-11eb-8d0f-15884dba4613.png)
+
 ### File metrics
 1. `BIOMD0000000347_url.xml`:
 * 1968 lines, length 77.493
