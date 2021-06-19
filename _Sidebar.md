@@ -40,4 +40,4 @@
 - ***[SED-ML test](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)***
 - ***[Integration COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)***
 ***
-- ***[Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)
+- ***[Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)***
