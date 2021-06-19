@@ -16,3 +16,4 @@ Um diese Ziele zu Erreichen sollte man recherchieren welche Quellen für das Bac
 * [Provision of a template for documentation](https://github.com/ahodelin/Bachmann_Archive/wiki/Templates)
 * [Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Pr_Zwerg)
 * [COMBINE Archive (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)
+* [Group 1 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_1_members)
