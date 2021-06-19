@@ -1,4 +1,4 @@
-**[Home - Fully-featured-COMBINE-archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Home---Fully-featured-COMBINE-archive)**
+**[Home - Fully-featured-COMBINE-archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Home)**
 
 **[Administative-Overview](https://github.com/ahodelin/Bachmann_Archive/wiki/Administative-Overview)**
 ***
