@@ -1,8 +1,6 @@
 # Model Collection
 ## search
-To check for available [SBML](https://de.wikipedia.org/wiki/Systems_Biology_Markup_Language)-Versions of the [Bachmann model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772111/) we conducted a search within two common bio modelling archives (see below) and a search engine quest using 
-* ["bachmann et al sbml model"](https://www.google.com/search?q=bachmann+et+al+sbml+model&client=firefox-b-e&ei=rfbNYIiGAYSZsAfQxobwAg&oq=bachmann+et+al+sbml+model&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABMgUIIRCgAVCED1iED2C_EGgBcAB4AIABmgGIAawCkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwjIkOaJ7KPxAhWEDOwKHVCjAS4Q4dUDCA0&uact=5) and
-* ["bachmann model jak stat simulation"](https://www.google.com/search?q=bachmann+model+jak+stat+simulation&client=firefox-b-e&ei=4_bNYNCmKcLnsAfYupuYBQ&oq=bachmann+model+jak+stat+simulation&gs_lcp=Cgdnd3Mtd2l6EANQ2RdY2Rdgzx1oAXAAeACAAXuIAe8BkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwiQpO6j7KPxAhXCM-wKHVjdBlMQ4dUDCA0&uact=5).
+To check for available [SBML](https://de.wikipedia.org/wiki/Systems_Biology_Markup_Language)-Versions of the [Bachmann model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772111/) we conducted a search within two common bio modelling archives (see below) and a search engine quest.
 
 ## results
 The following sources could be identified and are itemized with textual link and SBML-source (bullet list).
@@ -15,8 +13,11 @@ The following sources could be identified and are itemized with textual link and
 * 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861) ([**:tada: Bachmann2011.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml))
 
 3. The [JWS online](https://jjj.bio.vu.nl/) database, which is giving access to curated models of biological systems, allowing the users to run these models in a web browser and providing assistance to manuscript reviewers by storing and curating kinetic models awaiting publication contained two sources for the Bachmann model
-* https://jjj.bio.vu.nl/models/bachmann/#model_panel
-> * https://jjj.bio.vu.nl/models/bachmann2/
-* google search
-> * "bachmann et al sbml model"
-> * "bachmann model jak stat simulation"
+* 3.1 [bachmann](https://jjj.bio.vu.nl/models/bachmann/#model_panel) ([**:tada: Bachmann.xml**](https://jjj.bio.vu.nl/models/bachmann/sbml/?download=1))
+* 3.2. [bachmann2](https://jjj.bio.vu.nl/models/bachmann2/) ([**:tada: Bachmann2.xml**](https://jjj.bio.vu.nl/models/bachmann2/sbml/?download=1))
+
+
+4. Search engine quest (google)
+
+* ["bachmann et al sbml model"](https://www.google.com/search?q=bachmann+et+al+sbml+model&client=firefox-b-e&ei=rfbNYIiGAYSZsAfQxobwAg&oq=bachmann+et+al+sbml+model&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABMgUIIRCgAVCED1iED2C_EGgBcAB4AIABmgGIAawCkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwjIkOaJ7KPxAhWEDOwKHVCjAS4Q4dUDCA0&uact=5)
+* ["bachmann model jak stat simulation"](https://www.google.com/search?q=bachmann+model+jak+stat+simulation&client=firefox-b-e&ei=4_bNYNCmKcLnsAfYupuYBQ&oq=bachmann+model+jak+stat+simulation&gs_lcp=Cgdnd3Mtd2l6EANQ2RdY2Rdgzx1oAXAAeACAAXuIAe8BkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwiQpO6j7KPxAhXCM-wKHVjdBlMQ4dUDCA0&uact=5).
