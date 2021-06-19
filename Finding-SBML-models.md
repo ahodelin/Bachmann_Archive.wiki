@@ -8,9 +8,9 @@ The following sources could be identified and are itemized with textual link and
 1. Model contained in supplement of original paper published in [Molecular Systems Biology 7:516](https://www.embopress.org/doi/full/10.1038/msb.2011.50) ('original' [:tada: **SBML-Model**](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip))
 2. The [BioModels](https://www.ebi.ac.uk/biomodels/) database, which is a repository of mathematical models of biological and biomedical systems hosts a vast selection of existing mechanistic models in standard formats. The search term 'bachmann' revealed 10-SBML-results, two of which contained the model for the Bachmann model could be identified:
 
-* 2.1. [Bachmann2011_JAK2-STAT5_FeedbackControl](https://www.ebi.ac.uk/biomodels/BIOMD0000000347) ([**:tada: BIOMD0000000347_url.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml))
+* 2.1. [Bachmann2011_JAK2-STAT5_FeedbackControl](https://www.ebi.ac.uk/biomodels/BIOMD0000000347) ([**:tada: BIOMD0000000347_url.xml** (BIOMD0000000347)](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml))
 
-* 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861) ([**:tada: Bachmann2011.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml))
+* 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861) ([**:tada: Bachmann2011.xml** (BIOMD0000000861)](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml))
 
 3. The [JWS online](https://jjj.bio.vu.nl/) database, which is giving access to curated models of biological systems, allowing the users to run these models in a web browser and providing assistance to manuscript reviewers by storing and curating kinetic models awaiting publication contained two sources for the Bachmann model
 * 3.1 [bachmann](https://jjj.bio.vu.nl/models/bachmann/#model_panel) ([**:tada: Bachmann.xml**](https://jjj.bio.vu.nl/models/bachmann/sbml/?download=1))
