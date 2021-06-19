@@ -1,5 +1,8 @@
-# Work in Progress
 # Model Collection
+To Check for available Versions of the [Bachmann model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772111/) we conducted a literature review and search engine quests using 
+* ["bachmann et al sbml model"](https://www.google.com/search?q=bachmann+et+al+sbml+model&client=firefox-b-e&ei=rfbNYIiGAYSZsAfQxobwAg&oq=bachmann+et+al+sbml+model&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABMgUIIRCgAVCED1iED2C_EGgBcAB4AIABmgGIAawCkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwjIkOaJ7KPxAhWEDOwKHVCjAS4Q4dUDCA0&uact=5) and
+* [bachmann model jak stat simulation](https://www.google.com/search?q=bachmann+model+jak+stat+simulation&client=firefox-b-e&ei=4_bNYNCmKcLnsAfYupuYBQ&oq=bachmann+model+jak+stat+simulation&gs_lcp=Cgdnd3Mtd2l6EANQ2RdY2Rdgzx1oAXAAeACAAXuIAe8BkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwiQpO6j7KPxAhXCM-wKHVjdBlMQ4dUDCA0&uact=5).
+
 * Model contained in supplement of original paper: https://www.embopress.org/doi/full/10.1038/msb.2011.50
 * Biomodels:
 > * https://www.ebi.ac.uk/biomodels/BIOMD0000000861
