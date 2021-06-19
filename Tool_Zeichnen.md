@@ -7,7 +7,7 @@ Eventually, we used the web-based Newt Editor [[[1](https://doi.org/10.1093/bioi
 **TODO: other tools used? vanted for validation**
 
 
-##References
+## References
 
 [1] Balci, H. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
 
