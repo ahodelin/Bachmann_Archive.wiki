@@ -9,10 +9,15 @@ The following sources could be identified and are itemized with textual link and
 
 1. Model contained in supplement of original paper published in [Molecular Systems Biology 7:516](https://www.embopress.org/doi/full/10.1038/msb.2011.50) 
 > * 'original' [SBML-Model](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip)
-2. Models containes in the [BioModels Database](https://www.ebi.ac.uk/biomodels/), which is a repository of mathematical models of biological and biomedical systems. It hosts a vast selection of existing mechanistic models in standard formats.
-> * https://www.ebi.ac.uk/biomodels/BIOMD0000000861
-> * https://www.ebi.ac.uk/biomodels/BIOMD0000000347
-* JWS online
+2. Models contained in the [BioModels Database](https://www.ebi.ac.uk/biomodels/), which is a repository of mathematical models of biological and biomedical systems. It hosts a vast selection of existing mechanistic models in standard formats. Two model sources could be identified:
+
+> 2.1. [Bachmann2011_JAK2-STAT5_FeedbackControl] (https://www.ebi.ac.uk/biomodels/BIOMD0000000347)
+> * [BIOMD0000000347_url.xml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml)
+
+> 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861)
+> * [Bachmann2011.xml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml)
+
+3. JWS online
 > * https://jjj.bio.vu.nl/models/bachmann/#model_panel
 > * https://jjj.bio.vu.nl/models/bachmann2/
 * google search
