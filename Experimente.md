@@ -1,4 +1,6 @@
-| Figure  |  | Reproduktion | Status |
+The following figures containing modeling data were reproduced:
+
+| Figure  |  | Reproduction | Status |
 | ------------- | ------------- |---|---|
 | 1  | Phosphorylation profile of Epo-induced EpoR-JAK2-STAT5 signaling in the presence and absence of actinomycin D.  |nein|n/a|
 | 2  | Mathematical model of dual negative feedback regulation of JAK2-STAT5 signaling. |nein |n/a|
