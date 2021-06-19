@@ -8,6 +8,7 @@ Eventually, we used the web-based Newt Editor [[[1](https://doi.org/10.1093/bioi
 
 
 ##References
+
 [1] Balci, H. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
 
 [2] Sari, M. _et al._ SBGNViz: A Tool for Visualization and Complexity Management of SBGN Process Description Maps. _PLoS ONE **10**_, e0128985 (2015).
