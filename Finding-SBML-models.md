@@ -12,6 +12,8 @@ The following sources could be identified and are itemized with textual link and
 
 * 2.2. [Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range](https://www.ebi.ac.uk/biomodels/BIOMD0000000861) ([**:tada: Bachmann2011.xml** (BIOMD0000000861)](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml))
 
+A list of the additionally provided files can be found withon the pages of [group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Extra_Formate).
+
 3. The [JWS online](https://jjj.bio.vu.nl/) database, which is giving access to curated models of biological systems, allowing the users to run these models in a web browser and providing assistance to manuscript reviewers by storing and curating kinetic models awaiting publication contained two sources for the Bachmann model
 * 3.1 [bachmann](https://jjj.bio.vu.nl/models/bachmann/#model_panel) ([**:tada: Bachmann.xml**](https://jjj.bio.vu.nl/models/bachmann/sbml/?download=1))
 * 3.2. [bachmann2](https://jjj.bio.vu.nl/models/bachmann2/) ([**:tada: Bachmann2.xml**](https://jjj.bio.vu.nl/models/bachmann2/sbml/?download=1))
