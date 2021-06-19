@@ -48,3 +48,4 @@ Attempt to compare files with [web-API of bives](http://bives.bio.informatik.uni
 
 ***
 
+Check out what model we chose to be uses in the COMBINE archive in the [following article](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version)
