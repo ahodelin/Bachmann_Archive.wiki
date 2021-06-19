@@ -24,6 +24,7 @@
 - ***[Metadata](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2)*** 
 - ***[Improvement of semantic annotation (Annotation tools?)](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)***
 - ***[Finalization SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)***
+- ***[Group 2 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_2_members)***
 ***
 **[Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3)**
 
