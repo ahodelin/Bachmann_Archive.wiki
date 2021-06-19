@@ -1,2 +1,2 @@
-* [Felix Schönecker](https://fairdom.hlz.uni-heidelberg.de/people/5) ![](https://fairdom.hlz.uni-heidelberg.de/assets/logos/fairdom-banner-ab4429d5e940a8c06abe899a76c638236a4ba1db0c5e4bf71d058b1920227b12.png)
-[Felix Hans](https://orcid.org/0000-0002-7164-7624)
+* [Felix Schönecker](https://fairdom.hlz.uni-heidelberg.de/people/5)
+* [Felix Hans](https://orcid.org/0000-0002-7164-7624) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
