@@ -7,13 +7,11 @@ The software is a free (as in “free speech” and also as in “free beer”:b
 ## compare
 Having both .xml-files open in the comparison view we are now able to start a first comparison.
 ### File metrics
-1. 347.xml:
+1. `BIOMD0000000347_url.xml`:
 * 1968 lines, length 77.493
-2. bachmann2011.xml
+2. `bachmann2011.xml`:
 * 3686 lines, length 156.362
-
-
-
+Ok, there might be a slight difference between the content, friendo! Yes, man, there is! The bachmann2011.xml contains a lot of additional 'Copasi'-information. Although we were not able to decipher all of the additional / missing Information there is metainformation in addition to the core-model information. E.g. there are Meta-IDs provides for Species in the `BIOMD0000000347_url.xml, that we could not find in `bachmann2011.xml where as obseravtions for `stoichomertry` could not be made in the `BIOMD0000000347_url.xml`.
 
 ## just for fun
 Attempt to compare files with [web-API of bives](http://bives.bio.informatik.uni-rostock.de/)
@@ -40,4 +38,8 @@ Attempt to compare files with [web-API of bives](http://bives.bio.informatik.uni
         <attribute name=\"id\" id=\"5\" oldValue=\"jak2_stat5_feedbacks\" newValue=\"Bachmann2011_JAK2STAT5_FeedbackControl\" oldPath=\"\/sbml[1]\/model[1]\" newPath=\"\/sbml[1]\/model[1]\" \/>\r\n
 ``
 
-* Response was not intuitively underst> andble, therefore the compare plugin of notepad++ was used
+* Response was not intuitively understandble, therefore the compare plugin of notepad++ was used
+
+
+***
+
