@@ -44,4 +44,6 @@
 - ***[Integration COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)***
 - ***[Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)***
 ***
-- ***[Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)***
+- ***[Methods / Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)***
+- ***[Results](https://github.com/ahodelin/Bachmann_Archive/wiki/Results)***
+- ***[Discussion / Limitations](https://github.com/ahodelin/Bachmann_Archive/wiki/Discussion_Limitations)***
