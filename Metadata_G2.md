@@ -39,7 +39,7 @@ The content of the MIRIAM is widely collected from other frameworks and therefor
 <kbd> <img src="https://user-images.githubusercontent.com/77018941/122680071-dbcc8480-d1ed-11eb-942c-2019267951fc.png" /> </kbd>  
 ***Figure 1:*** MIRIAM overview concerning embedded taxonimy ranges, knowledge domains ans subjects from [[2]](https://fairsharing.org/bsg-s000178/)
 
-If you now feel that this just blows your mind please note, that the MIRIAM-Annotation is just one of the [Minimum Information for Biological and Biomedical Investigation(MIBBI)](https://fairsharing.org/graph/#/collection/bsg-c000023)-frameworks. Click and 🥳 !
+If you now feel that this just blows your mind please note, that the MIRIAM-Annotation is just one of the [Minimum Information for Biological and Biomedical Investigation (MIBBI)](https://fairsharing.org/graph/#/collection/bsg-c000023)-frameworks. Before you click note the actual time and see how long it might take you to find MIRIAM-planet in the MIBBI-universe. Then 🥳 !
 
 ***
 **References:**  
