@@ -1,3 +1,3 @@
 # Reproducibility
 
-[COMBINE Archive (Testversion)](https://cat.bio.informatik.uni-rostock.de/#archive/2e2f8798-aec7-40a1-b49b-62b3ec80fac2)
+[COMBINE Archive (Testversion)](https://cat.bio.informatik.uni-rostock.de/rest/share/6b507398-c103-4b92-9c90-d6b105ff1372)
