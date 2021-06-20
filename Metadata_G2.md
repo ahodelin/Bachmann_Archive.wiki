@@ -31,6 +31,7 @@ After working with bio models for years one started to archive them in public re
   * [DCMI](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/W3CDTF/) terms, e.g. `dcterms:W3CDTF` describing the set of dates and times constructed according to the W3C Date and Time Formats Specification. A list of the DCMI metadata terms can be found [here](https://dublincore.org/specifications/dublin-core/dcmi-terms/)
 
   * [Gene Ontology](http://geneontology.org/), e.g. `GO:0005634`describing  `nucleus` within a list of `cellular_component`s
+  * [Kyoto Encyclopedia of Genes and Genomes(KEGG)-pathways](https://www.genome.jp/kegg/pathway.html/),  a Japanese network of database and computational services for genome research and related research areas in biomedical sciences.
 
 
 * proper citation in Metadata
