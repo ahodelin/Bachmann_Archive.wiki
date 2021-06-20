@@ -1,6 +1,6 @@
 ## collection of metadata discovered in .sbml- and .cps-files
 
-* Most metadata is governed by the MIRIAM-Annotation in COPASI. The [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
+* Most metadata is governed by the '_Minimal Information Required In the Annotation of Models_' [(MIRIAM)](https://co.mbine.org/standards/miriam) in COPASI. The [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
 
   Besides the annotations decribing the parameters of the model itself we found several meta-annotations e.g.
   * [Pubmed-Identifier](https://pubmed.ncbi.nlm.nih.gov/): 
