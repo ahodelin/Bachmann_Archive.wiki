@@ -4,6 +4,7 @@ After working with bio models for years one started to archive them in public re
 
 Most metadata is governed by the '_Minimal Information Required In the Annotation of Models_' [(MIRIAM)](https://co.mbine.org/standards/miriam) in COPASI. The [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
 
+## extend of MIRIAM-annotation 
 The content of the MIRIAM is widely collected from other frameworks and therefor extremely powerful! Besides the annotations describing the parameters of the model itself it contains several other meta-annotations e.g.
   
 * [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy/), e.g. `taxonomy:10090` describing `Mus musculus(house mouse), species, rodents`
