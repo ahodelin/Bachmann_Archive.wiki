@@ -6,4 +6,5 @@
 * [BioModels](https://www.ebi.ac.uk/biomodels/), a repository of mathematical models of biological and biomedical systems.
 * [COMBINE](http://co.mbine.org/), **COmputational Modeling in Biology NEtwork**  initiative to coordinate the development of the various community standards and formats for computational models.
 * [Webviewer Uni Rostock](http://webcat.sems.uni-rostock.de/)
+* [Slack](https://app.slack.com/client/T017N3LJA6A/C024ZQJCJN8), a communication tool of the modern age :underage:
 
