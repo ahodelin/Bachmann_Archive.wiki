@@ -1,5 +1,7 @@
 ## collection of metadata discovered in .sbml- and .cps-files
 
+After working with bio models for years one started to archive them in public repositories of computational models (such as BioModels Database6, Sigpath7, EcoCyc8, the CellML repository (http://www.cellml.org/examples/repository/), JWS Online9, RegulonDB10, DOQCS11). With the increased interest in detailed biochemical models, it became necessary to define a minimum quality standard for the encoding of those models [[1]]. In 2005 a first Set of _Minimum Information Requested In the Annotation of Models_  (MIRIAM) has been published.
+
 * Most metadata is governed by the '_Minimal Information Required In the Annotation of Models_' [(MIRIAM)](https://co.mbine.org/standards/miriam) in COPASI. The [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
 
   Besides the annotations decribing the parameters of the model itself we found several meta-annotations e.g.
@@ -32,3 +34,7 @@
 * proper citation in Metadata
 * Copasi-TAgs
 * annotations by author of file
+
+***
+**References:**
+[[1]]Le Novère, Nicolas; Finney, Andrew; Hucka, Michael; Bhalla, Upinder S.; Campagne, Fabien; Collado-Vides, Julio et al. (2005): Minimum information requested in the annotation of biochemical models (MIRIAM). In: Nat Biotechnol 23 (12), S. 1509–1515. DOI: 10.1038/nbt1156.
