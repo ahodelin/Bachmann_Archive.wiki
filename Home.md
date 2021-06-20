@@ -15,19 +15,19 @@ We have laid out all relevant documentations steps within individual wiki-pages 
 We need a teamwork to build the Bachmann Model as a Fully Featured COMBINE Archive. The teams of two or three members have different functions.
 * [Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1): Review of existing materials; composition of the COMBINE archive; documentation template; review of intermediate results.
 
-** [Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)
+* [Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)
 
 * [Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2): Comparison of provided SBML models, selection and provision of detailed metadata. We refer to this team as the 'over-performers' later on.
 
-** [Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)
+* [Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)
 
 * [Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3): Provision of the SBGN model (graphical representation).
 
-** [Synopsis Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-3)
+* [Synopsis Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-3)
 
 * [Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4): Provision of at least one SED-ML script (more than one if necessary).
 
-** [Synopsis Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-4)
+* [Synopsis Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-4)
 
 
 !No comprende nada? Please check out our [glossary](https://docs.google.com/spreadsheets/d/1rtj4EIL8fboxAgJhBA092UDlq4OxXjgWQK1L5GSMH-k/edit?usp=sharing)
