@@ -10,6 +10,7 @@ MIRIAM guidelines are composed of three parts: #Reference correspondence, #Attri
 ![image](https://user-images.githubusercontent.com/77018941/122670676-7d8aac00-d1c3-11eb-8f61-6ba51fa4c2b6.png)  
  **Figure 2 - the DCMI description model** 
 
-REference:
+**References:**
 https://www.dublincore.org/specifications/dublin-core/abstract-model/2005-03-07/
 https://co.mbine.org/standards/miriam
+Le Novère, Nicolas; Finney, Andrew; Hucka, Michael; Bhalla, Upinder S.; Campagne, Fabien; Collado-Vides, Julio et al. (2005): Minimum information requested in the annotation of biochemical models (MIRIAM). In: Nat Biotechnol 23 (12), S. 1509–1515. DOI: 10.1038/nbt1156.
