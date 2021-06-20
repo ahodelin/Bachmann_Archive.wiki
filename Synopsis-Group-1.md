@@ -1,1 +1,1 @@
-Group 1 collected and linked already available modes and resources. 
+Group 1 collected and linked already available models and resources. 
