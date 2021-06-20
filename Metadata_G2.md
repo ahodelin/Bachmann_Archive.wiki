@@ -5,12 +5,18 @@ After working with bio models for years one started to archive them in public re
 * Most metadata is governed by the '_Minimal Information Required In the Annotation of Models_' [(MIRIAM)](https://co.mbine.org/standards/miriam) in COPASI. The [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
 
   The content of the MIRIAM is widely collected from other frameworks and therefor extremely powerful! Besides the annotations describing the parameters of the model itself it contains several other meta-annotations e.g.
-  * [Pubmed-Identifier](https://pubmed.ncbi.nlm.nih.gov/): 
+  
+  * [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy/), e.g. `taxonomy:10090` describing `Mus musculus(house mouse), species, rodents`
+  * [Systems Biology Ontology (SBO)](https://www.ebi.ac.uk/sbo/main/SBO:0000330)-terms, e.g. `SBO:0000330` describing `dephosphorylation`
+  * [Dublin Core Metadata Initiative (DCMI)](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/W3CDTF/) terms, e.g. `dcterms:W3CDTF` describing the set of dates and times constructed according to the W3C Date and Time Formats Specification. A list of the DCMI metadata terms can be found [here](https://dublincore.org/specifications/dublin-core/dcmi-terms/)
+  * [Gene Ontology (GO)](http://geneontology.org/), e.g. `GO:0005634`describing  `nucleus` within a list of `cellular_component`s
+  * [Kyoto Encyclopedia of Genes and Genomes (KEGG)-pathways](https://www.genome.jp/kegg/pathway.html/),  a Japanese network of database and computational services for genome research and related research areas in biomedical sciences.
+  * [Universal Protein Resource (UniProt)](https://www.uniprot.org/) provides the scientific community with a comprehensive, high-quality and freely accessible resource of protein sequence and functional information.
+  * [Pubmed-Identifier](https://pubmed.ncbi.nlm.nih.gov/) (serving as as [link to original paper](https://pubmed.ncbi.nlm.nih.gov/21772264/)): 
   >  `<rdf:Description>`    
   >         `<CopasiMT:isDescribedBy rdf:resource="urn:miriam:pubmed:21772264"/>`  
   >   `</rdf:Description>`   
  
-  serving as as [link to original paper](https://pubmed.ncbi.nlm.nih.gov/21772264/)
   * vCards or [virtual contact file](https://en.wikipedia.org/wiki/VCard): 
   >`<rdf:Description>`  
   >      `<vCard:EMAIL>johannes.p.meyer@gmail.com</vCard:EMAIL>`  
@@ -26,12 +32,6 @@ After working with bio models for years one started to archive them in public re
   >        `</rdf:Description>`  
   >      `</vCard:ORG>`  
   >    `</rdf:Description>`  
-  * [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy/), e.g. `taxonomy:10090` describing `Mus musculus(house mouse), species, rodents`
-  * [SBO](https://www.ebi.ac.uk/sbo/main/SBO:0000330)-terms, e.g. `SBO:0000330` describing `dephosphorylation`
-  * [DCMI](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/W3CDTF/) terms, e.g. `dcterms:W3CDTF` describing the set of dates and times constructed according to the W3C Date and Time Formats Specification. A list of the DCMI metadata terms can be found [here](https://dublincore.org/specifications/dublin-core/dcmi-terms/)
-
-  * [Gene Ontology](http://geneontology.org/), e.g. `GO:0005634`describing  `nucleus` within a list of `cellular_component`s
-  * [Kyoto Encyclopedia of Genes and Genomes(KEGG)-pathways](https://www.genome.jp/kegg/pathway.html/),  a Japanese network of database and computational services for genome research and related research areas in biomedical sciences.
 
 
 * proper citation in Metadata
