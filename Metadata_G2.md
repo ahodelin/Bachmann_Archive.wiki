@@ -26,7 +26,7 @@
   >    `</rdf:Description>`  
   * Taxonomies, e.g. `taxonomy:10090` describing `Mus musculus(house mouse), species, rodents`
   * [SBO](https://www.ebi.ac.uk/sbo/main/SBO:0000330)-terms, e.g. `SBO:0000330` describing `dephosphorylation`
-  * [DCMI](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/W3CDTF/) terms, e.g. `dcterms:W3CDTF` describing the set of dates and times constructed according to the W3C Date and Time Formats Specification.
+  * [DCMI](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/terms/W3CDTF/) terms, e.g. `dcterms:W3CDTF` describing the set of dates and times constructed according to the W3C Date and Time Formats Specification. A link to the list of the DCMI metadata terms can be found [here](https://dublincore.org/specifications/dublin-core/dcmi-terms/)
 
 
 * proper citation in Metadata
