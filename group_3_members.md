@@ -1,4 +1,4 @@
-[Marisa Kaup](https://de.linkedin.com/in/marisa-kaup-ba4572120) <img src="https://user-images.githubusercontent.com/77018941/122668227-5f1eb380-d1b7-11eb-91b4-fb7a28854b2f.png" width="28">
+[Marisa Kaup](https://orcid.org/0000-0002-6125-9302) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
 
 [Leonard Knegendorf](https://orcid.org/0000-0001-8469-1248) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
 
