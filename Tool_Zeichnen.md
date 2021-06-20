@@ -5,8 +5,12 @@ To get an overview of available tools and their features, we consulted the [SBGN
 Eventually, we used the web-based Newt Editor [[[1](https://doi.org/10.1093/bioinformatics/btaa850),[2](https://doi.org/10.1371/journal.pone.0128985)]]. We chose this tool because of two reasons. First, tutorial videos are online one YouTube making it easy to get a quick idea of how the tool works. Second, it is easily available on the web and does not require any installation. Third, it provides export of a variety of file formats, i.e. different SBGN-ML versions, different graphic formats, SBML, and formats to import into other tools. 
 
 **TODO: other tools used? vanted for validation**
+
+
 vanted: [3,4] sgbn-ed: [5]
-SBGNViz: 
+
+
+
 krayon: 
 
 
