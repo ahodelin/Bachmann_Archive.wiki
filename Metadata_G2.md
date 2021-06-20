@@ -32,10 +32,16 @@ The content of the MIRIAM is widely collected from other frameworks and therefor
   >        `</rdf:Description>`  
   >      `</vCard:ORG>`  
   >    `</rdf:Description>`  
-* proper citation in Metadata
-* Copasi-TAgs
-* annotations by author of file
+
+
+***
+
+<kbd> <img src="https://user-images.githubusercontent.com/77018941/122680071-dbcc8480-d1ed-11eb-942c-2019267951fc.png" /> </kbd>  
+***Figure 1:*** MIRIAM overview concerning embedded taxonimy ranges, knowledge domains ans subjects from [[2]](https://fairsharing.org/bsg-s000178/)
+
+If you now feel that this just blows your mind please note, that the MIRIAM-Annotation is just one of the [Minimum Information for Biological and Biomedical Investigation(MIBBI)](https://fairsharing.org/graph/#/collection/bsg-c000023)-frameworks. Click and 🥳 !
 
 ***
 **References:**  
 [[1]](https://pubmed.ncbi.nlm.nih.gov/16333295/) Le Novère, Nicolas; Finney, Andrew; Hucka, Michael; Bhalla, Upinder S.; Campagne, Fabien; Collado-Vides, Julio et al. (2005): Minimum information requested in the annotation of biochemical models (MIRIAM). In: Nat Biotechnol 23 (12), S. 1509–1515. DOI: 10.1038/nbt1156.
+[[2]](https://fairsharing.org/bsg-s000178/) FAIRsharing Team (2015): FAIRsharing record for: Minimal Information Required In the Annotation of Models. DOI: 10.25504/FAIRsharing.ap169a
