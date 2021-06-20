@@ -18,6 +18,9 @@ We need a teamwork to build the Bachmann Model as a Fully Featured COMBINE Archi
 * [Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)
 
 * [Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2): Comparison of provided SBML models, selection and provision of detailed metadata. We refer to this team as the 'over-performers' later on.
+
+* [Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)
+
 * [Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3): Provision of the SBGN model (graphical representation).
 * [Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4): Provision of at least one SED-ML script (more than one if necessary).
 
