@@ -33,6 +33,7 @@
 - ***[Choice of SBGN language](https://github.com/ahodelin/Bachmann_Archive/wiki/Choice-of-SBGN-language)***
 - ***[Tool to draw the SBGN Map](https://github.com/ahodelin/Bachmann_Archive/wiki/Tool_Zeichnen)***
 - ***[SBGN-Map Zeichnen & Orientierung an den 10 simple Rules](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Zeichen)***
+- ***[Group 3 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_3_members)***
 ***
 **[Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
 
