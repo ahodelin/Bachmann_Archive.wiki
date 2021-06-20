@@ -1,4 +1,6 @@
-# Gruppe 1
+# group 1 
+
+The task of group 1 included the setup of a documentation platform.  A poll was conducted prior to the project start to determine whether to use a [Fairdomhub](https://sandbox12.fairdomhub.org/) (1 vote) or a [Github](https://github.com/ahodelin/Bachmann_Archive) (7 votes) on day 0. As Github provides an intuitive and easy to customize environment the project was started right away on day 0 providing both a concise documentation hub as well as a working stage for the development of the COMBINE archive.
 
 Die Aufgaben der Gruppe 1 sind die Sichtung vorhandener Materialien, Analysis der Komposition des COMBINE Archives, die Bereitstellung der Dokumentationstemplate und Prüfung der Zwischenergebnisse.
 
