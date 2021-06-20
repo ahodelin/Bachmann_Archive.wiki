@@ -8,6 +8,9 @@ Our goal is to provide the [**Bachmann Model**](https://www.embopress.org/doi/ep
 
 
 We use this Wiki for the data management, documentation and easy understanding of the Bachmann Model as a Fully Featured COMBINE Archive.
+The core concepts and results of this wiki are summarized in the [executive summary](https://github.com/ahodelin/Bachmann_Archive/wiki/Executive-Summary)
+You will find a short summary of each works group in the synopsis of each group. 
+We have laid out all relevant documentations steps within individual wiki-pages accesable from the Wiki sidebar. 
 
 We need a teamwork to build the Bachmann Model as a Fully Featured COMBINE Archive. The teams of two or three members have different functions.
 * [Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1): Review of existing materials; composition of the COMBINE archive; documentation template; review of intermediate results.
