@@ -11,7 +11,9 @@ In a first step, a default simulation with standard settings was created using S
 4. download SED-ML file (DefaultSimulation.xml)
 5. minor manual modifications (add label for all species, renamed -> [DefaultSimulation.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/DefaultSimulation.sedml))
 
-## Copasi 4.31
+## Copasi
+The generated default simulation was then used to build a simulation experiment to reproduce Supplementary Figure 9.
+
 1. open Copasi (COPASI 4.31 (Build 243))
 2. import SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)
 3. import SED-ML file generated in SED-ML WebTools ([DefaultSimulation.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/DefaultSimulation.sedml))
