@@ -3,6 +3,11 @@
 * [COPASI, V4.33.246](http://copasi.org/): Biochemical System Simulator, [downloaded here](http://copasi.org/Download/)
 * [Tellurium, Vxx](https://tellurium.readthedocs.io/en/latest/notebooks.html#working-with-sed-ml), a single tool to model, simulate, and analyse biochemical systems
 * [SED-ML Webtools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) represent a suite of tools for creating, editing, simulating and validating SED-ML files
+* [Newt Editor, v.3.0.3](http://web.newteditor.org), web-based SGBN editor for all three types of SBGN
+* [VANTED v2.8](https://www.cls.uni-konstanz.de/software/vanted/), open source visualization and analyzation tool for networks
+* [SGBN-ED v1.6](https://kim25.wwwdns.kim.uni-konstanz.de/vanted/addons/sbgn-ed/), add-on for VANTED supporting all three types of SBGN
+* [SGBNViz v2.0](http://www.cs.bilkent.edu.tr/~ivis/SBGNViz.js/sample-app/), SGBN visualizer for process diagrams 
+* [Krayon for SBGN v.1.0.1](https://github.com/draeger-lab/krayon4sbgn), editor for process diagrams
 * [JWS Online](https://jjj.mib.ac.uk/), a systems Biology tool for the construction, modification and simulation of kinetic models and for the storage of curated models.
 * [BioModels](https://www.ebi.ac.uk/biomodels/), a repository of mathematical models of biological and biomedical systems.
 * [COMBINE](http://co.mbine.org/), **COmputational Modeling in Biology NEtwork**  initiative to coordinate the development of the various community standards and formats for computational models.
