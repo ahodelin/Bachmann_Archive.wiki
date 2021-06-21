@@ -1,17 +1,11 @@
 ## Tools available
-To get an overview of available tools and their features, we consulted the [SBGN website](https://sbgn.github.io/software). **TODO: we zitiere ich das jetzt richtig??? mit access timestamp**  Since we decided to work with the SBGN Process Description (PD) language, all editors listed at the time of accessing the website, where suitable for PD. Two of the listed editors didn't support SGBN-ML, thus, weren't suitable for our project. Due to the short period of time we couldn't test all tools identified as possibly useful. 
+To get an overview of available tools and their features, we consulted the [SBGN website](https://sbgn.github.io/software). **TODO: we zitiere ich das jetzt richtig??? mit access timestamp oder screenshot der liste einfügen**  Since we decided to work with the SBGN Process Description (PD) language, all editors listed at the time of accessing the website, where suitable for PD. Two of the listed editors didn't support SGBN-ML directly, thus, weren't suitable for our project. Due to the short period of time we couldn't test all tools identified as possibly useful. 
 
 ## Tools used
-Eventually, we used the web-based Newt Editor [[[1](https://doi.org/10.1093/bioinformatics/btaa850),[2](https://doi.org/10.1371/journal.pone.0128985)]]. We chose this tool because of two reasons. First, tutorial videos are online one YouTube making it easy to get a quick idea of how the tool works. Second, it is easily available on the web and does not require any installation. Third, it provides export of a variety of file formats, i.e. different SBGN-ML versions, different graphic formats, SBML, and formats to import into other tools. 
+Eventually, we used the web-based Newt Editor (v3.0.3) to create the SBGN network de novo [[[1](https://doi.org/10.1093/bioinformatics/btaa850),[2](https://doi.org/10.1371/journal.pone.0128985)]]. We chose this tool because of two reasons. First, tutorial videos are online one YouTube making it easy to get a quick idea of how the tool works. Second, it is easily available on the web and does not require any installation. Third, it provides export of a variety of file formats, i.e. different SBGN-ML versions, different graphic formats, SBML, and formats to import into other tools. 
 
-**TODO: other tools used? vanted for validation**
+To validate the generated map, we used the Newt Editor itself, as well as VANTED (v2.8) with the corresponding SGBN-ED plugin (v2.6) [[3](https://doi.org/10.1186/1752-0509-6-139), [4](https://doi.org/10.1186/1471-2105-7-109), [5](https://doi.org/10.1093/bioinformatics/btq407)], Krayon for SBGN (v1.0.1) and  SBGNViz (v2.0) [[2](https://doi.org/10.1371/journal.pone.0128985)].
 
-
-vanted: [3,4] sgbn-ed: [5]
-
-
-
-krayon: 
 
 
 ## References
