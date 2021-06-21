@@ -13,7 +13,8 @@ All generated SED ML files of this archive were first individually validated usi
 | ------------- | ------------- |
 
 ## Testing/interchangeability of validated SED-ML files
-
+1. The created SED-ML file to generate the plots for Supplementary Figure 9 could be loaded into COPASI. The generated plots can be found [here](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/copasi_test).  
+2. 
 
 ## Validation of COMBINE Archive using [Biosimulations](https://run.biosimulations.org/utils/validate) [2]
 
