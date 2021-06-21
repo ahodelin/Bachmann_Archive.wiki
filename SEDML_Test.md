@@ -23,13 +23,13 @@ Result:
 
 ## Testing of the COMBINE Archive using [run.biosimulations/run](https://run.biosimulations.org/run) [2]
 The biosimulations/run functions is testing entire COMBINE Archives as described in [2]. This tool 
-> determine(s) which tools are capable of executing your archive.
+> determine(s) which tools are capable of executing your archive. [(RunBioSimulations documentation)](https://run.biosimulations.org/run)
 
 Result:
 
 ## Testing of the COMBINE Archive using Tellurium
 Tellurium is able to 
-> Read a COMBINE archive and convert its contents to an inline Omex.
+> Read a COMBINE archive and convert its contents to an inline Omex. [(Tellurium documentation)](https://tellurium.readthedocs.io/en/latest/notebooks.html#combine-inline-omex)
 
 The results are described in the following **Colaboratroy book**.
 
