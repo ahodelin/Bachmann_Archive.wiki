@@ -12,8 +12,10 @@ Guided by examples in the [tellurium documentation](https://tellurium.readthedoc
 2. install + import tellurium and further required packages
 3. mount Google Drive and set working directory (corresponding to structure of COMBINE archive)
 4. load SBML model from ../models and convert to string ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml))
+
 _-> models can also be loaded via URLs; however, for the purpose of the COMBINE archive we decided to load it from the SBML file stored locally_
 5. create phraSEDML [[2]](https://doi:10.1142/S0219720016500359) string as template for SED-ML file
+
 _-> this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots) need to be specified_
 6. convert phraSEDML to SED-ML and write to indicated file in ../experiment
 7. run the SED-ML file using the referenced model file
