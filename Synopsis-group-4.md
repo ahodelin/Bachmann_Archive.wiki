@@ -1,0 +1,1 @@
+graphical overview of group activity
