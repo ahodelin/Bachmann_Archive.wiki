@@ -1,11 +1,13 @@
-# Creation process
-Before creating the SBGN network, the web was carefully searched for available, re-useable SBGN networks representing the Bachmann model. As the search was not providing any useful results, the SBGN network was developed from scratch. 
-The web tool Newt was used to develop the SBGN network representing the Bachmann model [[1](https://doi.org/10.1093/bioinformatics/btaa850),[2](https://doi.org/10.1371/journal.pone.0128985)]. To facilitate the process and to improve the readability and reusability the 10 tips published by Touré et al. were used as a guideline [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)]. 
+## Initial situation
+Before creating the SBGN network, the web was carefully searched for available, re-useable SBGN networks representing the Bachmann model. Since the search was not providing any useful results, we tried to re-use SBML representations of the Bachmann model researched by group 2 by importing them into several SGBN editors. This step did not yield satisfying results either, thus, the SBGN network was developed from scratch. 
+
 
 ## Drafting the SBGN network
+The web tool Newt was used to develop the SBGN network representing the Bachmann model [[1](https://doi.org/10.1093/bioinformatics/btaa850), [2](https://doi.org/10.1371/journal.pone.0128985)]. To facilitate the process and to improve the readability and reusability the 10 tips published by Touré et al. were used as a guideline [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)]. 
+
 To create the first draft of the Bachmann model as an SBGN network, all necessary biological components where identified and added to the map. Then, all important reactions where represented by adding appropriate arcs. 
 In favour of clarity, the different phosphorylation states of the JAK2 EpoR complex (p1EpoRpJAK2, p2EpoRpJAK2 and p12EpoRpJAK2) where summarised. Thus, we could merge some arcs further improving readability. 
-In addition, we omitted the EpoRJAK2_CIS complex. **TODO: why have i done this? :D **
+
 While creating the diagram we encountered the problem that membrane-spanning macromolecules can only be assigned to one cell compartment, whereas their parts are actually located in different compartments. The current level 1 specification for Process Description language does not provide a solution and postponed this issue to a future specification level. However, the level 1 specification states three workaround all coming with a trade-off [[4](https://dx.doi.org/10.1515/jib-2019-0022)]. We decided to add a membrane compartment, which contains part of the receptor. **TODO: complex drum herum?? **
 
 
