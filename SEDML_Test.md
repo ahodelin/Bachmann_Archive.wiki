@@ -1,4 +1,6 @@
-Validation of generated SED ML files is of great importance to ensure reproducibility. Hence, all generated SED ML files of this archive were generated using the following tools:
+Validation and testing of generated SED ML files is of great importance to ensure reproducibility. Hence, all generated SED ML files of this archive were validated using the "Validate" function of the [SED ML Web tools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) [1].
+
+
 
 
 
