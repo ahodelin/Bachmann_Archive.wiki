@@ -1,6 +1,6 @@
 ## The chosen one
 
-Weighting up the subliminal wish of [group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4) to be using the 'COPASI' tool (see [toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)) and the potential surplus of the copasi information in the `bachmann2011.xml` we decided to take the latter as our model for the COMBINE project.
+Weighting up the subliminal wish of [group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4) to use a model linked to existing SED-ML files and the potential surplus of the copasi information in the `bachmann2011.xml` we decided to take the latter as our model for the COMBINE project.
 
 The main reasons can be merged as follows:
 
