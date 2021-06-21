@@ -14,13 +14,14 @@ Guided by examples in the [tellurium documentation](https://tellurium.readthedoc
 4. load SBML model from ../models and convert to string ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml))
 
 _-> models can also be loaded via URLs; however, for the purpose of the COMBINE archive we decided to load it from the SBML file stored locally_
+
 5. create phraSEDML [[2]](https://doi:10.1142/S0219720016500359) string as template for SED-ML file
 
 _-> this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots) need to be specified_
+
 6. convert phraSEDML to SED-ML and write to indicated file in ../experiment
 7. run the SED-ML file using the referenced model file
-8. validate SED-ML file in SED-ML WebTools (described [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation))
-9. download amended SED-ML file from SED-ML WebTools
+8. validate SED-ML file in SED-ML WebTools (described [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)) and download amended SED-ML file from SED-ML WebTools
 
 ## [Figure 3](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0003)
 
