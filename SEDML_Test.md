@@ -7,8 +7,8 @@ were performed based on the following tSeveral tools exist to validate SED-ML fi
 
 Validation was performed using the following tools:
 
-1. SED ML Web tools
-2. [Biosimulations](https://run.biosimulations.org/utils/validate) [2]
+## [SED ML Web tools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) [1]
+## [Biosimulations](https://run.biosimulations.org/utils/validate) [2]
 
 
 ## References
