@@ -1,3 +1,13 @@
+## Intro
+
+As **[Damian Conway](https://en.wikipedia.org/wiki/Damian_Conway)** said:
+> Documentation is a love letter that 
+> you write to your future self.
+
+The following pages describe the documentation process to generate the SED-ML files of this archive.
+
+## Table of contents
+
 - [Selection of experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)
 - [Selection of SED-ML tool(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools)
 - [Generation of SED-ML file(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)
