@@ -46,7 +46,7 @@
   - **[Generation in SED-ML Webtools and Copasi](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi)**
   - **[Generation in Tellurium](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tellurium)**
   - **[Validation of generated SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)**
-- **[Test and Validation of SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)**
+- **[Test and Validation of SED-ML files and COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)**
 - **[Integration COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)**
 - **[Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)**
 ***
