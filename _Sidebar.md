@@ -26,7 +26,7 @@
 - **[The chosen one](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version)**
 - **[Simulation tools](https://github.com/ahodelin/Bachmann_Archive/wiki/Simulation_G2)**
 - **[Metadata](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2)**
-- **[Improvement of semantic annotation (Annotation tools?)](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)**
+- **[Improving metadata annotations](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)**
 - **[Finalization SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)**
 - **[Group 2 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_2_members)**
 ***
