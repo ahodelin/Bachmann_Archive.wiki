@@ -6,10 +6,6 @@ Testing of generated SED-ML files in a different environment or tool is of great
 1. The created SED-ML file **SuppFig9.sedml**  to generate the plots for Supplementary Figure 9 were loaded into COPASI vers. 4.31 together with the SBML file. The generated plots can be found [here](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/copasi_test).
 2. The created SED-ML file **Fig4.sedml** to generate the plots for Figure 4 were loaded into SED ML Web tools together with the SBML file. The generated plots can be found [here](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/swt_test). 
 
-## Validation of SED-ML files in COMBINE Archive using [run.biosimulations/validate](https://run.biosimulations.org/utils/validate) [1]
-After completion, the SED-ML files of the COMBINE Archive were validated using the Biosimulations SED-ML Validator, as described in [1]. 
-
-Result:
 
 ## Testing of the COMBINE Archive using [run.biosimulations/run](https://run.biosimulations.org/run) [2]
 The biosimulations/run functions is testing entire COMBINE Archives as described in [2]. This tool 
