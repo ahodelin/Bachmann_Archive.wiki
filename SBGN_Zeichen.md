@@ -6,7 +6,7 @@ Before creating the SBGN network, the web was carefully searched for available, 
 The web tool Newt was used to develop the SBGN network representing the Bachmann model [[1](https://doi.org/10.1093/bioinformatics/btaa850), [2](https://doi.org/10.1371/journal.pone.0128985)]. To facilitate the process and to improve the readability and reusability the 10 tips published by Touré et al. were used as a guideline [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)]. 
 
 To create the first draft of the Bachmann model as an SBGN network, all necessary biological components where identified and added to the map. Then, all important reactions where represented by adding appropriate arcs. 
-In favour of clarity, the different phosphorylation states of the JAK2 EpoR complex (p1EpoRpJAK2, p2EpoRpJAK2 and p12EpoRpJAK2) where summarised. Thus, we could merge some arcs further improving readability. 
+**TODO: In favour of clarity, the different phosphorylation states of the JAK2 EpoR complex (p1EpoRpJAK2, p2EpoRpJAK2 and p12EpoRpJAK2) where summarised. Thus, we could merge some arcs further improving readability. 
 
 While creating the diagram we encountered the problem that membrane-spanning macromolecules can only be assigned to one cell compartment, whereas their parts are actually located in different compartments. The current level 1 specification for Process Description language does not provide a solution and postponed this issue to a future specification level. However, the level 1 specification states three workaround all coming with a trade-off [[4](https://dx.doi.org/10.1515/jib-2019-0022)]. We decided to add a membrane compartment, which contains part of the receptor. **TODO: complex drum herum?? **
 
@@ -32,5 +32,3 @@ The idea of this project is to generate reusable and shareable standardised info
 [4] Rougny, A. _et al._ Systems Biology Graphical Notation: Process Description language Level 1 Version 2.0. J_ournal of Integrative Bioinformatics **16**_, (2019). https://dx.doi.org/10.1515/jib-2019-0022
 
 [5] Bergmann, F. T. _et al._ Systems biology graphical notation markup language (SBGNML) version 0.3. _Journal of Integrative Bioinformatics **17**_, 20200016 (2020). https://doi.org/10.1515/jib-2020-0016
-
-
