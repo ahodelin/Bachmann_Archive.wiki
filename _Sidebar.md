@@ -15,7 +15,7 @@
 - **[How to build a Fully Featured COMBINE Archive?](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)**
 - **[Communication channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Communication-Channels)**
 - **[Schedule (draft)](https://github.com/ahodelin/Bachmann_Archive/wiki/Zeitplan_Ent)**
-- **[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Pr_Zwerg)**
+- **[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Review-of-Results)**
 - **[COMBINE Archive (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)**
 - **[Group 1 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_1_members)**
 *** 
