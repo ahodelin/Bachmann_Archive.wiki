@@ -1,2 +1,7 @@
-I have no idea what this is supposed to tell
-Maybe  (although already mentioned at [the wiki entry about Metadata](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version) we may write about Copasi and how the sbml can be simulated?
+# Software Tools for Simulation
+
+Please find a synopsis about the different simulation tools in the documentation of [group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation).
+
+***
+
+All tools can be found in the [toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox).
