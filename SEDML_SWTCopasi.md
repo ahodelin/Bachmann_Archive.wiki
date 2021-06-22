@@ -4,7 +4,7 @@
 In a first step, a default simulation with standard settings was created using SED-ML WebTools Version 2.4.
 
 1. http://sysbioapps.spdns.org/SED-ML_Web_Tools/Home/Create
-2. upload SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)
+2. upload SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml))
 3. set Start Time 0, End Time 250 -> Simulate
 ![DefaultSimulation_SWR](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/swt_generation/DefaultSimulation.png)
 
