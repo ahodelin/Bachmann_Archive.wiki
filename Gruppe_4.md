@@ -14,6 +14,6 @@ The following pages describe the documentation process to generate the SED-ML fi
   - [Generation in SED-ML Webtools and Copasi](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi)
   - [Generation in Tellurium](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tellurium)
   - [Validation of generated SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)
-- [Test of SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)
+- [Test of SED-ML files and COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)
 - [Integration into COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)
 - [Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)
