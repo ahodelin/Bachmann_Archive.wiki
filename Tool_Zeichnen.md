@@ -6,6 +6,8 @@ Eventually, we used the web-based Newt Editor (v3.0.3) to create the SBGN networ
 
 To validate the generated map, we used the Newt Editor itself, as well as VANTED (v2.8) with the corresponding SGBN-ED plugin (v1.6) [[3](https://doi.org/10.1186/1752-0509-6-139), [4](https://doi.org/10.1186/1471-2105-7-109), [5](https://doi.org/10.1093/bioinformatics/btq407)], Krayon for SBGN (v1.0.1) and  SBGNViz (v2.0) [[2](https://doi.org/10.1371/journal.pone.0128985)].
 
+All tools can be found in [tool box](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox).
+
 
 
 ## References
