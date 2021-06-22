@@ -1,20 +1,10 @@
-# Introduction
+# Testing of SED-ML files
 
-Validation and testing of generated SED ML files is of great importance to ensure reproducibility. This page describes the perfomed validation and testing tasks.
-
-## Validation of SED ML files using SED-ML Web tools
-
-All generated SED ML files of this archive were first individually validated using the "Validate" function of the [SED ML Web tools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) [1]. Subsequently, the validated versions were used for downstream testing and were loaded into the Combine Archive.
-
-| SED-ML file  | Result validation |
-| ------------- | ------------- |
-| ------------- | ------------- |
-| ------------- | ------------- |
-| ------------- | ------------- |
+Testing of generated SED-ML files in a different environment or tool is of great importance to ensure reproducibility and interchangeability. This page describes the performed validation and testing tasks.
 
 ## Testing/interchangeability of validated SED-ML files
 1. The created SED-ML file **SuppFig9.sedml**  to generate the plots for Supplementary Figure 9 were loaded into COPASI vers. 4.31 together with the SBML file. The generated plots can be found [here](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/copasi_test).
-2. The created SED-ML file **Fig4.sedml** to generate the plots for Figure 4 were loaded into SED ML Web tools together with the SBML file. The gerated plots can be found [here](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/swt_test). 
+2. The created SED-ML file **Fig4.sedml** to generate the plots for Figure 4 were loaded into SED ML Web tools together with the SBML file. The generated plots can be found [here](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/swt_test). 
 
 ## Validation of SED-ML files in COMBINE Archive using [run.biosimulations/validate](https://run.biosimulations.org/utils/validate) [1]
 After completion, the SED-ML files of the COMBINE Archive were validated using the Biosimulations SED-ML Validator, as described in [1]. 
@@ -31,7 +21,7 @@ Result:
 Tellurium is able to 
 > Read a COMBINE archive and convert its contents to an inline Omex. [(Tellurium documentation)](https://tellurium.readthedocs.io/en/latest/notebooks.html#combine-inline-omex)
 
-The results are described in the following **Colaboratroy book**.
+The results are described in the following **Colaboratory book**.
 
 
 ## References
