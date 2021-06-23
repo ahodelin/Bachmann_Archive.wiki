@@ -8,7 +8,7 @@
 **[Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1)**
 
 - **[Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)**
-- **[Source of Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)**
+- **[Sources of Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)**
   - **[SBML and extra formats](https://github.com/ahodelin/Bachmann_Archive/wiki/Extra_Formate)**
   - **[Reproducibility](https://github.com/ahodelin/Bachmann_Archive/wiki/Reproduzierbarkeit)**
 - **[Software tools for simulation](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation)**
