@@ -14,6 +14,7 @@
 - **[Software tools for simulation](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation)**
 - **[How to build a Fully Featured COMBINE Archive?](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Aufbau)**
 - **[Communication channels](https://github.com/ahodelin/Bachmann_Archive/wiki/Communication-Channels)**
+- **[Provision of a template for documentation](https://github.com/ahodelin/Bachmann_Archive/wiki/Templates)**
 - **[Schedule (draft)](https://github.com/ahodelin/Bachmann_Archive/wiki/Zeitplan_Ent)**
 - **[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Review-of-Results)**
 - **[COMBINE Archive (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)**
