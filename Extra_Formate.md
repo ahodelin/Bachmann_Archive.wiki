@@ -1,23 +1,27 @@
-# SBML and Extra Files
+# List of SBML and Extra Files
 
+For more information about the source visit [Source of Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)
+
+- Supporting Information from Bachmann *et. all.*
+  - [**msb201150-sup-0002.xml**](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip)
 - JWS Online
-  - [bachmann.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/bachmann.xml): SBML of the model on [JWS Online](https://jjj.mib.ac.uk/models/bachmann/sbml/?download=1)
+  - [**bachmann.xml**](https://jjj.mib.ac.uk/models/bachmann/sbml/?download=1)
+  - [**bachmann.xml**](https://jjj.mib.ac.uk/models/bachmann2/sbml/?download=1)
 
 - BioModels (Bachmann2011_JAK2-STAT5_FeedbackControl)
-  - [BIOMD0000000347_url.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347_url.xml): SBML file of the model on [BioModels](https://www.ebi.ac.uk/biomodels/BIOMD0000000347#Files)
-  - [BIOMD0000000347-20210616-000251.omex](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347-20210616-000251.omex): COMBINE Archive of the model
-  - [BIOMD0000000347.xpp](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.xpp)
-  - [BIOMD0000000347.pdf](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.pdf)
-  - [BIOMD0000000347-biopax3.owl](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347-biopax3.owl)
-  - [BIOMD0000000347.png](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.png)
-  - [BIOMD0000000347.m](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.m)
-  - [BIOMD0000000347.vcml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.vcml)
-  - [BIOMD0000000347_urn.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347_urn.xml)
-  - [BIOMD0000000347-biopax2.owl](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347-biopax2.owl)
-  - [BIOMD0000000347.svg](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000347.svg)
+  - [**BIOMD0000000347_url.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml): SBML L2V4 representation of Bachmann2011_JAK2-STAT5_FeedbackControl
+  - [BIOMD0000000347.xpp](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.xpp): Auto-generated XPP file
+  - [BIOMD0000000347.pdf](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.pdf): Auto-generated PDF file	
+  - [BIOMD0000000347-biopax3.owl](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347-biopax3.owl): Auto-generated BioPAX (Level 3)
+  - [BIOMD0000000347.png](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.png): Auto-generated Reaction graph (PNG)
+  - [BIOMD0000000347.sci](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.sci): Auto-generated Scilab file
+  - [BIOMD0000000347.m](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.m): Auto-generated Octave file
+  - [BIOMD0000000347.vcml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.vcml): Auto-generated VCML file
+  - [**BIOMD0000000347_urn.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_urn.xml): Auto-generated SBML file with URNs
+  - [BIOMD0000000347-biopax2.owl](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347-biopax2.owl): Auto-generated BioPAX (Level 2)
+  - [BIOMD0000000347.svg](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347.svg): Auto-generated Reaction graph (SVG)
   
 - BioModels (Bachmann2011 - Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range)
-  - [Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)
-  - [Bachmann2011.cps](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.cps)
-  - [Bachmann2011.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.sedml)
-  - [BIOMD0000000861-20210617-080121.omex](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/BIOMD0000000861-20210617-080121.omex): COMBINE Archive
+  - [**Bachmann2011.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml): SBML L2V4 Representation of Bachmann2011. (**Selected model to work!**)
+  - [Bachmann2011.cps](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.cps): COPASI file of Bachmann2011
+  - [Bachmann2011.sedml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.sedml): SED-ML file of Bachmann2011
