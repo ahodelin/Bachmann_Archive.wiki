@@ -8,7 +8,7 @@
   - Group 2: Comparison of the provided SBML models, selection and provision of detailed metadata
   - Group 3: Provision of the SBGN model (graphical representation) 
   - Group 4: Provision of at least one SED-ML script (if necessary several)
-- Duration (start/end): 15.06.2021 - 22.06.2021
+- Duration (start/end): 15.06.2021 - 04.07.2021
 - Research sponsor and program or self-financing: BIDS Study
 - Coordination: Abel Hodelin Hernandez
 - Supervisor:  Prof. Dr. Dagmar Waltemath
