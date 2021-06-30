@@ -44,11 +44,11 @@
 - **[Selection of experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)**
 - **[Selection of SED-ML tool(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools)**
 - **[Generation of SED-ML file(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)**
-  - **[Generation in SED-ML Webtools and Copasi](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi)**
+  - **[Generation in SED-ML Webtools and COPASI](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi)**
   - **[Generation in Tellurium](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tellurium)**
-  - **[Validation of generated SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)**
-- **[Test and Validation of SED-ML files and COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)**
-- **[Integration COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)**
+  - **[Validation of SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)**
+- **[Integration into COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)**
+- **[Test of SED-ML files and COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)**
 - **[Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)**
 ***
 - **[Methods / Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)**
