@@ -1,4 +1,4 @@
-## Structure of COMBINE-Archive
+## Structure of COMBINE archive
 Systems biology studies generate many data files for the simulation of biological systems. Such data files can be saved and manage into fully-featured COMBINE archives. These are standardized containers for data files related to a simulation study. The COMBINE archive of a study includes the original publication, model, generated files during the simulation and analyses, and metadata. The most advantage of such a container is the reproducibility of the results of the original work([[1]](https://doi.org/10.12688/f1000research.9379.1)).
 
 The files in a COMBINE archive are organized into folders as follows:
