@@ -41,7 +41,7 @@ We need a teamwork to build the Bachmann Model as a Fully Featured COMBINE Archi
 
 ***
 ***References:***  
-[***[1]***](https://combinearchive.org/index/) the COMBINE community (2017): COMBINE archive. Online verfügbar unter https://combinearchive.org/index/.
+[**[1]**](https://combinearchive.org/index/) the COMBINE community (2017): COMBINE archive. Online verfügbar unter https://combinearchive.org/index/.
 
 ***
 This project was created under the guidance, monitoring and continuous review of [Prof. Dr. Dagmar Waltemath](https://orcid.org/0000-0002-5886-5563)![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
