@@ -6,7 +6,7 @@ The [SED-ML website](http://sed-ml.org/) provides a useful overview of software 
 _Screenshot [SED-ML Tools & Libraries](http://sed-ml.org/showcase.html) 2021-06-21_
 
 ## Review of SED-ML tools
-Based on this overview as well as previous experience, we decided to test several different tools in order to create, edit and export SED-ML files for specific experiments based on the [selected SBML model](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version).
+Based on this overview as well as previous experience, we decided to test several different tools in order to create, edit and export SED-ML files for specific experiments using the [selected SBML model](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version).
 
 ### [JWS Online](https://jjj.bio.vu.nl/) [[2]](https://doi.org/10.1093/bioinformatics/bth200)
 * simulation of (curated) models from the JWS Online database
@@ -18,7 +18,7 @@ Based on this overview as well as previous experience, we decided to test severa
 * browser-based editing of a generated or uploaded SED-ML file to modify simulation
 * option to download the simulation as SED-ML file alone or integrated into a COMBINE archive
 
-### [Copasi](http://copasi.org/)
+### [COPASI](http://copasi.org/)
 * simulation of SBML models either _de novo_ or based on imported SED-ML files
 * modification and extension of the various parameters (species, global quantities, events) and definition of plots via the user interface
 * option to export SED-ML files (however, not including adjustments made to the model; the adjusted model has to be exported and saved separately)
@@ -30,7 +30,8 @@ Based on this overview as well as previous experience, we decided to test severa
 * possibility to combine several conditions in one plot (e.g. wildtype vs. overexpression)
 * modifications of the model (e.g. adjusted parameters for certain experiments) are stored directly in the SED-ML file
 
-Based on our initial tests and given the type of plots to be reproduced, we decided to simulate experiments using SED-ML files generated with tellurium. In addition, we followed the steps taken by Scharm & Waltemath to generate a default simulation using SED-ML WebTools and modify this for a specific figure in Copasi [[4]](https://doi.org/10.12688/f1000research.9379.1). The generation and testing of SED-ML files is described [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML).
+## Selection of SED-ML tools
+Initially, we followed the steps taken by Scharm & Waltemath [[4]](https://doi.org/10.12688/f1000research.9379.1) to generate a default simulation using SED-ML WebTools and modify this for a specific experiment in COPASI. However, given the type of plots to be created, we eventually decided to generate SED-ML files with tellurium in order to reproduce the experiments presented by Bachman _et al._ [[5]](https://doi.org/10.1038/msb.2011.50). The generation, validation and testing of SED-ML files is described in more detail [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML).
 
 ## References
 [1] Waltemath, D. _et al._ Reproducible computational biology experiments with SED-ML--the Simulation Experiment Description Markup Language. BMC Syst Biol **5**, 198 (2011), [https://doi.org/10.1186/1752-0509-5-198](https://doi.org/10.1186/1752-0509-5-198)
@@ -40,3 +41,5 @@ Based on our initial tests and given the type of plots to be reproduced, we deci
 [3] Choi, K. _et al._ Tellurium: An extensible python-based modeling environment for systems and synthetic biology. Biosystems **171**, 74-79 (2018), [https://doi.org/10.1101/054601](https://doi.org/10.1101/054601)
 
 [4] Scharm, M. and Waltemath, D. A fully featured COMBINE archive of a simulation study on syncytial mitotic cycles in Drosophila embryos. F1000Research **5**, 2421 (2016). [https://doi.org/10.12688/f1000research.9379.1](https://doi.org/10.12688/f1000research.9379.1)
+
+[5] Bachmann, J. _et al._ Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range. Molecular Systems Biology **7**, 516 (2011). [https://doi.org/10.1038/msb.2011.50](https://doi.org/10.1038/msb.2011.50)
