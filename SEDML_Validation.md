@@ -1,6 +1,6 @@
 # Validation of SED-ML files
 
-## Validation of SED-ML files using [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools)
+## [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools)
 
 All generated SED-ML files were first individually validated using the "Validate" function of [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools/Home/Validate). 
 
@@ -20,7 +20,7 @@ All generated SED-ML files were first individually validated using the "Validate
 
 3. fix SED-ML file by clicking "Fix Common Errors"
 
-![SEDKLValidation](https://user-images.githubusercontent.com/86002179/122831230-dd7b7280-d2e9-11eb-8b4b-ea1ce24143b8.png)
+![SEDMLValidation](https://user-images.githubusercontent.com/86002179/122831230-dd7b7280-d2e9-11eb-8b4b-ea1ce24143b8.png)
  
 4. download modified and validated SED-ML file
 5. use validated SED-ML files for downstream applications (COMBINE archive, [Testing](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test))
