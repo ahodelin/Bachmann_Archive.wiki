@@ -6,7 +6,7 @@ For more information about the source visit [Source of Bachmann model](https://g
   - [**msb201150-sup-0002.xml**](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip)
 - JWS Online
   - [**bachmann.xml**](https://jjj.mib.ac.uk/models/bachmann/sbml/?download=1)
-  - [**bachmann.xml**](https://jjj.mib.ac.uk/models/bachmann2/sbml/?download=1)
+  - [**bachmann2.xml**](https://jjj.mib.ac.uk/models/bachmann2/sbml/?download=1)
 
 - BioModels (Bachmann2011_JAK2-STAT5_FeedbackControl)
   - [**BIOMD0000000347_url.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000347.2?filename=BIOMD0000000347_url.xml): SBML L2V4 representation of Bachmann2011_JAK2-STAT5_FeedbackControl
