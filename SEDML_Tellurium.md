@@ -51,11 +51,11 @@ phrasedml_str = """
 Figure 3A and 3C show model simulations for various parameters (pJAK2, pEPOR, tSTAT5, pSTAT5, CIS, SOCS3, CISRNA, SOCS3RNA) in combination with experimental data used for model calibration.
 
 * The [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
-* The plots for pJAK2, pEPOR and tSTAT5 could not be reproduced since the definition for these parameters is missing from the model itself. 
 * A time course simulation from 0-250 min _(sim1)_ was defined and applied to the model, generating _task1_.
 * Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
+* The plots for pJAK2, pEPOR and tSTAT5 could not be reproduced since these parameters are not included in the model. 
 
-![ExamplePlot3psTAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig3/Fig3A_pSTAT5.png)
+![ExamplePlot3pSTAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig3/Fig3A_pSTAT5.png)
 
 _Example plot showing time course of pSTAT5_
 
@@ -70,11 +70,11 @@ Figure 4 shows model simulations for various parameters (SOCS3, CIS, pJAK2, pEPO
 * To simulate the wildtype condition, the [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
 * To simulate the overexpression of SOCS3 and CIS, two new models were created based on _model1_, where the parameters SOCS3oe and CISoe were set to 1 to create _model2_ and _model3_, respectively. In addition, the initial concentrations for SOCS3 and CIS were roughly set to maximum values for each molecule based on the plots generated. 
 * The overexpression of SHP1 could not be reproduced since a corresponding parameter (SHP1oe) was not available in the model (nor in any other Bachmann model files). 
-* The plots for pJAK2 and pEPOR could not be reproduced since the definition for these parameters is missing from the model itself as described above.
 * A time course simulation from 0-120 min was defined _(sim1)_ and applied to each model, generating _task1-3_.
 * Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
+* The plots for pJAK2 and pEPOR could not be reproduced since these parameters are not included in the model.
 
-![ExamplePlot4psTAT5SOCSoe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Top_pSTAT5.png)![ExamplePlot4psTAT5CISoe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Middle_pSTAT5.png)
+![ExamplePlot4pSTAT5SOCS3oe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Top_pSTAT5.png)![ExamplePlot4pSTAT5CISoe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Middle_pSTAT5.png)
 
 _Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - blue line), with SOCS3 overexpression (left, task2 - orange line) or with CIS overexpression (right, task3 - orange line)_
 
@@ -86,7 +86,17 @@ _Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - b
 
 ## [Figure 5A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0005)
 
-_Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - blue line) or with CIS overexpression (task3 - orange line)_
+Figure 4 shows model simulations for npSTAT5 under different experimental conditions (wildtype, SOCS3 overexpression, CIS overexpression) at 
+Epo levels of 10−6.78 U/cell.
+* To simulate the wildtype condition, the [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
+* To simulate the overexpression of SOCS3 and CIS, two new models were created based on _model1_, where the parameters SOCS3oe and CISoe were set to 1 to create _model2_ and _model3_, respectively. In addition, the initial concentrations for SOCS3 and CIS were roughly set to maximum values for each molecule based on the plots generated.
+* A time course simulation from 0-80 min was defined _(sim1)_ and applied to each model, generating _task1-3_.
+* Plots and reports for npSTAT5 were defined based on the plots presented in the Bachmann paper. 
+* It was not clear whether and how to modify Epo levels for this experiment. We tried to set `epo_level=1.2E-7` as indicated in the supplementary material but got similar results to using the model as is (not shown), which is not identical to the published figure.
+
+![ExamplePlot5npSTAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig5/Fig5A_npSTAT5.png)
+
+_Example plot showing npSTAT5 concentrations under wildtype conditions (task1 - blue line), with SOCS3 overexpression (task2 - orange line) or with CIS overexpression (task3 - green line)_
 
 [Fig5: Colab Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig5_v2.ipynb)
 
@@ -95,6 +105,8 @@ _Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - b
 [Fig5: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/Fig5)
 
 ## [Figure 6A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0006)
+
+Figure 6A (bottom) shows model simulations for npSTAT5 for two exemplary Epo concentrations (I - basal, II - acute) in different experimental conditions (wildtype, SOCS3 knockout, CIS knockout, SOCS3/CIS double knockout). We could not reproduce the experiment at this stage, because we were not sure how to create a knockout simulation or how to modify Epo levels.
 
 ## [Supplementary Figure 9](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-sup-0001)
 
