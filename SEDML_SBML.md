@@ -12,7 +12,7 @@ SED-ML documents contain five major elements:
 
 Further information regarding the specifications of the latest release L1V3 can be found on the [SED-ML website](http://sed-ml.org/). 
 
-## Generation model simulations
+## Creation of SED-ML files
 
 Initially, we decided to follow the steps taken by Scharm & Waltemath [[2]](https://doi.org/10.12688/f1000research.9379.1) to generate a default simulation using [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) and modify this for a specific experiment in [Copasi](http://copasi.org/). This approach is documented in more detail [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi).
 
