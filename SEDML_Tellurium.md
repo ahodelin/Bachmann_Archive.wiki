@@ -84,10 +84,10 @@ _Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - b
 
 [Fig4: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/Fig4)
 
-## [Figure 5A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0005)
+## [Figure 5](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0005)
 
-Figure 4 shows model simulations for npSTAT5 under different experimental conditions (wildtype, SOCS3 overexpression, CIS overexpression) at 
-Epo levels of 10−6.78 U/cell.
+Figure 5A shows model simulations for npSTAT5 under different experimental conditions (wildtype, SOCS3 overexpression, CIS overexpression) at 
+Epo levels of 10^−6.78 U/cell.
 * To simulate the wildtype condition, the [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
 * To simulate the overexpression of SOCS3 and CIS, two new models were created based on _model1_, where the parameters SOCS3oe and CISoe were set to 1 to create _model2_ and _model3_, respectively. In addition, the initial concentrations for SOCS3 and CIS were roughly set to maximum values for each molecule based on the plots generated.
 * A time course simulation from 0-80 min was defined _(sim1)_ and applied to each model, generating _task1-3_.
@@ -104,11 +104,20 @@ _Example plot showing npSTAT5 concentrations under wildtype conditions (task1 - 
 
 [Fig5: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/Fig5)
 
-## [Figure 6A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0006)
+## [Figure 6](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0006)
 
-Figure 6A (bottom) shows model simulations for npSTAT5 for two exemplary Epo concentrations (I - basal, II - acute) in different experimental conditions (wildtype, SOCS3 knockout, CIS knockout, SOCS3/CIS double knockout). We could not reproduce the experiment at this stage, because we were not sure how to create a knockout simulation or how to modify Epo levels.
+Figure 6A (bottom) shows model simulations for npSTAT5 for two exemplary Epo concentrations (I - basal, II - acute) in different experimental conditions (wildtype, SOCS3 knockout, CIS knockout, SOCS3/CIS double knockout). We could not reproduce the experiment at this stage, because we were not sure how to create a knockout simulation or how to simulated changing Epo levels.
 
 ## [Supplementary Figure 9](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-sup-0001)
+
+* The [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
+* A time course simulation from 0-250 min _(sim1)_ was defined and applied to the model, generating _task1_.
+* Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
+* We did not attempt to simulate the "extrinsic noise" described in the [Supplementary Information, page 12](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf).
+
+![ExamplePlot5STAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/SuppFig9/SuppFig9_STAT5.png)
+
+_Example plot showing pSTAT5 dynamics_
 
 [SuppFig9: Colab Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_SuppFig9_v3.ipynb)
 
