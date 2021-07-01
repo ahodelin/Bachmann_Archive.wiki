@@ -3,14 +3,13 @@
 |-----------|---------------------|-----------|--------------------|
 |A||||
 |B||||
-|BioPAX|Biological Pathway Exchange|RDF/OWL-basierte Standardsprache zur Darstellung biologischer Pathways auf molekularer und zellulärer Ebene; Austausch von Daten zu biologischen Pathways|http://www.biopax.org/|
+|BioPAX|Biological Pathway Exchange|RDF/OWL-based standard language to represent biological pathways at the molecular and cellular level. Its major use is to facilitate the exchange of pathway data. |http://www.biopax.org/|
 |Bottom-up Approach||||
 |C||||
-|cellML||XML-basiertes Format für die Speicherung und den Austausch von computerbasierten mathematischen Modellen.|https://www.cellml.org/|
-|ChEBI|Chemical Entities of Biological Interest|Dictionary of molecular entities focused on ‘small’ chemical compounds|https://www.ebi.ac.uk/chebi/|
+|cellML||Open standard based on the XML markup language to store and exchange computer-based mathematical models.|https://www.cellml.org/|
 |ChEBI|Chemical Entities of Biological Interest|Chemical Entities of Biological Interest (ChEBI) is a freely available dictionary of molecular entities focused on ‘small’ chemical compounds.|https://www.ebi.ac.uk/chebi/|
-|COMBINE|COmputational MOdeling in BIology NEtwork|globals Netzwerk von Wissenschaftlern, Softwareentwicklern, Fundern, Journals um gemeinsam interoperable Standards für Modellierung von biologischen (und medizinischen) Netzwerken zu entwickeln|http://co.mbine.org/|
-|COMBINE Archive||eine einzelne Datei, die die verschiedenen für ein Modellierungs- und Simulationsprojekt erforderlichen Dokumente und alle relevanten Informationen bündelt. kodiert mit dem Open Modeling EXchange-Format (OMEX)|http://co.mbine.org/standards/omex|
+|COMBINE|COmputational MOdeling in BIology NEtwork|Initiative to coordinate the development of the various community standards and formats for computational models.|http://co.mbine.org/|
+|COMBINE Archive||A COMBINE archive is a single file containing the various documents (and in the future, references to documents), necessary to reproduce a simulation study, providing a model and all associated data and procedures. The archive is encoded using the Open Modeling EXchange format (OMEX).|http://co.mbine.org/standards/omex|
 |COPASI||Biochemical System Simulator|http://copasi.org/|
 |D||||
 |DCMI|Dublin Core Metadata Initiative|The Dublin Core™ Metadata Initiative supports innovation in metadata design and best practices. DCMI is supported by its members and is a project of ASIS&T.|https://www.dublincore.org/specifications/dublin-core/dcmi-terms/|
@@ -45,7 +44,7 @@
 |Observation function|Observation function / Observables|||
 |ODE|ordinary differential equation|gewöhnliche Differentialgleichung|https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Differentialgleichung|
 |OMEX|Open Modeling EXchange format|Open Modeling EXchange format (OMEX), together with the use of other standard formats from the Computational Modeling in Biology Network (COMBINE), is the basis of the COMBINE Archive, a single file that supports the exchange of all the information necessary for a modeling and simulation experiment in biology. An OMEX file is a ZIP container that includes a manifest file, listing the content of the archive, an optional metadata file adding information about the archive and its content, and the files describing the model.|http://co.mbine.org/specifications/omex.version-1|https://fairsharing.org/FAIRsharing.27tnee
-|OMICS|disciplines in biology whose names end in the suffix -omics, such as genomics, proteomics, metabolomics, metagenomics and transcriptomics.||https://en.wikipedia.org/wiki/Omics|
+|OMICS||disciplines in biology whose names end in the suffix -omics, such as genomics, proteomics, metabolomics, metagenomics and transcriptomics.|https://en.wikipedia.org/wiki/Omics|
 |P||||
 |Parameter||||
 |Parameterschätzung / Fitting||||
