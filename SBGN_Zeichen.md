@@ -30,6 +30,24 @@ While creating the diagram we encountered the problem that membrane-spanning mac
 **TODO: validate in newt, check with different tools? **
 
 ## Beautify
+After the new SBGN network successfully passed validation arious tools (cf. above) we ...TODO
+
+We decided to keep the comprehensive structure of the SBGN map without further reduction of biological components or reactions to enable readers retracing the complex Ordinary Differential Equation (ODE) model. In order to make the SBGN map visually appealing and improve readibility we manually enhanced it by the following steps:
+
+1) Removal of ports
+2) Rearrangement of proteins and compartements
+3) Horizontal and/or vertical alignment of entity pool nodes, process nodes and logical operators 
+4) Adaptation of label sizes
+5) Redirection of connecting arcs
+
+As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question is aims to communicate. Therefore, we sought alignment with the other groups before chosing the colors.
+
+_**Figure 3:** SGBN map before beautification step_ 
+
+
+_**Figure 4:** Beautified SBGN map_ 
+
+
 **TODO: explain what happened, add before and after picture, keep both sbgn files in git as seperate files? or reference commits?**
 
 
