@@ -48,10 +48,10 @@ phrasedml_str = """
 
 
 ## [Figure 3](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0003)
-Figure 3 shows mode
+Figure 3A and 3C show model simulations for various parameters (pJAK2, pEPOR, tSTAT5, pSTAT5, CIS, SOCS3, CISRNA, SOCS3RNA) in combination with experimental data used for model calibration.
 
 * The [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
-* The plots for pJAK2, pEPOR and tSTAT5 could not be reproduced since the definition for these parameters is missing from the model itself. This is most likely due to the fact that, for instance, pEPOR is composed of several model parameters - p1EpoRpJAK2, p2EpoRpJAK2, p12EpoRpJAK2. Information on how to derive these from existing model parameters is included in the supplementary material ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)), however, given the time frame we did not attempt to include this in the simulation at this stage. As far as we could tell, this information was not included in the model.
+* The plots for pJAK2, pEPOR and tSTAT5 could not be reproduced since the definition for these parameters is missing from the model itself. 
 * A time course simulation from 0-250 min _(sim1)_ was defined and applied to the model, generating _task1_.
 * Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
 
@@ -105,8 +105,9 @@ _Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - b
 [SuppFig9: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/SuppFig9)
 
 ## Issues
+* The plots for pJAK2, pEPOR and tSTAT5 (e.g., Fig3, Fig4) could not be generated since the definition for these parameters is missing from the model itself. This is most likely due to the fact that, for instance, pEPOR is composed of several model parameters - p1EpoRpJAK2, p2EpoRpJAK2, p12EpoRpJAK2. Information on how to derive these from existing model parameters is included in the supplementary material ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)). However, given the time frame we did not attempt to include this in the simulation at this stage. As far as we could tell, this information was not included in the model itself.
 * Many figures (e.g. Figure 4) contain experimental data in addition to model simulations. Although this data is referenced as supplementary material in the online version of the paper, we did not include this in our plots.
-* The ranges of the y axes do not correspond to the plots included in the manuscript. 
+* The ranges of the y axes do not correspond to the plots included in the paper. This may be due to the fact that the paper shows model outputs based on observation functions ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)), but this information is not included in the model itself. 
 
 ## References
 
