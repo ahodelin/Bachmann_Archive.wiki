@@ -30,11 +30,10 @@ While creating the diagram we encountered the problem that membrane-spanning mac
 **TODO: validate in newt, check with different tools? **
 
 ## Beautify
-After the created SBGN network successfully passed validation with various tools (cf. above) we ...
+After the created SBGN network successfully passed validation with various tools (cf. above) visual attractiveness was still limited.
 
-
-_**Figure 3:** SGBN map before beautification step_ 
-
+![BachmannPD_newt](https://user-images.githubusercontent.com/86065680/124180198-2b476600-dab4-11eb-85a0-7ba5748e92ef.png)
+_**Figure 3:** SGBN map in Newt Editor after validation_
 
 We decided to keep the comprehensive structure of the SBGN map without further reduction of biological components or reactions to enable readers retracing the complex Ordinary Differential Equation (ODE) model. In order to make the SBGN map visually appealing and improve readibility we manually enhanced it by the following steps:
 
@@ -44,16 +43,10 @@ We decided to keep the comprehensive structure of the SBGN map without further r
 4) Adaptation of label sizes
 5) Redirection of connecting arcs
 
-As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question is aims to communicate. Therefore, we sought alignment with the other groups before chosing the colors.
+As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question it aims to communicate. After alignment with the full team we decided to highlight the roles of the two transcriptional negative feedback regulators of the suppressor of cytokine signaling (SOCS) family, CIS and SOCS3, with color.
 
-
-
-
-_**Figure 4:** Beautified SBGN map_ 
-
-
-**TODO: explain what happened, add before and after picture, keep both sbgn files in git as seperate files? or reference commits?**
-
+![BachmannPD_beautified](https://user-images.githubusercontent.com/86065680/124179915-be33d080-dab3-11eb-9ed1-fe8b6e6c492a.png)
+_**Figure 4:** SGBN map beautified in Newt Editor_ 
 
 ## Provided file formats for Bachmann Archive
 The idea of this project is to generate reusable and shareable standardised information and provide it to the community. Thus, we decided to provide as many useful file formats as possible. First of all, we provided a SBGN-ML file. Since some tools in the community may not be maintained very well and the latest version of SBGN-ML was published quite recently, we decided to publish the SBGN-ML in both versions, i.e. 0.2 and 0.3 [[5](https://doi.org/10.1515/jib-2020-0016)]. **TODO: are they really that different? abwärtskompatibiliät? andererseits vanted versagt ja defintiv! diff beider files ist nicht so wild** Second, we uploaded the .nwt file to allow importing and editing using the Newt Editor. Third, we exported graphic formats, i.e. Inkscape Scalable Vector Graphics (SVG) and Portable Network Graphics (PNG).
