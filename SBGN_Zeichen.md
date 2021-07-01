@@ -21,7 +21,7 @@ The web tool Newt was used to develop the SBGN network representing the Bachmann
 
 To create the first draft of the Bachmann model as an SBGN network, all necessary biological components where identified and added to the map. Then, all important reactions where represented by adding appropriate arcs. 
 
-**TODO: In favour of clarity, the different phosphorylation states of the JAK2 EpoR complex (p1EpoRpJAK2, p2EpoRpJAK2 and p12EpoRpJAK2) where summarised. Thus, we could merge some arcs further improving readability. 
+**TODO: In favour of clarity, the different phosphorylation states of the JAK2 EpoR complex (p1EpoRpJAK2, p2EpoRpJAK2 and p12EpoRpJAK2) where summarised. Thus, we could merge some arcs further improving readability.
 
 While creating the diagram we encountered the problem that membrane-spanning macromolecules can only be assigned to one cell compartment, whereas their parts are actually located in different compartments. The current level 1 specification for Process Description language does not provide a solution and postponed this issue to a future specification level. However, the level 1 specification states three workaround all coming with a trade-off [[4](https://dx.doi.org/10.1515/jib-2019-0022)]. We decided to add a membrane compartment, which contains part of the receptor. **TODO: complex drum herum?? **
 
@@ -30,7 +30,11 @@ While creating the diagram we encountered the problem that membrane-spanning mac
 **TODO: validate in newt, check with different tools? **
 
 ## Beautify
-After the new SBGN network successfully passed validation arious tools (cf. above) we ...TODO
+After the created SBGN network successfully passed validation with various tools (cf. above) we ...
+
+
+_**Figure 3:** SGBN map before beautification step_ 
+
 
 We decided to keep the comprehensive structure of the SBGN map without further reduction of biological components or reactions to enable readers retracing the complex Ordinary Differential Equation (ODE) model. In order to make the SBGN map visually appealing and improve readibility we manually enhanced it by the following steps:
 
@@ -42,7 +46,7 @@ We decided to keep the comprehensive structure of the SBGN map without further r
 
 As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question is aims to communicate. Therefore, we sought alignment with the other groups before chosing the colors.
 
-_**Figure 3:** SGBN map before beautification step_ 
+
 
 
 _**Figure 4:** Beautified SBGN map_ 
