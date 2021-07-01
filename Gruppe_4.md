@@ -1,4 +1,4 @@
-## Intro
+# Summary
 
 As **[Damian Conway](https://en.wikipedia.org/wiki/Damian_Conway)** said:
 > Documentation is a love letter that 
@@ -8,6 +8,7 @@ The following pages document the process of creating the SED-ML files of this ar
 
 ## Table of contents
 
+- [Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)
 - [Selection of experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)
 - [Selection of SED-ML tool(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools)
 - [Generation of SED-ML file(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)
