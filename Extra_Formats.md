@@ -2,7 +2,7 @@
 
 For more information about the source visit [Source of Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)
 
-- Supporting Information from Bachmann *et. all.*
+- Supporting Information from Bachmann *et al.([[1]](https://doi.org/10.1038/msb.2011.50))*
   - [**msb201150-sup-0002.xml**](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0002.zip)
 - JWS Online
   - [**bachmann.xml**](https://jjj.mib.ac.uk/models/bachmann/sbml/?download=1)
@@ -25,3 +25,6 @@ For more information about the source visit [Source of Bachmann model](https://g
   - [**Bachmann2011.xml**](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.xml): SBML L2V4 Representation of Bachmann2011. (**Selected model to work!**)
   - [Bachmann2011.cps](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.cps): COPASI file of Bachmann2011
   - [Bachmann2011.sedml](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.sedml): SED-ML file of Bachmann2011
+
+## References
+**[1]** Bachmann, J., Raue, A., Schilling, M. _et al._ Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range. _Molecular Systems Biology_ **7**, 516 (2011). [https://doi.org/10.1038/msb.2011.50](https://doi.org/10.1038/msb.2011.50)
