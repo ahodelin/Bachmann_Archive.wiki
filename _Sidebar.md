@@ -42,6 +42,7 @@
 ***
 **[Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
 
+- **[Synopsis Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-4)**
 - **[Selection of experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)**
 - **[Selection of SED-ML tool(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools)**
 - **[Generation of SED-ML file(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)**
