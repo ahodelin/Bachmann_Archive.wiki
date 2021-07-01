@@ -1,5 +1,19 @@
 ## Initial situation
-Before creating the SBGN network, the web was carefully searched for available, re-useable SBGN networks representing the Bachmann model. Since the search was not providing any useful results, we tried to re-use SBML representations of the Bachmann model researched by group 2 by importing them into several SGBN editors. This step did not yield satisfying results either, thus, the SBGN network was developed from scratch. 
+Before creating the SBGN network, the web was carefully searched for available, re-useable SBGN networks representing the Bachmann model. Since the search was not providing any useful results, we tried to re-use the SBML representation of the Bachmann model researched by group 2 by importing it into several SGBN editors. 
+
+![Screenshot Newt Editor Import](https://user-images.githubusercontent.com/86014373/124152511-e4e20f00-da93-11eb-96a9-d1c4d3cbb283.png)
+
+_**Figure 1:** Screenshot SBML Import in Newt Editor_ 
+
+As shown above, the import into Newt Editor yielded a complex and confusing network. Amongst other drawbacks, there was no distinction between the different types of modulation. The nuclear compartment was not integrated into the cytoplasma and the source for production and the sink for degradation weren't associated with neither of the compartments.
+
+Next we tried the import into VANTED using the SGBN-ED add-on producing an even worse starting point. As shown below, some of the problems were the display of certain macromolecules as unspecified entities or process nodes displayed as rounded rectangles. Correcting or specifying each node and each arc did seemed error-prone.
+
+![Screenshot SBGN-ED Import](https://user-images.githubusercontent.com/86014373/124154311-a9484480-da95-11eb-9ba6-e36e552407b5.png)
+
+_**Figure 2:** Screenshot SBML Import in VANTED Editor using SBGN-ED add-on_ 
+
+Since this step did not yield any satisfying results, the SBGN network was developed from scratch. 
 
 
 ## Drafting the SBGN network
@@ -13,7 +27,7 @@ While creating the diagram we encountered the problem that membrane-spanning mac
 
 
 ## Validation and testing?
-**TODO: validate in newt, check with different tools? talk to Clemens? **
+**TODO: validate in newt, check with different tools? **
 
 ## Beautify
 **TODO: explain what happened, add before and after picture, keep both sbgn files in git as seperate files? or reference commits?**
