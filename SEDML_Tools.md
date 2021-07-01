@@ -1,5 +1,5 @@
 # Selection of SED-ML tool(s)
-## Overview
+
 The [SED-ML website](http://sed-ml.org/) provides a useful overview of software tools and libraries to work with SED-ML [[1]](https://doi.org/10.1186/1752-0509-5-198), including a brief description and information on supported model languages. 
 
 ![ScreenshotSEDML](https://user-images.githubusercontent.com/86002179/122811390-b6647700-d2d0-11eb-9bc4-9292e1602780.png)
