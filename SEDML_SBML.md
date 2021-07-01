@@ -14,9 +14,9 @@ Further information regarding the specifications of the latest release L1V3 can 
 
 ## Creation of SED-ML files
 
-Initially, we decided to follow the steps taken by Scharm & Waltemath [[2]](https://doi.org/10.12688/f1000research.9379.1) to generate a default simulation using [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) and modify this for a specific experiment in [Copasi](http://copasi.org/). This approach is documented in more detail [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi).
+Initially, we decided to follow the steps taken by Scharm & Waltemath [[2]](https://doi.org/10.12688/f1000research.9379.1) to generate a default simulation using [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) and modify this for a specific experiment in [COPASI](http://copasi.org/). This approach is documented in more detail [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi).
 
-Copasi's support for SED-ML files, however, is limited to simulations using only one model. It is often necessary though to combine different model setups in one simulation, e.g. to compare a wildtype and overexpression condition. 
+COPASI's support for SED-ML files, however, is limited to simulations using only one model. It is often necessary though to combine different model setups in one simulation, e.g. to compare a wildtype and overexpression condition. 
 
 We therefore generated experiment-specific SED-ML files using an alternative tool, tellurium, a python-based environment to build, analyse, simulate and reproduce biological models [[3]](https://doi.org/10.1101/054601). This approach is documented in more detail [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tellurium).
 
