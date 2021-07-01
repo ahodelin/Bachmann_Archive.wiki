@@ -53,7 +53,6 @@
 - **[Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)**
 ***
 - **[Methods / Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)**
-- **[Results](https://github.com/ahodelin/Bachmann_Archive/wiki/Results)**
-- **[Discussion / Limitations](https://github.com/ahodelin/Bachmann_Archive/wiki/Discussion_Limitations)**
+- **[Discussion / Limitations / Results](https://github.com/ahodelin/Bachmann_Archive/wiki/Discussion_Limitations)**
 - **[Glossary](https://github.com/ahodelin/Bachmann_Archive/wiki/glossary)**
 
