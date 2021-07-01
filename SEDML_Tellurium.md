@@ -15,7 +15,7 @@ Guided by examples in the [tellurium documentation](https://tellurium.readthedoc
 
 _-> note: models can also be loaded via URLs; however, for the purpose of the COMBINE archive we decided to load it from the SBML file stored locally_
 
-5. create phraSEDML [[2]](https://doi:10.1142/S021972001> 6500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) need to be specified
+5. create phraSEDML [[2]](https://doi.org/10.1142/S0219720016500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) need to be specified
   * model: specify model and any modifications (e.g. changes to parameters)
   * simulation: specify time course simulation (start time, end time, intervals)
   * task: specify tasks, i.e. running a simulation on a model
@@ -48,33 +48,63 @@ phrasedml_str = """
 
 
 ## [Figure 3](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0003)
+Figure 3 shows mode
+
+* The [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
+* The plots for pJAK2, pEPOR and tSTAT5 could not be reproduced since the definition for these parameters is missing from the model itself. This is most likely due to the fact that, for instance, pEPOR is composed of several model parameters - p1EpoRpJAK2, p2EpoRpJAK2, p12EpoRpJAK2. Information on how to derive these from existing model parameters is included in the supplementary material ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)), however, given the time frame we did not attempt to include this in the simulation at this stage. As far as we could tell, this information was not included in the model.
+* A time course simulation from 0-250 min _(sim1)_ was defined and applied to the model, generating _task1_.
+* Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
+
+![ExamplePlot3psTAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig3/Fig3A_pSTAT5.png)
+
+_Example plot showing time course of pSTAT5_
+
+[Fig3: Colab Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig3_v2.ipynb)
+
+[Fig3: SED-ML file](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/Fig3.sedml)
+
+[Fig3: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/Fig3)
 
 ## [Figure 4](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0004)
 Figure 4 shows model simulations for various parameters (SOCS3, CIS, pJAK2, pEPOR, SHP1, pSTAT5) in different experimental conditions (wildtype, SOCS3 overexpression, CIS overexpression, SHP1 overexpression).
 * To simulate the wildtype condition, the [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
 * To simulate the overexpression of SOCS3 and CIS, two new models were created based on _model1_, where the parameters SOCS3oe and CISoe were set to 1 to create _model2_ and _model3_, respectively. In addition, the initial concentrations for SOCS3 and CIS were roughly set to maximum values for each molecule based on the plots generated. 
 * The overexpression of SHP1 could not be reproduced since a corresponding parameter (SHP1oe) was not available in the model (nor in any other Bachmann model files). 
-* The plots for pJAK2 and pEPOR could not be reproduced since the definition for these parameters is missing from the model itself. This is most likely due to the fact that, for instance, pEPOR is composed of several model parameters - p1EpoRpJAK2, p2EpoRpJAK2, p12EpoRpJAK2. Information on how to derive these from existing model parameters is included in the supplementary material ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)), however, given the time frame we did not attempt to include this in the simulation at this stage. As far as we could tell, this information was not included in the model.
-* A time course simulation from 0-120 min was defined and applied to each model, generating _task1-3_.
-* Plots for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
+* The plots for pJAK2 and pEPOR could not be reproduced since the definition for these parameters is missing from the model itself as described above.
+* A time course simulation from 0-120 min was defined _(sim1)_ and applied to each model, generating _task1-3_.
+* Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
 
-![ExamplePlotpsTAT5CISoe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Middle_pSTAT5.png)
+![ExamplePlot4psTAT5SOCSoe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Top_pSTAT5.png)![ExamplePlot4psTAT5CISoe](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Fig4_Middle_pSTAT5.png)
+
+_Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - blue line), with SOCS3 overexpression (left, task2 - orange line) or with CIS overexpression (right, task3 - orange line)_
+
+[Fig4: Colab Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig4_v3.ipynb)
+
+[Fig4: SED-ML file](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/Fig4.sedml)
+
+[Fig4: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/Fig4)
+
+## [Figure 5A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0005)
 
 _Example plot showing pSTAT5 concentrations under wildtype conditions (task1 - blue line) or with CIS overexpression (task3 - orange line)_
 
-[Colaboratory Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig4_v3.ipynb)
+[Fig5: Colab Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig5_v2.ipynb)
 
-[SED-ML file](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/Fig4.sedml)
+[Fig5: SED-ML file](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/Fig5.sedml)
 
-[Tellurium Plots](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/Fig4/Figure2_Repro_Fig4.v1.pdf)
-
-## [Figure 5A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0005)
+[Fig5: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/Fig5)
 
 ## [Figure 6A](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-fig-0006)
 
 ## [Supplementary Figure 9](https://www.embopress.org/doi/full/10.1038/msb.2011.50#msb201150-sup-0001)
 
-## General Issues
+[SuppFig9: Colab Notebook](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_SuppFig9_v3.ipynb)
+
+[SuppFig9: SED-ML file](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SuppFig9.sedml)
+
+[SuppFig9: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/SuppFig9)
+
+## Issues
 * Many figures (e.g. Figure 4) contain experimental data in addition to model simulations. Although this data is referenced as supplementary material in the online version of the paper, we did not include this in our plots.
 * The ranges of the y axes do not correspond to the plots included in the manuscript. 
 
