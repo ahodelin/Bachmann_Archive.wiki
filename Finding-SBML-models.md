@@ -24,7 +24,7 @@ A list of the additionally provided files can be found withon the pages of [grou
 * ["bachmann et al sbml model"](https://www.google.com/search?q=bachmann+et+al+sbml+model&client=firefox-b-e&ei=rfbNYIiGAYSZsAfQxobwAg&oq=bachmann+et+al+sbml+model&gs_lcp=Cgdnd3Mtd2l6EAMyBQghEKABMgUIIRCgAVCED1iED2C_EGgBcAB4AIABmgGIAawCkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwjIkOaJ7KPxAhWEDOwKHVCjAS4Q4dUDCA0&uact=5)
 * ["bachmann model jak stat simulation"](https://www.google.com/search?q=bachmann+model+jak+stat+simulation&client=firefox-b-e&ei=4_bNYNCmKcLnsAfYupuYBQ&oq=bachmann+model+jak+stat+simulation&gs_lcp=Cgdnd3Mtd2l6EANQ2RdY2Rdgzx1oAXAAeACAAXuIAe8BkgEDMC4ymAEAoAEBqgEHZ3dzLXdpesABAQ&sclient=gws-wiz&ved=0ahUKEwiQpO6j7KPxAhXCM-wKHVjdBlMQ4dUDCA0&uact=5).
 
-So additional SMBL-sources could be identified via search engine quest.
+No additional SMBL-sources could be identified via search engine quest.
 
 ***
 
