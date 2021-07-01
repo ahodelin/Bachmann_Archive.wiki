@@ -30,6 +30,7 @@
 - **[Improving metadata annotations](https://github.com/ahodelin/Bachmann_Archive/wiki/Annotation_G2)**
 - **[Finalization SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)**
 - **[Group 2 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_2_members)**
+- **[Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)**
 ***
 **[Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3)**
 
