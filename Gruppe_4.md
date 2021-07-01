@@ -4,7 +4,7 @@ As **[Damian Conway](https://en.wikipedia.org/wiki/Damian_Conway)** said:
 > Documentation is a love letter that 
 > you write to your future self.
 
-The following pages describe the documentation process to generate the SED-ML files of this archive.
+The following pages document the process of creating the SED-ML files of this archive.
 
 ## Table of contents
 
@@ -13,7 +13,7 @@ The following pages describe the documentation process to generate the SED-ML fi
 - [Generation of SED-ML file(s)](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML)
   - [Generation in SED-ML Webtools and Copasi](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SWTCopasi)
   - [Generation in Tellurium](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tellurium)
-  - [Validation of generated SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)
+  - [Validation of SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)
 - [Test of SED-ML files and COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)
 - [Integration into COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)
 - [Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)
