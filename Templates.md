@@ -58,6 +58,5 @@ We have created this Wiki as a template for the documentation. It aims the organ
 - **Group 4 members**
 ***
 - **Methods / Toolbox**
-- **Results**
-- **Discussion / Limitations**
+- **Discussion / Limitations / Results**
 - **Glossary**
