@@ -2,9 +2,9 @@
 Communication is central to all meaningful collaboration and teamwork and it keeps a whole organization moving. We have used formal and informal channels for communication with each other.
 - Formal channels to assign tasks and monitoring the work.
   - GitHub: 
-    - Issues: Assign the tasks to the members of the project.
-    - The section "Projects": Monitoring the progress of the project and assure transparency in the project
-    - Wiki: Documentation of the project but not only for the project's members.
+    - [Issues](https://github.com/ahodelin/Bachmann_Archive/issues): Assign the tasks to the members of the project.
+    - [Projects](https://github.com/ahodelin/Bachmann_Archive/projects): Monitoring the progress of the project and assure transparency in the project
+    - [Wiki](https://github.com/ahodelin/Bachmann_Archive/wiki): Documentation of the project but not only for the project's members.
   - Google Platform
     - Gmail: Email
     - Currents: Web forum
