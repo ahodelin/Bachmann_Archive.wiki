@@ -11,7 +11,7 @@ The created SED-ML files were [validated](https://github.com/ahodelin/Bachmann_A
 
 Subsequently, [output files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test) were created by (A) simulating all SED-ML files within the COMBINE archive using Tellurium and (B) loading individual SED-ML files in COPASI or SED-ML WebTools, and included in the COMBINE archive.
 
-In summary, we were able to reproduce many, but not all experiments presented by Bachmann _et al._. Several parameters required to reproduce individual plots were not included in the model itself and would have to be added manually based on details provided in the supplementary material. The specific problems encountered while attempting to reproduce the experiments will be addressed in separate github issues for future reference. 
+In summary, we were able to reproduce many, but not all experiments. Several parameters required to reproduce individual plots were not included in the model itself and would have to be added manually based on details provided in the supplementary material. The specific problems encountered while attempting to reproduce the experiments will be addressed in separate github issues for future reference. 
 
 ## References
 [1] Bachmann, J. _et al._ Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range. Molecular Systems Biology **7**, 516 (2011). [https://doi.org/10.1038/msb.2011.50](https://doi.org/10.1038/msb.2011.50)
