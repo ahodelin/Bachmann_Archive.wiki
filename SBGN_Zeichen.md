@@ -72,12 +72,11 @@ _**Figure 5:** SGBN map beautified in Newt Editor_
 
 
 ## References
-[1] Balci, H. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
+**[1]** Balci, H. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
 
-[2] Sari, M. _et al._ SBGNViz: A Tool for Visualization and Complexity Management of SBGN Process Description Maps. _PLoS ONE **10**_, e0128985 (2015). https://doi.org/10.1371/journal.pone.0128985
+**[2]** Sari, M. _et al._ SBGNViz: A Tool for Visualization and Complexity Management of SBGN Process Description Maps. _PLoS ONE **10**_, e0128985 (2015). https://doi.org/10.1371/journal.pone.0128985
 
-[3] Touré, V., Le Novère, N., Waltemath, D. & Wolkenhauer, O. Quick tips for creating effective and impactful biological pathways using the Systems Biology Graphical Notation. _PLoS Comput Biol **14**_, e1005740 (2018). https://doi.org/10.1371/journal.pcbi.1005740.g001
+**[3]** Touré, V., Le Novère, N., Waltemath, D. & Wolkenhauer, O. Quick tips for creating effective and impactful biological pathways using the Systems Biology Graphical Notation. _PLoS Comput Biol **14**_, e1005740 (2018). https://doi.org/10.1371/journal.pcbi.1005740.g001
 
-[4] Rougny, A. _et al._ Systems Biology Graphical Notation: Process Description language Level 1 Version 2.0. J_ournal of Integrative Bioinformatics **16**_, (2019). https://dx.doi.org/10.1515/jib-2019-0022
+**[4]** Rougny, A. _et al._ Systems Biology Graphical Notation: Process Description language Level 1 Version 2.0. J_ournal of Integrative Bioinformatics **16**_, (2019). https://dx.doi.org/10.1515/jib-2019-0022
 
-[5] Bergmann, F. T. _et al._ Systems biology graphical notation markup language (SBGNML) version 0.3. _Journal of Integrative Bioinformatics **17**_, 20200016 (2020). https://doi.org/10.1515/jib-2020-0016
