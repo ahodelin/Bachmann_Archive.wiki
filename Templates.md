@@ -34,7 +34,6 @@ This Wiki is our template for the documentation during the project. It organizes
 - **Metadata**
 - **Improving metadata annotations**
 - **Finalization SBML-Code**
-- **Group 2 members**
 - **Synopsis Group 2**
 ***
 **Group 3**
