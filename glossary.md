@@ -13,8 +13,7 @@
 |COPASI||Biochemical System Simulator|http://copasi.org/|
 |D||||
 |DCMI|Dublin Core Metadata Initiative|The Dublin Core™ Metadata Initiative supports innovation in metadata design and best practices. DCMI is supported by its members and is a project of ASIS&T.|https://www.dublincore.org/specifications/dublin-core/dcmi-terms/|
-|dMod|Dynamic Modeling and Parameter Estimation in ODE Models|R Paket für Modellierung von Dynamiken / Parameterschätzungen aus Differentialgleichungen|https://cran.r-project.org/web/packages/dMod/index.html|
-|Dynamik||||
+|dMod||R package for Dynamic Modeling and Parameter Estimation in ODE Models|https://cran.r-project.org/web/packages/dMod/index.html|
 |E||||
 |F||||
 |G||||
@@ -22,14 +21,14 @@
 |GO|Gene Ontology|comprehensive, computational model of biological systems, ranging from the molecular to the organism level, across the multiplicity of species in the tree of life|http://geneontology.org/|
 |H||||
 |I||||
-|Initial Guess||Startwert für iterative Optimierung bei Parameterschätzung||
+|Initial Guess||The initial value for iterative optimization to parametrize||
 |J||||
-|JAK2|Janus-Kinase (Just Another Kinase)|ist eine Tyrosinkinase aus der Gruppe der Januskinasen, die eine Schlüsselrolle im JAK-STAT-Signalweg einnimmt||
+|JAK2|Janus kinase 2|Non-receptor tyrosine kinase.  It participates among others in signaling by single-chain receptors as Epo-R.|https://en.wikipedia.org/wiki/Janus_kinase_2|
 |K||||
 |KiSAO|Kinetic Simulation Algorithm Ontology|ontology of algorithms for simulating and analyzing biological models, as well as the characteristics of these algorithms, their input parameters, and their outputs. In addition, KiSAO captures relationships among algorithms, their parameters, and their outputs|https://bioportal.bioontology.org/ontologies/KISAO, https://www.nature.com/articles/npre.2010.5122.1.pdf|
 |L||||
 |Least Squares Estimation| ||https://de.wikipedia.org/wiki/Methode_der_kleinsten_Quadrate|
-|Likelihood Profil|Profile Likelihood|Methode um Unsicherheiten für Parameter zu bestimmen, Ziel: nicht-identifizierbare Parameter finden, Konfidenzintervalle definieren||
+|Likelihood Profil|Profile Likelihood|One-dimensional representation of the likelihood indicating which values of a single parameter component are in statistical agreement with the available measurements|http://jeti.uni-freiburg.de/papers/febs12276.pdf|
 |M||||
 |MIBBI|Minimum Information for Biological and Biomedical Investigation|The minimum information standard is a set of guidelines for reporting data derived by relevant methods in biosciences. If followed, it ensures that the data can be easily verified, analysed and clearly interpreted by the wider scientific community. Keeping with these recommendations also facilitates the foundation of structuralized databases, public repositories and development of data analysis tools. The individual minimum information standards are brought by the communities of cross-disciplinary specialists focused on the problematic of the specific method used in experimental biology. The initial set of guidelines collected by the MIBBI portal are listed within this collection. However, since that time, the portal has evolved into the FAIRsharing Information Resource.|https://fairsharing.org/collection/MIBBI|
 |MIRIAM|Minimum information requested in the annotation of biochemical models||https://co.mbine.org/standards/miriam|
