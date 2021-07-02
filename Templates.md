@@ -1,6 +1,6 @@
 # Wiki as a template for the documentation
 
-We have created this Wiki as a template for the documentation. It aims the organize the project and manage the documentation. Each section and subsection in this Wiki represents a task or further information and results.
+We have created this Wiki as a template for the documentation. It organizes the project's tasks and manages the documentation.
 
 ## Wiki's structure
 
