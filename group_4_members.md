@@ -1,2 +1,0 @@
-* [Jessica Vasseur](https://orcid.org/0000-0002-7378-9829) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg), PhD, Team Leader
-* [Oliver Hölsken](https://orcid.org/0000-0001-6086-9275) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg), MD, Support
