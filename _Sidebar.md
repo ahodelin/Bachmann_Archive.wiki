@@ -50,7 +50,6 @@
   - **[Validation of SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)**
 - **[Integration into COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE)**
 - **[Test of SED-ML files and COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test)**
-- **[Group 4 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_4_members)**
 ***
 - **[Methods / Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)**
 - **[Discussion / Limitations / Results](https://github.com/ahodelin/Bachmann_Archive/wiki/Discussion_Limitations)**
