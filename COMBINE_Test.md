@@ -14,7 +14,7 @@ The folder experiment has **(IPython Notebook or Jupyter Notebook)** IPYNB-files
 The results of the different simulations and validations are in the folder result. This folder contains the subfolders *Default, Fig(3 - 5), SuppFig9*; these incorporate CSV files with tables, PDF files with reports, and pictures of the performed simulations with different tools. The subfolder Validation has the folders *Test_COPASI_2021-06-28* and *Test_SWT_2021-06-28*, with subfolders and data files of the validations realized with COPASI and SWT.
 
 ## Difficulties
-We could upload all files from our repository, but report XML files for validations.  On this step, the CobineArchiveWeb interface throws the following error: "Unknown Error: Cannot upload file". We have made a new [issue](https://github.com/SemsProject/CombineArchiveWeb/issues/146) in our GitHub repository and the repository from the [WebCAT](https://github.com/SemsProject/CombineArchiveWeb).
+We could upload all files from our repository, but report XML files for validations.  On this step, the CobineArchiveWeb interface throws the following error: **"Unknown Error: Cannot upload file"**. We have made a new [issue](https://github.com/SemsProject/CombineArchiveWeb/issues/146) in the repository from the [WebCAT](https://github.com/SemsProject/CombineArchiveWeb).
 
 ## Information of our COMBINE archive 
 - **id**: a4e1b6fe-94d9-410c-af36-c7048d92859a
