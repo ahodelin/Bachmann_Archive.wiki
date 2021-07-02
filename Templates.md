@@ -54,7 +54,6 @@ This Wiki is our template for the documentation during the project. It organizes
   - **Validation of SED-ML files**
 - **Integration into COMBINE Archive**
 - **Test of SED-ML files and COMBINE Archive**
-- **Group 4 members**
 ***
 - **Methods / Toolbox**
 - **Discussion / Limitations / Results**
