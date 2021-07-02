@@ -70,13 +70,6 @@ As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.100574
 ![BachmannPD_beautified](https://user-images.githubusercontent.com/86065680/124179915-be33d080-dab3-11eb-9ed1-fe8b6e6c492a.png)
 _**Figure 5:** SGBN map beautified in Newt Editor_ 
 
-## Provided file formats for Bachmann Archive
-The idea of this project is to generate reusable and shareable standardised information and provide it to the community. Thus, we decided to provide as many useful file formats as possible. 
-First of all, we provided a SBGN-ML file. Since some tools in the community may not be maintained very well and the latest version of SBGN-ML was published quite recently, we decided to publish the SBGN-ML in version 0.2 [[5](https://doi.org/10.1515/jib-2020-0016)]. Second, we exported graphic formats, i.e. Inkscape Scalable Vector Graphics (SVG) and Portable Network Graphics (PNG). Third, we uploaded the .nwt file to allow importing and editing using the Newt Editor. The graphical formats and the .nwt was provided as both the original, SBGN-conform version as well as the beautified version. 
-Besides, we also decided to provide the adjusted versions for all other tools used to facilitate and encourage re-use with a tool of choice. Our alternatively provided versions are marked with the prefix "Alt_".
-
-
-
 
 ## References
 [1] Balci, H. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
