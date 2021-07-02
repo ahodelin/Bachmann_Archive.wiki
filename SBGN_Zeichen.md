@@ -8,7 +8,7 @@ Since neither of the models supplied an SBGN map or SBGN-ML we consulted the [SB
 
 _**Figure 1:** Screenshot list of SBGN databases and collections_
 
-As we were interested in modifiable maps, we only queried databases that supported SBGN-ML export. 
+All of the databases/collections mentioned on the SBGN website featured the chosen Process Description. As we were interested in modifiable maps, we only queried databases that supported SBGN-ML export. 
 The [AsthmaMap](https://asthma-map.org/), [Metabolism Regulation Mpas](https://metabolismregulation.github.io/maps/), [MetaCrop](http://metacrop.ipk-gatersleben.de/apex/f?p=269:111::::::) and [Rheumatoid Arthritis Map](https://ramap.elixir-luxembourg.org/minerva/) were omitted, since the original publication didn't mention any connection to the focus of the aforementioned databases/collections. 
 
 
