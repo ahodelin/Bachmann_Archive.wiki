@@ -1,11 +1,11 @@
 ## Synopsis
 
-The intention of this group was to either find or create a standardised graphical representation of the Bachmann model [1].  
+The goal of this group was to provide a standardised graphical representation of the Bachmann model [[1](https://doi.org/10.1038/msb.2011.50)]. 
 
-tool selection
+Thus, we started by searched the web extensively. Since the search didn't yield the expected results, we tried to use the built-in conversion feature of some editors. Still, we couldn't produce a standardised graphical representation. Therefore, we decided to create our own SBGN map from scratch. 
 
-evaluation of available editors for improving or creating SBGN an 
-
+Based on the author's diagram choice in the publication and Le Novère _et al._ and Touré _et al._ we chose the Process Description language for our COMBINE archive. Following the selection of the SBGN language, we identified several useful tools and ended up creating the PD map with Newt Editor. To confirm the validity of the developed SBGN we used the integrated validation feature of Newt Editor as well as imported the map into VANTED/SBGN-ED, Krayon for SBGN and SBGNViz.
+Finally, we visually improved the map by cleaning it up and colouring the most important features of the model. 
 
 In conclusion, we were able to develop an SBGN-conform process diagram for the model published in Bachmann et al. The process diagram was validated by the built-in validation tool of Newt Editor and by importing it into to three other tools. Our process diagram was mainly compatible with different tools, minor changes were necessary for importing it into VANTED. Finally, the diagram was beautified to provide a more readable graphical representation.
 
