@@ -24,7 +24,6 @@ This Wiki is our template for the documentation during the project. It organizes
 - **Schedule (draft)**
 - **Review of results**
 - **COMBINE Archive (Testversion!)**
-- **Group 1 members**
 *** 
 **Group 2**
 
