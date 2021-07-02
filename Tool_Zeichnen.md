@@ -4,7 +4,7 @@ To get an overview of available tools and their features, we consulted the [SBGN
 
 ![ScreenshotSGBNEditors](https://user-images.githubusercontent.com/86014373/124146674-4901d480-da8e-11eb-8aee-6b3a650cec26.png)
 
-_**Figure 1:** Screenshot SGBN Editors listed on [SGBN website](https://sbgn.github.io/software) 2021-06-21_
+_**Figure 1:** Screenshot SGBN Editors listed on [SGBN website](https://sbgn.github.io/software) 21/06/2021_
 
 Since we decided to work with the SBGN Process Description (PD) language, all editors listed at the time of accessing the website, where suitable for PD. Two of the listed editors didn't support SGBN-ML directly, thus, weren't suitable for our project. Due to the short period of time we couldn't test all tools identified as possibly useful. 
 
