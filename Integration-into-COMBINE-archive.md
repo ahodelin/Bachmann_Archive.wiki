@@ -8,24 +8,25 @@ Besides, we also decided to provide the adjusted versions for all other tools us
 
 
 
+
 | File  | Format | Description |
 | ------------- | ------------- | ------------- |
 | Alt_BachmannPD_krayon.png | PNG | figure of PD map exported from Krayon for SBGN |
-| Alt_BachmannPD_krayon.sbgn | SBGN-ML 0.2 | |
+| Alt_BachmannPD_krayon.sbgn | SBGN-ML 0.2 | SGBN-ML validated with SBGNViz |
 | Alt_BachmannPD_krayon.svg | SVG | figure of PD map exported from Krayon for SBGN |
 | Alt_BachmannPD_SBGNViz.png | PNG | figure of PD map exported from SBGNViz |
-| Alt_BachmannPD_SBGNViz.sbgn | SBGN-ML 0.2 ||
-| Alt_BachmannPD_vanted.graphml | GraphML | GraphML encoding figure PD map generated using VANTED with SBGN-ED |
+| Alt_BachmannPD_SBGNViz.sbgn | SBGN-ML 0.2 | SGBN-ML validated with SBGNViz |
+| Alt_BachmannPD_vanted.graphml | GraphML | GraphML encoding figure PD map exported from VANTED with SBGN-ED |
 | Alt_BachmannPD_vanted.png | PNG | figure of PD map generated using VANTED with SBGN-ED |
-| Alt_BachmannPD_vanted.sbgn | SBGN-ML 0.2 | SGBN-ML encoding PD map generated using VANTED with SBGN-ED |
+| Alt_BachmannPD_vanted.sbgn | SBGN-ML 0.2 | SGBN-ML cleaned up for using VANTED with SBGN-ED |
 | Alt_BachmannPD_vanted.svg | SVG | figure of PD map generated using VANTED with SBGN-ED |
-| BachmannPD_beautified.nwt | NWT ||
-| BachmannPD_beautified.png | PNG ||
-| BachmannPD_beautified.svg | SVG ||
-| BachmannPD_newt.png | PNG ||
-| BachmannPD_newt.sbgn | SBGN-ML 0.2 ||
-| BachmannPD_newt.svg | SVG ||
-| BachmannPD_Original.jpg | JPEG ||
+| BachmannPD_beautified.nwt | NWT | Newt Editor file encoding the beautified figure generated using Newt Editor |
+| BachmannPD_beautified.png | PNG | beautified figure of PD map generated using Newt Editor |
+| BachmannPD_beautified.svg | SVG | beautified figure of PD map generated using Newt Editor |
+| BachmannPD_newt.png | PNG | raw figure of PD map generated using Newt Editor |
+| BachmannPD_newt.sbgn | SBGN-ML 0.2 | SBGN-ML encoding PD map generated using Newt Editor |
+| BachmannPD_newt.svg | SVG | raw figure of PD map generated using Newt Editor  |
+| BachmannPD_Original.jpg | JPEG | screenshot of Figure 2 from original publication |
 
 _**Table 1:** Content of the sbgn directory of the COMBINE archive listing all files with their format and description_
 
