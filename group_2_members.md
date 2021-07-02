@@ -1,2 +1,0 @@
-* [Felix Schönecker](https://orcid.org/0000-0001-7588-2851) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
-* [Felix Hans](https://orcid.org/0000-0002-7164-7624) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
