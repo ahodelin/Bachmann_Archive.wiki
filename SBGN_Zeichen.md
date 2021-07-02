@@ -1,5 +1,27 @@
 ## Initial situation
-Before creating the SBGN network, the web was carefully searched for available, re-useable SBGN networks representing the Bachmann model. Since the search was not providing any useful results, we tried to re-use the SBML representation of the Bachmann model researched by group 2 by importing it into several SGBN editors. 
+Before creating the SBGN network, the web was carefully searched for available, re-useable SBGN networks representing the Bachmann model. To start our search we consulted the [SBGN website](https://sbgn.github.io/software) to find data bases and archives of SBGN maps. 
+
+![Screenshot SBGN data bases and collections](https://user-images.githubusercontent.com/86014373/124265658-4a86d780-db36-11eb-88da-19bd4320e4a1.png)
+_**Figure 1: Screenshot list of SBGN data bases and collections ** _
+
+As we were interested in modifiable maps, we only consulted data bases that supported SBGN-ML export. 
+The [AsthmaMap](https://asthma-map.org/), [Metabolism Regulation Mpas](https://metabolismregulation.github.io/maps/), [MetaCrop](http://metacrop.ipk-gatersleben.de/apex/f?p=269:111::::::) and [Rheumatoid Arthritis Map](https://ramap.elixir-luxembourg.org/minerva/)were omitted, since the original publication didn't mention any connection to the focus of the aforementioned data bases/collections. 
+
+In the [Atlas of Cancer Signalling Networks](https://acsn.curie.fr/) we checked the [Cell Survical Map](https://acsn.curie.fr/navicell/maps/survival/master/index.html) for the involved proteins _JAK2_, _STAT5_, _EpoR_, _SOC3_, and _CIS_, but couldn't find any of these entities on the provided map. 
+
+The [PANTHER Pathway](http://www.pantherdb.org/pathway/)'s pathway section was searched for the terms _JAK2_, _STAT5_, _EpoR_, _SOCS3_ and _CIS_ yielding more general representations or other aspects of the JAK-STAT-pathway excluding the dual feedback of interest.
+
+The [Reactome](http://www.reactome.org/) data base led similar results with the search terms JAK2_, _STAT5_, _EpoR_, _SOCS3_ and _CIS_. The search results included some maps highlighting other aspects of the JAK-STAT-Pathway, e.g. [erythropoetin activating STAT5](https://reactome.org/PathwayBrowser/#/R-HSA-9027283). 
+
+Next, we searched the [PathWiz](http://smpdb.ca/pathwhiz), and once again, got some maps featuring other like [EPO Signaling Pathway](https://smpdb.ca/pathwhiz/pathways/PW070692).
+
+Path2Models
+Search terms used for most data bases and collections were _JAK2_, _STAT5_, _EpoR_, _SOC3_, and _CIS_. 
+
+
+
+
+Since the search was not providing any useful results, we tried to re-use the SBML representation of the Bachmann model researched by group 2 by importing it into several SGBN editors. 
 
 ![Screenshot Newt Editor Import](https://user-images.githubusercontent.com/86014373/124152511-e4e20f00-da93-11eb-96a9-d1c4d3cbb283.png)
 
