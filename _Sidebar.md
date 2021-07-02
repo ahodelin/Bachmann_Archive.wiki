@@ -18,7 +18,6 @@
 - **[Schedule (draft)](https://github.com/ahodelin/Bachmann_Archive/wiki/Zeitplan_Ent)**
 - **[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Review-of-Results)**
 - **[COMBINE Archive (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)**
-- **[Group 1 members](https://github.com/ahodelin/Bachmann_Archive/wiki/group_1_members)**
 *** 
 **[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
 
