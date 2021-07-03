@@ -36,7 +36,7 @@
 - **[SBGN Maps for Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Maps)**
 - **[Choice of SBGN language](https://github.com/ahodelin/Bachmann_Archive/wiki/Choice-of-SBGN-language)**
 - **[Tool to draw the SBGN Map](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Tools)**
-- **[SBGN-Map Drawing & Orientation by the 10 simple Rules](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN-Creation-and-Validation)**
+- **[SBGN-Map Drawing, Validation & Beautification](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN-Creation-and-Validation)**
 - **[Integration into COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration-into-COMBINE-archive)**
 ***
 **[Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
