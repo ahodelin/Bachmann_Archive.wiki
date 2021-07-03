@@ -48,8 +48,13 @@ To create the first draft of the Bachmann model as an SBGN network, all necessar
 While creating the diagram we encountered the problem that membrane-spanning macromolecules can only be assigned to one cell compartment, whereas their parts are actually located in different compartments. The current level 1 specification for Process Description language does not provide a solution and postponed this issue to a future specification level. However, the level 1 specification states three workaround all coming with a trade-off [[4](https://dx.doi.org/10.1515/jib-2019-0022)]. We decided to assign the receptor complexes to the cytoplasma compartment. Unfortunately, Newt didn't allow to place it on the compartment boundary.
 
 
-## Validation and testing?
-**TODO: validate in newt, check with different tools? **
+## Validation of SBGN and SBGN-ML
+To check the validity and integrity of the drafted SBGN map, we first used the semantic validation feature of Newt. The semantic validity feature in Newt is based on the LibSBGN javascript library [[1](https://doi.org/10.1093/bioinformatics/btaa850), [5](https://doi.org/10.1093/bioinformatics/bts270)]. The validation feature declared the draft map as valid. We exported the SBGN map in SBGN-ML 0.2 format. Remarkably, despite declaring the SBGN map as valid, Newt was not able to export the map in CellDesigner format, returning the exception that the conversion service was not available.
+
+To ensure the interoperability of the exported SBGN-ML file, we aimed at importing the file into three different tools supporting SBGN-ML (compare section on tools).
+The import of the Newt-exported SBGN-ML into VANTED with SBGN-ED plugin failed on the first attempt, returning that the file was not a valid SBGN file. The exception claimed that an issued string was not a valid value for 'NCName'. We found, that the issued string was a glyph ID automatically assigned by Newt. Therefore, we hypothesized that there is an issue with XML standards between the two platforms. As workaround, we renamed the corresponding glyph ID in the SBGN-ML code with 'manualID1' using Notepad++ (compare [Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)). Iteratively, we renamed 20 glyph IDs manually to 'manualIDn' which was thereafter allowing the import into VANTED. The 20 glyph IDs returning the exception had in common, that the first digit was a number. Apparently, our replacing IDs had a character as first digit.
+
+   
 
 ## Beautify
 After the created SBGN network successfully passed validation with various tools (cf. above) visual attractiveness was still limited.
@@ -78,5 +83,6 @@ _**Figure 5:** SGBN map beautified in Newt Editor_
 
 **[3]** Touré, V., Le Novère, N., Waltemath, D. & Wolkenhauer, O. Quick tips for creating effective and impactful biological pathways using the Systems Biology Graphical Notation. _PLoS Comput Biol **14**_, e1005740 (2018). https://doi.org/10.1371/journal.pcbi.1005740.g001
 
-**[4]** Rougny, A. _et al._ Systems Biology Graphical Notation: Process Description language Level 1 Version 2.0. J_ournal of Integrative Bioinformatics **16**_, (2019). https://dx.doi.org/10.1515/jib-2019-0022
+**[4]** Rougny, A. _et al._ Systems Biology Graphical Notation: Process Description language Level 1 Version 2.0. _Journal of Integrative Bioinformatics **16**_, (2019). https://dx.doi.org/10.1515/jib-2019-0022
 
+**[5]** van Iersel, M.P., Villéger, A. C., Czauderna, T. _et al._ Software support for SBGN maps: SBGN-ML and LibSBGN. _Bioinformatics **28**_, 2016-2021 (2012). https://doi.org/10.1093/bioinformatics/bts270
