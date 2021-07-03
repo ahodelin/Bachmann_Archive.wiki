@@ -36,7 +36,7 @@ We need teamwork to build the Bachmann Model as a fully featured COMBINE archive
    [Synopsis Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-4)
 
 
-!No comprende nada? Please check out our [glossary](https://docs.google.com/spreadsheets/d/1rtj4EIL8fboxAgJhBA092UDlq4OxXjgWQK1L5GSMH-k/edit?usp=sharing)
+!No comprende nada? Please check out our [glossary](https://docs.google.com/spreadsheets/d/1rtj4EIL8fboxAgJhBA092UDlq4OxXjgWQK1L5GSMH-k/edit?usp=sharing).
 
 ***
 ## References  
