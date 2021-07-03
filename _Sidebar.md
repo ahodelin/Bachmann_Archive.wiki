@@ -19,7 +19,7 @@
 - **[Review of results](https://github.com/ahodelin/Bachmann_Archive/wiki/Review-of-Results)**
 - **[COMBINE Archive (Testversion!)](https://github.com/ahodelin/Bachmann_Archive/wiki/COMBINE_Test)**
 *** 
-**[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
+**[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-2)**
 
 - **[Finding of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)**
 - **[Comparison of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Comparison-of-SMBL-models)**
