@@ -6,9 +6,10 @@ The main reasons can be merged as follows:
 
 The `bachmann2011.xml` ([BIOMD0000000861](https://www.ebi.ac.uk/biomodels/BIOMD0000000861))
 * is already linked to a [SED-ML](https://en.wikipedia.org/wiki/SED-ML)-file, which can be found [here](https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000861.2?filename=Bachmann2011.sedml)
-* contains metadata for copasi
+* contains metadata for Copasi (see [simulation tools](https://github.com/ahodelin/Bachmann_Archive/wiki/Soft_Tool_Simulation) or [toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox))
 * easy to run with copasi
 
 
 ***
 
+It is fun to obey the machine! Check out how to getting those files into doing magic in the [following article](https://github.com/ahodelin/Bachmann_Archive/wiki/Simulation_G2)
