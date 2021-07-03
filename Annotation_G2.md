@@ -14,6 +14,10 @@ A thorough description of the complex annotation within the `.smbl`-files can be
 There are different ways of accessing the metadata knitted in the `*.sbml`-files. You could use
 * [Notepad ++, v8.1](https://notepad-plus-plus.org/), a free source code editor and Notepad replacement that supports several languages. Here you would only want to make minor channges e.g. correcting URLs oder vCards as you do not have a front end editor.
 * [SemanticSBML](www.semanticsbml.org), a tool published in 2009 under GNU public license with a mighty range of MIRIAM-compliant annotation options as describes in [2]. Unfortunately the URL seems to be no longer available.
+* [COPASI, v4.33.246](http://copasi.org/), a biochemical system simulator but your annotations will only be readable within Copasi itself and therefore lack interoperability.
+
+
+***
 
 ## References:
 
