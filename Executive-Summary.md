@@ -16,6 +16,7 @@ Finally, we visually improved the map by cleaning it up and colouring the most i
 In conclusion, we were able to develop a SBGN-conform process diagram for the model published in Bachmann et al. The process diagram was validated by the built-in validation tool of Newt Editor and by importing it into to three other tools. Our process diagram was mainly compatible with different tools, minor changes of the SBGN-ML code were necessary after exporting it from Newt. Finally, the diagram was beautified to provide a more readable graphical representation.
  
 ## pack one
+group4
 
 ## perfect one
 The final [Bachmann COMBINE archive](https://cat.bio.informatik.uni-rostock.de/#archive/a4e1b6fe-94d9-410c-af36-c7048d92859a) is available online as will be this documentation.
