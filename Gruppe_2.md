@@ -1,6 +1,7 @@
-# Pretty intro test :-) please...
-
 **[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
+
+The Main task of group2 was to define the SBML-file, that should be used to build the archive.
+Therefore existing files were searched and evaluated. Additional information about the SBML-file, contained data and metadata was provided in this wiki.
 
 - **[Finding of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)**
 - **[Comparison of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Comparison-of-SMBL-models)**
@@ -13,25 +14,4 @@
 ## Members
 * [Felix Schönecker](https://orcid.org/0000-0001-7588-2851) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
 * [Felix Hans](https://orcid.org/0000-0002-7164-7624) ![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
-
-
-Synopsis der Arbeitsergebnisse
-
-Methodenbeschreibung 
-Verwendete Tools
-Verwendete Umgebung
-
-Vorgehensbeschreibung
-Metadaten Definition / Einschluss
-Verwendete Standards
-Auswahlprozess
-
-Ergebnisse 
-Übersicht der Metadaten
-Bewertung
-Links zu den Metadaten-Dateien
-
-Referenzen
-
-***
 
