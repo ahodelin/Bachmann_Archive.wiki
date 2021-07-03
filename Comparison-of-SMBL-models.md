@@ -36,8 +36,7 @@ Attempt to compare files with [web-API of bives](http://bives.bio.informatik.uni
 	]
 }
 `
-* Short abstract of response:
-
+* Short abstract of response:  
 `{"xmlDiff":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n`
 `<bives type=\"fullDiff\" id=\"bivesPatch\">\r\n  `
     `<!--BiVeS compiled with: [BiVeS FrameWork v1.13.3] [BiVeS Core v1.9.5] [BiVeS SBML v1.9.5] [BiVeS CellML v1.8.3] -->\r\n  `
