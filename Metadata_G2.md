@@ -23,9 +23,7 @@ The content of the MIRIAM is widely collected from other frameworks and therefor
 * [Kyoto Encyclopedia of Genes and Genomes (KEGG)-pathways](https://www.genome.jp/kegg/pathway.html/),  a Japanese network of database and computational services for genome research and related research areas in biomedical sciences.
 * [Universal Protein Resource (UniProt)](https://www.uniprot.org/) provides the scientific community with a comprehensive, high-quality and freely accessible resource of protein sequence and functional information.
 * [Pubmed-Identifier](https://pubmed.ncbi.nlm.nih.gov/) (serving as as [link to original paper](https://pubmed.ncbi.nlm.nih.gov/21772264/)): 
-  >  `<rdf:Description>`    
-  >         `<CopasiMT:isDescribedBy rdf:resource="urn:miriam:pubmed:21772264"/>`  
-  >   `</rdf:Description>`   
+  >  `rdf:resource="urn:miriam:pubmed:21772264"/`     
  
 * vCards or [virtual contact file](https://en.wikipedia.org/wiki/VCard): 
   >`<rdf:Description>`  
