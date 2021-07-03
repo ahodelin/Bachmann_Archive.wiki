@@ -48,9 +48,9 @@ All tools can be found in [tool box](https://github.com/ahodelin/Bachmann_Archiv
 
 ## References
 
-**[1]** Balci, H. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
+**[1]** Balci, H., Siper, M.C., Saleh, N. _et al._ Newt: a comprehensive web-based tool for viewing, constructing and analyzing biological maps. _Bioinformatics **37**_, 1475–1477 (2021). https://doi.org/10.1093/bioinformatics/btaa850
 
-**[2]** Sari, M. _et al._ SBGNViz: A Tool for Visualization and Complexity Management of SBGN Process Description Maps. _PLoS ONE **10**_, e0128985 (2015). https://doi.org/10.1371/journal.pone.0128985
+**[2]** Sari, M., Bahceci, I., Dogrusoz, U. _et al._ SBGNViz: A Tool for Visualization and Complexity Management of SBGN Process Description Maps. _PLoS ONE **10**_, e0128985 (2015). https://doi.org/10.1371/journal.pone.0128985
 
 **[3]** Rohn, H., Junker, A., Hartmann, A. et al. VANTED v2: a framework for systems biology applications. _BMC Syst Biol **6**_, 139 (2012). https://doi.org/10.1186/1752-0509-6-139
 
