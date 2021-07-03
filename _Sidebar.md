@@ -39,7 +39,7 @@
 - **[SBGN-Map Drawing, Validation & Beautification](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN-Creation-and-Validation)**
 - **[Integration into COMBINE Archive](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration-into-COMBINE-archive)**
 ***
-**[Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4)**
+**[Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-4)**
 
 - **[Synopsis Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-4)**
 - **[Selection of experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente)**
