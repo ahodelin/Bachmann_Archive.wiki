@@ -74,7 +74,7 @@ We decided to keep the comprehensive structure of the SBGN map without further r
 
 As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question it aims to communicate. After alignment with the full team we decided to highlight the roles of the two transcriptional negative feedback regulators of the suppressor of cytokine signaling (SOCS) family, CIS and SOCS3, with color.
 
-![BachmannPD_beautified](https://user-images.githubusercontent.com/86065680/124179915-be33d080-dab3-11eb-9ed1-fe8b6e6c492a.png)
+![BachmannPD_beautified](https://user-images.githubusercontent.com/86065680/124358861-85663980-dc22-11eb-8089-51e30263a813.png)
 _**Figure 5:** SGBN map beautified in Newt Editor_ 
 
 
