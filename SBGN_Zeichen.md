@@ -60,7 +60,7 @@ _**Figure 4:** SGBN map in Newt Editor after validation_
 We decided to keep the comprehensive structure of the SBGN map without further reduction of biological components or reactions to enable readers retracing the complex Ordinary Differential Equation (ODE) model. In order to make the SBGN map visually appealing and improve readibility we manually enhanced it by the following steps:
 
 1) Removal of ports
-2) Rearrangement of proteins and compartements
+2) Rearrangement of proteins and compartements, creation of submaps where meaningful
 3) Horizontal and/or vertical alignment of entity pool nodes, process nodes and logical operators 
 4) Adaptation of label sizes
 5) Redirection of connecting arcs
