@@ -27,7 +27,7 @@ We need teamwork to build the Bachmann Model as a fully featured COMBINE archive
 
    [Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)
 
-* [Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3): Provision of the SBGN model (graphical representation).
+* [Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Group_3): Provision of the SBGN model (graphical representation).
 
    [Synopsis Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-3)
 
