@@ -14,7 +14,7 @@ Our goal is to provide the [**Bachmann Model**](https://www.embopress.org/doi/ep
 ***
 
 We use this Wiki as a tool for the data management, documentation and easy understanding COMBINE archive created in this project.
-The core concepts and results of this wiki are summarized in the [executive summary](https://github.com/ahodelin/Bachmann_Archive/wiki/Executive-Summary)
+The core concepts and results of this wiki are summarized in the [executive summary](https://github.com/ahodelin/Bachmann_Archive/wiki/Executive-Summary).
 You will find a short summary of each group's work in the synopsis of each group. 
 We have laid out all relevant documentation steps on individual Wiki pages accessible from the Wiki sidebar. 
 
