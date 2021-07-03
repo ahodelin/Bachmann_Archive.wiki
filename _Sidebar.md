@@ -5,7 +5,7 @@
 **[Executive-Summary](https://github.com/ahodelin/Bachmann_Archive/wiki/Executive-Summary)**
 
 ***
-**[Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1)**
+**[Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-1)**
 
 - **[Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)**
 - **[Sources of Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/Bachmann_Model_Quelle)**
