@@ -1,4 +1,3 @@
-# Model Collection
 ## search
 To check for available [SBML](https://de.wikipedia.org/wiki/Systems_Biology_Markup_Language)-Versions of the [Bachmann model](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3772111/) we conducted a search within two common bio modelling archives (see below) and a search engine quest.
 
