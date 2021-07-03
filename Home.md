@@ -23,7 +23,7 @@ We need teamwork to build the Bachmann Model as a fully featured COMBINE archive
 
    [Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)
 
-* [Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-2): Comparison of provided SBML models, selection and provision of detailed metadata. We refer to this team as the 'over-performers' later on.
+* [Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-2): Comparison of provided SBML models, selection and provision of detailed metadata.
 
    [Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)
 
