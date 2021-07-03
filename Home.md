@@ -19,19 +19,19 @@ You will find a short summary of each group's work in the synopsis of each group
 We have laid out all relevant documentation steps on individual Wiki pages accessible from the Wiki sidebar. 
 
 We need teamwork to build the Bachmann Model as a fully featured COMBINE archive. Each team of two or three members has a different function and contributed to different aspects of the final COMBINE archive.
-* [Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_1): Review of existing materials; composition of the COMBINE archive; documentation template; review of intermediate results.
+* [Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-1): Review of existing materials; composition of the COMBINE archive; documentation template; review of intermediate results.
 
    [Synopsis Group 1](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-1)
 
-* [Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2): Comparison of provided SBML models, selection and provision of detailed metadata. We refer to this team as the 'over-performers' later on.
+* [Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-2): Comparison of provided SBML models, selection and provision of detailed metadata. We refer to this team as the 'over-performers' later on.
 
    [Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)
 
-* [Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Group_3): Provision of the SBGN model (graphical representation).
+* [Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-3): Provision of the SBGN model (graphical representation).
 
    [Synopsis Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-3)
 
-* [Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_4): Provision of at least one SED-ML script (more than one if necessary).
+* [Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-4): Provision of at least one SED-ML script (more than one if necessary).
 
    [Synopsis Group 4](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-4)
 
