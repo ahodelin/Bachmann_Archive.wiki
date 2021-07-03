@@ -30,7 +30,7 @@
 - **[Finalization SBML-Code](https://github.com/ahodelin/Bachmann_Archive/wiki/Final_SBML_Code)**
 - **[Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)**
 ***
-**[Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_3)**
+**[Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Group_3)**
 
 - **[Synopsis Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-3)**
 - **[SBGN Maps for Bachmann model](https://github.com/ahodelin/Bachmann_Archive/wiki/SBGN_Maps)**
