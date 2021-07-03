@@ -1,10 +1,19 @@
-## collection of metadata discovered in .sbml- and .cps-files
+## metadata in .sbml- and .cps-files
 
 After working with bio models for years one started to archive them in public repositories of computational models (such as [BioModels Database](https://www.ebi.ac.uk/biomodels/), Sigpath (out of service), [EcoCyc8](https://ecocyc.org/), the [CellML repository](http://www.cellml.org/examples/repository/), [JWS Online](https://jjj.mib.ac.uk/),  [RegulonDB](http://regulondb.ccg.unam.mx/), [DOQCS](https://doqcs.ncbs.res.in/)). With the increased interest in detailed biochemical models, it became necessary to define a minimum quality standard for the encoding of those models [[1]](https://pubmed.ncbi.nlm.nih.gov/16333295/). In 2005 a first Set of _Minimum Information Requested In the Annotation of Models_  (MIRIAM) has been published.
 
+## MIRIAM
 Most metadata is governed by the '_Minimal Information Required In the Annotation of Models_' [(MIRIAM)](https://co.mbine.org/standards/miriam) in COPASI. The [MIRIAM Annotation](http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/) stores the information in a Resource Description Framework [(RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) graph which is saved in RDF/XML Syntax in the COPASI file. MIRIAM annotation is currently provided for the model, the species, the compartments, the global quantities, the reactions, and the kinetic functions. 
 
-## extend of MIRIAM-annotation 
+<p align="center">
+<kbd> <img src="https://user-images.githubusercontent.com/77018941/122680071-dbcc8480-d1ed-11eb-942c-2019267951fc.png" /> </kbd>  
+</p>
+
+***Figure 1:*** MIRIAM overview concerning the embedded taxonomic range, knowledge domains ans subjects from [[2]](https://fairsharing.org/bsg-s000178/)
+
+***
+
+## MIRIAM almighty
 The content of the MIRIAM is widely collected from other frameworks and therefor extremely powerful! Besides the annotations describing the parameters of the model itself it contains several other meta-annotations e.g.
   
 * [Taxonomy](https://www.ncbi.nlm.nih.gov/taxonomy/), e.g. `taxonomy:10090` describing `Mus musculus(house mouse), species, rodents`
@@ -34,17 +43,7 @@ The content of the MIRIAM is widely collected from other frameworks and therefor
   >      `</vCard:ORG>`  
   >    `</rdf:Description>`  
 
-
 ***
-<p align="center">
-<kbd> <img src="https://user-images.githubusercontent.com/77018941/122680071-dbcc8480-d1ed-11eb-942c-2019267951fc.png" /> </kbd>  
-</p>
-
-***Figure 1:*** MIRIAM overview concerning the embedded taxonomic range, knowledge domains ans subjects from [[2]](https://fairsharing.org/bsg-s000178/)
-
-***
-
-
 
 If you now feel that this just blows your mind please note, that the MIRIAM-Annotation is just one of the [Minimum Information for Biological and Biomedical Investigation (MIBBI)](https://fairsharing.org/graph/#/collection/bsg-c000023)-frameworks. Before you click note the actual time and see how long it might take you to find MIRIAM-planet in the MIBBI-universe. Then 🥳 !
 
