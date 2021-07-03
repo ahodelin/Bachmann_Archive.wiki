@@ -1,6 +1,6 @@
 ## Synopsis
 
-The goal of this group was to provide a standardised graphical representation of the Bachmann model [[1](https://doi.org/10.1038/msb.2011.50)] based on the Systems Biology Graphical Notation (SBGN) ([2](https://doi.org/10.1038/nbt.1558)).
+The goal of this group was to provide a standardised graphical representation of the Bachmann model [[1](https://doi.org/10.1038/msb.2011.50)] based on the Systems Biology Graphical Notation (SBGN) [[2](https://doi.org/10.1038/nbt.1558)].
 
 Thus, we started by searched the web extensively. Since the search didn't yield the expected results, we tried to use the built-in conversion feature of some editors. Still, we couldn't produce a standardised graphical representation. Therefore, we decided to create our own SBGN map from scratch. 
 
