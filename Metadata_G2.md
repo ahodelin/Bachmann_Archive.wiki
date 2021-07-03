@@ -51,7 +51,7 @@ Some of the URLs were implemented as identifiers.org [[3]](https://doi.org/10.10
 
 ***
 
-If you now feel that this just blows your mind please note, that the MIRIAM-Annotation is just one of the [Minimum Information for Biological and Biomedical Investigation (MIBBI)](https://fairsharing.org/graph/#/collection/bsg-c000023)-frameworks. Before you click note the actual time and see how long it might take you to find MIRIAM-planet in the MIBBI-universe. Then 🥳 !
+If you now feel that this just blows your mind please note, that the MIRIAM-Annotation is just one of the [Minimum Information for Biological and Biomedical Investigation (MIBBI)](https://fairsharing.org/graph/#/collection/bsg-c000023)-frameworks. Before you click please note the actual time and see how long it might take you to find the MIRIAM-planet in the MIBBI-universe. Then 🥳!
 
 ***
 
