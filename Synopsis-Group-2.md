@@ -5,3 +5,7 @@ Following factors were comprised in the [comparison](https://github.com/ahodelin
 * Linked with SED-ML
 * capability to run the model in several tools
 Additionaly the available metadata(annotations) were described [here](https://github.com/ahodelin/Bachmann_Archive/wiki/Metadata_G2).
+
+***
+
+For more details let´s start having a loo at the [following article](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)
