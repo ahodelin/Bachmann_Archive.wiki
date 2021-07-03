@@ -8,14 +8,39 @@ Since the course was already set up in the Google environment, we used [Google C
 
 Guided by examples in the [tellurium documentation](https://tellurium.readthedocs.io/en/latest/index.html#), we built Colab notebooks to reproduce several experiments of the Bachmann _et al._ paper, described in more detail below.
 
-1. open Colab notebook ([example](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig5_v2.ipynb))
+1. open Colab notebook ([Example](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig5_v2.ipynb))
 2. install + import tellurium and further required packages (os, phrasedml)
+
+```
+# install Tellurium
+!pip3 install tellurium
+# import required packages
+import os
+import tellurium as te
+import phrasedml
+```
+
 3. mount Google Drive and set working directory (corresponding to folder structure of COMBINE archive)
-4. load SBML model from ../models and convert to string ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml))
 
-_-> note: models can also be loaded via URLs; however, for the purpose of the COMBINE archive we decided to load it from the SBML file stored locally_
+```
+# mount Google Drive if necessary
+from google.colab import drive
+drive.mount('/content/drive')
+workingDir = _directory where to store the SED-ML file_
+os.chdir(workingDir)
+```
 
-5. create phraSEDML [[2]](https://doi.org/10.1142/S0219720016500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) need to be specified
+4. load SBML model from ../models ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)) and convert to string _(note: models can also be loaded via URLs; however, for the purpose of the COMBINE archive we decided to load it from the SBML file stored locally)_
+
+```
+# retrieve SBML model from model folder and set as reference for phraSEDML
+sbml = "../model/Bachmann2011.xml"
+ant_str = te.sbmlToAntimony(sbml)
+sbml_str = te.antimonyToSBML(ant_str)
+phrasedml.setReferencedSBML('../model/Bachmann2011.xml', sbml_str)
+```
+
+5. create phraSEDML [[2]](https://doi.org/10.1142/S0219720016500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) are specified
   * model: specify model and any modifications (e.g. changes to parameters)
   * simulation: specify time course simulation (start time, end time, intervals)
   * task: specify tasks, i.e. running a simulation on a model
@@ -42,7 +67,27 @@ phrasedml_str = """
 ```
 
 6. convert phraSEDML to SED-ML and write to indicated file in ../experiment
+
+```
+# convert to SED-ML and create SED-ML file in working directory
+sedml_str = phrasedml.convertString(phrasedml_str)
+if sedml_str == None:
+    raise RuntimeError(phrasedml.getLastError())
+print(sedml_str)
+
+with open(os.path.join(workingDir, 'Fig5.sedml'), 'wb') as f:
+    f.write(sedml_str.encode('utf-8'))
+```
+
 7. run the SED-ML file using the referenced model file to check simulation
+
+```
+# run the SED-ML file based on the referenced SBML file in ../models/
+workingDir = _directory where to store the SED-ML file_
+os.chdir(workingDir)
+te.executeSEDML(sedml_str, workingDir)
+```
+
 8. validate SED-ML file in SED-ML WebTools (described [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation)) and download amended SED-ML file from SED-ML WebTools
 9. manually change IDs of plots and reports to include a reference to the figure (e.g. Fig5_npSTAT5, Fig5_Report) - otherwise, when simulating the whole COMBINE archive in Tellurium, the outputs are overwritten by the next figure
 
