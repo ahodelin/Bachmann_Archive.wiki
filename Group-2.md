@@ -1,4 +1,3 @@
-**[Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Gruppe_2)**
 
 The Main task of group2 was to define the SBML-file, that should be used to build the archive.
 Therefore existing files were searched and evaluated. Additional information about the SBML-file, contained data and metadata was provided in this wiki.
