@@ -58,7 +58,7 @@ Next, the modified SBGN-ML was re-imported into Newt and the map was visually ch
 
 We recognized differences in the SBGN-ML code depending on the tool from which the SBGN-ML file exported. Especially, Krayon uses a specific notation with format extensions. A more precise comparison of tool specific characteristics of SBGN-ML would be of worth for the community, but was clearly above the scope of this work.     
 
-## Beautify
+## Beautification of SBGN map
 After the created SBGN network successfully passed validation with various tools (cf. above) visual attractiveness was still limited.
 
 ![BachmannPD_newt](https://user-images.githubusercontent.com/86065680/124180198-2b476600-dab4-11eb-85a0-7ba5748e92ef.png)
