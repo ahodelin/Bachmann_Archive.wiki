@@ -1,5 +1,5 @@
 # Creation of an interoperable SBGN map
-The scope of group 3 was to create a SBGN map of the Bachmann model with to goal to give a structured and quick overview on the biological properties of the model and the main message in a standardized way, which is as platform-idependet as possible and which can be used or further improved by the community.
+The scope of group 3 was to create a Systems Biology Graphical Notation (SBGN) map of the Bachmann model with to goal to give a structured and quick overview on the biological properties of the model and the main message in a standardized way, which is as platform-independent as possible and which can be used or further improved by the community.
 
 **[Synopsis Group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-3)**
 
