@@ -3,16 +3,16 @@
 ## SED-ML WebTools
 In a first step, a default simulation with standard settings was created using SED-ML WebTools Version 2.4.
 
-1. http://sysbioapps.spdns.org/SED-ML_Web_Tools/Home/Create
+1. open SED-ML WebTools http://sysbioapps.spdns.org/SED-ML_Web_Tools/Home/Create
 2. upload SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml))
 3. set Start Time 0, End Time 250 -> Simulate
 ![DefaultSimulation_SWR](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/DefaultSimulation/DefaultSimulation.png)
 
 4. download SED-ML file (DefaultSimulation.xml)
-5. minor manual modifications (added label for all species, changed id for plot & report, changed file extension xml -> sedml) -> [DefaultSimulation.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/DefaultSimulation.sedml))
+5. minor manual modifications (added label for all species, changed id for plot & report, changed file extension .xml -> .sedml) -> [DefaultSimulation.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/DefaultSimulation.sedml))
 
 ## COPASI
-The generated default simulation was then used to build a SED-ML file to reproduce Supplementary Figure 9.
+The generated default simulation was then used to build a SED-ML file in COPASI v4.33 to reproduce Supplementary Figure 9.
 
 1. open COPASI (COPASI 4.33 (Build 246))
 2. import SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)
@@ -25,4 +25,4 @@ The generated default simulation was then used to build a SED-ML file to reprodu
 6. export SED-ML file (SuppFig9_COPASI.sedml)
 7. validate SED-ML file in SED-ML WebTools as described [here](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation))
 8. download amended SED-ML file from SED-ML WebTools (SuppFig9_COPASI.xml)
-9. minor manual modifications (corrected model source, changed file extension xml -> sedml) -> [SuppFig9_COPASI.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SuppFig9_COPASI.sedml)
+9. minor manual modifications (corrected model source, changed file extension .xml -> .sedml) -> [SuppFig9_COPASI.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SuppFig9_COPASI.sedml)
