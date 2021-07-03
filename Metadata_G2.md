@@ -58,5 +58,4 @@ If you now feel that this just blows your mind please note, that the MIRIAM-Anno
 ## References:
 [**[1]**](https://pubmed.ncbi.nlm.nih.gov/16333295/) Le Novère, Nicolas; Finney, Andrew; Hucka, Michael; Bhalla, Upinder S.; Campagne, Fabien; Collado-Vides, Julio et al. (2005): Minimum information requested in the annotation of biochemical models (MIRIAM). In: Nat Biotechnol 23 (12), S. 1509–1515. DOI: 10.1038/nbt1156.  
 [**[2]**](https://fairsharing.org/bsg-s000178/) FAIRsharing Team (2015): FAIRsharing record for: Minimal Information Required In the Annotation of Models. DOI: 10.25504/FAIRsharing.ap169a
-
 [**[3]**](https://doi.org/10.1038/sdata.2018.29) Wimalaratne, Sarala M., et al. "Uniform resolution of compact identifiers for biomedical data." Scientific data 5.1 (2018): 1-8. DOI:https://doi.org/10.1038/sdata.2018.29
