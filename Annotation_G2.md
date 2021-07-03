@@ -23,3 +23,7 @@ There are different ways of accessing the metadata knitted in the `*.sbml`-files
 
 [**[1]**](https://co.mbine.org/standards/miriam) Combine.org  
 [**[2]**](https://www.nature.com/articles/npre.2009.3093.1) Liebermeister, Wolfram; Krause, Falko; Uhlendorf, Jannis; Lubitz, Timo; Klipp, Edda (2009): SemanticSBML: a tool for annotating, checking, and merging of biochemical models in SBML format. In: Nat Prec. DOI: 10.1038/npre.2009.3093.1.
+
+
+***
+You made it through the wiki paragraphs of the high flyer group 2. Follow along the further creation of the COMBINE archive on the pages of [group 3](https://github.com/ahodelin/Bachmann_Archive/wiki/Group-3).
