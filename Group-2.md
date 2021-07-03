@@ -1,6 +1,6 @@
 
-The Main task of group2 was to define the SBML-file, that should be used to build the archive.
-Therefore existing files were searched and evaluated. Additional information about the SBML-file, contained data and metadata was provided in this wiki.
+The task of group 2 was to define the SBML-file, that should be used to build the archive.
+Therefore we searched for existing files and evaluated its usability for the COMBINE archive. Additional information about the SBML-file, contained data and metadata is provided in this wiki.
 
 - **[Synopsis Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Synopsis-Group-2)**
 - **[Finding of SBML models](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)**
