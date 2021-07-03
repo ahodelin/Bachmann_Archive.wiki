@@ -8,4 +8,4 @@ Additionaly the available metadata(annotations) were described [here](https://gi
 
 ***
 
-For more details let´s start having a loo at the [following article](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)
+For more details let´s start having a look at the [following article](https://github.com/ahodelin/Bachmann_Archive/wiki/Finding-SBML-models)!
