@@ -10,9 +10,9 @@ Since we decided to work with the SBGN Process Description (PD) language, all ed
 
 
 ## Tools used
-Eventually, we used the web-based Newt Editor (v3.0.3) to create the SBGN network de novo [[1](https://doi.org/10.1093/bioinformatics/btaa850),[2](https://doi.org/10.1371/journal.pone.0128985)]. We chose this tool because of four reasons. First, multiple tutorial videos were online one YouTube making it easy to get a quick idea of how the tool works. Besides, there was a rich tutorial section on the webpage. Second, it is easily available on the web and does not require any installation. Third, it provides export of a variety of file formats, i.e. different SBGN-ML versions, different graphic formats, SBML, and formats to import into other tools. Fourth, it offers an integrated validation tool with suggestions for fixing. Fifth, it was maintained and updated at least until last year. 
+Eventually, we used the web-based Newt Editor (v3.0.3) to create the SBGN network de novo [[1](https://doi.org/10.1093/bioinformatics/btaa850), [2](https://doi.org/10.1371/journal.pone.0128985)]. We chose this tool because of five reasons. First, multiple tutorial videos are online on YouTube making it easy to get a quick idea of how the tool works. Besides, there is a rich tutorial section on the webpage. Second, it is easily available on the web and does not require any installation. Third, it provides export of a variety of file formats, i.e. different SBGN-ML versions, different graphic formats, SBML, and formats to import into other tools. Fourth, it offers an integrated validation tool with suggestions for fixing. Fifth, it was maintained and updated at least until last year. 
 
-To validate the generated map, we used the Newt Editor itself, as well as VANTED (v2.8) with the corresponding SGBN-ED plugin (v1.6) [[3](https://doi.org/10.1186/1752-0509-6-139), [4](https://doi.org/10.1186/1471-2105-7-109), [5](https://doi.org/10.1093/bioinformatics/btq407)], Krayon for SBGN (v1.0.1) and  SBGNViz (v2.0) [[2](https://doi.org/10.1371/journal.pone.0128985)].
+To validate the generated map, we used the Newt Editor itself, as well as VANTED (v2.8) with the corresponding SGBN-ED plugin (v1.6) [[3](https://doi.org/10.1186/1752-0509-6-139), [4](https://doi.org/10.1186/1471-2105-7-109), [5](https://doi.org/10.1093/bioinformatics/btq407)], Krayon for SBGN (v1.0.1) [[6](https://github.com/wiese42/krayon4sbgn)] and  SBGNViz (v2.0) [[2](https://doi.org/10.1371/journal.pone.0128985)].
 
 
 ### [Newt Editor (v3.0.3)](http://newteditor.org)
@@ -42,7 +42,7 @@ To validate the generated map, we used the Newt Editor itself, as well as VANTED
 * latest release 08/04/2021
 
 
-All tools can be found in [tool box](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox).
+All tools can be found in the [tool box](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox).
 
 
 
@@ -57,3 +57,5 @@ All tools can be found in [tool box](https://github.com/ahodelin/Bachmann_Archiv
 **[4]** Junker, B.H., Klukas, C. & Schreiber, F. VANTED: A system for advanced data analysis and visualization in the context of biological networks. _BMC Bioinformatics **7**_, 109 (2006). https://doi.org/10.1186/1471-2105-7-109
 
 **[5]** Czauderna, T., Klukas, C. & Schreiber, F. Editing, validating and translating of SBGN maps. _Bioinformatics **26**_, 2340–2341 (2010). https://doi.org/10.1093/bioinformatics/btq407
+
+**[6]** Wiese, R. Krayon for SBGN. _[https://github.com/wiese42/krayon4sbgn](https://github.com/wiese42/krayon4sbgn)_
