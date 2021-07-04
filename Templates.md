@@ -41,7 +41,6 @@ This Wiki is our template for the documentation during the project. It organizes
   - **Choice of SBGN language**
   - **Tool to draw the SBGN Map**
   - **SBGN-Map Drawing & Orientation by the 10 simple Rules**
-- **Group 3 members**
 ***
 **Group 4**
 
