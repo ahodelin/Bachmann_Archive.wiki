@@ -8,7 +8,7 @@ _Screenshot [SED-ML Tools & Libraries](http://sed-ml.org/showcase.html) 2021-06-
 ## Review of SED-ML tools
 Based on this overview as well as previous experience, we decided to test several different tools in order to create, edit and export SED-ML files for specific experiments using the [selected SBML model](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version).
 
-### [JWS Online](https://jjj.bio.vu.nl/) [[2]](https://doi.org/10.1093/bioinformatics/bth200)
+### [JWS Online](https://jjj.bio.vu.nl/) [[2](https://doi.org/10.1093/bioinformatics/bth200)]
 * simulation of (curated) models from the JWS Online database
 * intuitive modification of parameters via the web interface for new, adjusted simulations
 * option to export or save new simulations or SED-ML files not available
@@ -24,7 +24,7 @@ Based on this overview as well as previous experience, we decided to test severa
 * option to export SED-ML files (however, not including adjustments made to the model; the adjusted model has to be exported and saved separately)
 * no support for simulations involving more than one model (e.g. for plots containing two different experimental conditions)
 
-### [tellurium](http://tellurium.analogmachine.org/) [[3]](https://doi.org/10.1101/054601)
+### [tellurium](http://tellurium.analogmachine.org/) [[3](https://doi.org/10.1101/054601)]
 * Python-based environment for biological modelling and simulation
 * generation and simulation of SED-ML files based on existing SBML models
 * possibility to combine several conditions in one plot (e.g. wildtype vs. overexpression)
