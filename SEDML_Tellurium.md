@@ -1,12 +1,12 @@
 # Tellurium
 
-Tellurium is a Python platform to model, simulate, and analyse biochemical systems ([[1]](https://doi.org/10.1101/054601)). It includes a number of pre-installed Python libraries, plugins and tools for biological modelling and can be used via any Python frontend.
+Tellurium is a Python platform to model, simulate, and analyse biochemical systems [[1](https://doi.org/10.1101/054601)]. It includes a number of pre-installed Python libraries, plugins and tools for biological modelling and can be used via any Python frontend.
 
 Since the course was already set up in the Google environment, we used [Google Colaboratory](https://colab.research.google.com/) (Colab), a cloud-based Jupyter notebook service for collaborative Python programming.
 
 ## General procedure
 
-Guided by examples in the [Tellurium documentation](https://tellurium.readthedocs.io/en/latest/index.html#), we built Colab notebooks to reproduce several experiments by Bachmann _et al._ [[2]](https://doi.org/10.1038/msb.2011.50), described in more detail below.
+Guided by examples in the [Tellurium documentation](https://tellurium.readthedocs.io/en/latest/index.html#), we built Colab notebooks to reproduce several experiments by Bachmann _et al._ [[2](https://doi.org/10.1038/msb.2011.50)], described in more detail below.
 
 1. open Colab notebook ([Example](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig5_v2.ipynb))
 2. install + import tellurium and further required packages (os, phrasedml)
@@ -40,7 +40,7 @@ sbml_str = te.antimonyToSBML(ant_str)
 phrasedml.setReferencedSBML('../model/Bachmann2011.xml', sbml_str)
 ```
 
-5. create phraSEDML [[3]](https://doi.org/10.1142/S0219720016500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) are specified:
+5. create phraSEDML [[3](https://doi.org/10.1142/S0219720016500359)] string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) are specified:
   * model: specify model and any modifications (e.g. changes to parameters)
   * simulation: specify time course simulation (start time, end time, intervals)
   * task: specify tasks, i.e. running a simulation on a model
