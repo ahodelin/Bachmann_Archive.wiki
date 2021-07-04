@@ -1,11 +1,11 @@
 ## Synopsis
 
-Our goal was to create SED-ML files that would reproduce [selected experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente) from Bachmann _et al._ [[1]](https://doi.org/10.1038/msb.2011.50) in combination with the [model selected by Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version). 
+Our goal was to create SED-ML files that would reproduce [selected experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente) from Bachmann _et al._ [[1](https://doi.org/10.1038/msb.2011.50)] in combination with the [model selected by Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version). 
 
 Following an initial review of available [tools for creating SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools) we decided on [two separate approaches](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML):
 
-* default simulation in [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) as a basis for experiment-specific simulations in [COPASI](http://copasi.org/) (as described by Scharm & Waltemath [[2]](https://doi.org/10.12688/f1000research.9379.1))
-* experiment-specific simulations in Tellurium, a Python platform for systems biology [[3]](https://doi.org/10.1101/054601)
+* default simulation in [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) as a basis for experiment-specific simulations in [COPASI](http://copasi.org/) (as described by Scharm & Waltemath [[2](https://doi.org/10.12688/f1000research.9379.1))]
+* experiment-specific simulations in Tellurium, a Python platform for systems biology [[3](https://doi.org/10.1101/054601)]
 
 The created SED-ML files were [validated](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation) in [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) and [integrated](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE) into the COMBINE archive. 
 
