@@ -31,32 +31,28 @@
 |Likelihood Profil|Profile Likelihood|One-dimensional representation of the likelihood indicating which values of a single parameter component are in statistical agreement with the available measurements|http://jeti.uni-freiburg.de/papers/febs12276.pdf|
 |M||||
 |MIBBI|Minimum Information for Biological and Biomedical Investigation|The minimum information standard is a set of guidelines for reporting data derived by relevant methods in biosciences. If followed, it ensures that the data can be easily verified, analysed and clearly interpreted by the wider scientific community. Keeping with these recommendations also facilitates the foundation of structuralized databases, public repositories and development of data analysis tools. The individual minimum information standards are brought by the communities of cross-disciplinary specialists focused on the problematic of the specific method used in experimental biology. The initial set of guidelines collected by the MIBBI portal are listed within this collection. However, since that time, the portal has evolved into the FAIRsharing Information Resource.|https://fairsharing.org/collection/MIBBI|
-|MIRIAM|Minimum information requested in the annotation of biochemical models||https://co.mbine.org/standards/miriam|
+|MIRIAM||Minimum information requested in the annotation of biochemical models|https://co.mbine.org/standards/miriam|
 |Motiv||||
 |Multistart Optimierung||Test Performance der iterativen Optimierung (Abschätzung ob Parameterschätzung funktioniert), viele Fits mit zufälligen Startwerten, Darstellung als Waterfall Plot chi2 mit (idealerweise) Stufenform - globales Optimum + lokale Optima ||
 |MWG|Massenwirkungsgesetz|Rate einer Reaktion ist proportional zur “aktiven Masse” der Reaktanden (Masse pro Volumen = Konzentration)|https://www.chemie.de/lexikon/Massenwirkungsgesetz.html|
 |N||||
-|NeuroML||Modellbeschreibungssprache für Computational Neuroscience|http://www.neuroml.org/|
+|NeuroML||Project focuses on the development of an XML (eXtensible Markup Language) based description language that provides a common data format for defining and exchanging descriptions of neuronal cell and network models. |http://www.neuroml.org/|
 |Newt|Newt Pathway Viewer & Editor|A web based, open source viewer and editor for pathways in Systems Biological Graphical Notation (SBGN) and Simple Interaction Format (SIF)|http://newteditor.org/|
 |Nicht-Identifizierbarkeit||keine Information zu Parameter in Daten, flache Linie in Likelihood Profil||
 |O||||
 |Observation function|Observation function / Observables|||
-|ODE|ordinary differential equation|gewöhnliche Differentialgleichung|https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Differentialgleichung|
+|ODE|ordinary differential equation|Differential equation containing one or more functions of one independent variable and the derivatives of those functions.|https://en.wikipedia.org/wiki/Ordinary_differential_equation|
 |OMEX|Open Modeling EXchange format|Open Modeling EXchange format (OMEX), together with the use of other standard formats from the Computational Modeling in Biology Network (COMBINE), is the basis of the COMBINE Archive, a single file that supports the exchange of all the information necessary for a modeling and simulation experiment in biology. An OMEX file is a ZIP container that includes a manifest file, listing the content of the archive, an optional metadata file adding information about the archive and its content, and the files describing the model.|http://co.mbine.org/specifications/omex.version-1|https://fairsharing.org/FAIRsharing.27tnee
 |OMICS||disciplines in biology whose names end in the suffix -omics, such as genomics, proteomics, metabolomics, metagenomics and transcriptomics.|https://en.wikipedia.org/wiki/Omics|
 |P||||
-|Parameter||||
-|Parameterschätzung / Fitting||||
-|Penalty||||
 |Q||||
 |R||||
 |Rauschen|Noise|Unsicherheit der Daten, Messfehler||
 |RDF|Resource Description Framework|MIRIAM Annotation in COPASI|http://copasi.org/Support/Technical_Documentation/MIRIAM_Annotation/|
-|Reaktionsgleichung|-|||
 |S||||
 |SBGN|Systems Biology Graphical Notation|Standardisierung der graphischen Notation für die Darstellung von biologischen Prozessen|https://sbgn.github.io/, https://www.nature.com/articles/nbt.1558|
 |SBML|Systems Biology Markup Language|maschinenlesbares (XML) Datenaustauschformat zur Repräsentation biochemischer Modelle, z.B. metabolischer Netzwerke, Signaltransduktion, Genregulation..|http://co.mbine.org/standards/sbml|
-|SBO|Systems Biology Ontology|kontrolliertes Vokabular von Begriffen, die in der Systembiologie und insbesondere bei der Modellierung häufig verwendet werden|http://www.ebi.ac.uk/sbo/main/|
+|SBO|Systems Biology Ontology|Set of controlled, relational vocabularies of terms commonly used in Systems Biology, and in particular in computational modelling.|http://www.ebi.ac.uk/sbo/main/|
 |SBOL|Synthetic Biology Open Language|Sprache für die Beschreibung und den Austausch von synthetischen biologischen Parts, Devices und Systemen|https://sbolstandard.org/|
 |SBRML|Systems Biology Results Markup Language|Verknüpfung von systembiologischen Daten mit Modellen|https://academic.oup.com/bioinformatics/article/26/7/932/213719|
 |SED-ML|Simulation Experiment Description Markup Language|XML-basiertes Format zur Codierung von Simulations-Setups; Austauschbarkeit und Reproduzierbarkeit von Simulationsexperimenten|http://sed-ml.org/, https://bmcsystbiol.biomedcentral.com/articles/10.1186/1752-0509-5-198|
