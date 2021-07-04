@@ -6,7 +6,7 @@ Since the course was already set up in the Google environment, we used [Google C
 
 ## General procedure
 
-Guided by examples in the [tellurium documentation](https://tellurium.readthedocs.io/en/latest/index.html#), we built Colab notebooks to reproduce several experiments by Bachmann _et al._ [[2]](https://doi.org/10.1038/msb.2011.50), described in more detail below.
+Guided by examples in the [Tellurium documentation](https://tellurium.readthedocs.io/en/latest/index.html#), we built Colab notebooks to reproduce several experiments by Bachmann _et al._ [[2]](https://doi.org/10.1038/msb.2011.50), described in more detail below.
 
 1. open Colab notebook ([Example](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/SEDML_Fig5_v2.ipynb))
 2. install + import tellurium and further required packages (os, phrasedml)
@@ -40,7 +40,7 @@ sbml_str = te.antimonyToSBML(ant_str)
 phrasedml.setReferencedSBML('../model/Bachmann2011.xml', sbml_str)
 ```
 
-5. create phraSEDML [[3]](https://doi.org/10.1142/S0219720016500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) are specified
+5. create phraSEDML [[3]](https://doi.org/10.1142/S0219720016500359) string as template for SED-ML file - this is where the contents of the SED-ML (model +/- modifications, simulations, tasks, plots, reports) are specified:
   * model: specify model and any modifications (e.g. changes to parameters)
   * simulation: specify time course simulation (start time, end time, intervals)
   * task: specify tasks, i.e. running a simulation on a model
@@ -114,7 +114,7 @@ _Example plot showing time course of pSTAT5_
 Figure 4 shows model simulations for various parameters (SOCS3, CIS, pJAK2, pEPOR, SHP1, pSTAT5) in different experimental conditions (wildtype, SOCS3 overexpression, CIS overexpression, SHP1 overexpression).
 * To simulate the wildtype condition, the [model](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml) could be used without any modifications (_model1_). 
 * To simulate the overexpression of SOCS3 and CIS, two new models were created based on _model1_, where the parameters SOCS3oe and CISoe were set to 1 to create _model2_ and _model3_, respectively. In addition, the initial concentrations for SOCS3 and CIS were roughly set to maximum values for each molecule based on the plots generated. 
-* The overexpression of SHP1 could not be reproduced since a corresponding parameter (SHP1oe) was not available in the model (nor in any other Bachmann model files). 
+* The overexpression of SHP1 could not be reproduced since the corresponding parameter (SHP1oe) was not available in the model (nor in any other Bachmann model files). 
 * A time course simulation from 0-120 min was defined _(sim1)_ and applied to each model, generating _task1-3_.
 * Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
 * The plots for pJAK2 and pEPOR could not be reproduced since these parameters are not included in the model.
@@ -171,9 +171,11 @@ _Example plot showing pSTAT5 dynamics_
 [SuppFig9: Results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/SuppFig9)
 
 ## Issues
-* The plots for pJAK2, pEPOR and tSTAT5 (e.g., Fig3, Fig4) could not be generated since the definition for these parameters is missing from the model itself. This is most likely due to the fact that, for instance, pEPOR is composed of several model parameters - p1EpoRpJAK2, p2EpoRpJAK2, p12EpoRpJAK2. Information on how to derive these from existing model parameters is included in the supplementary material ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)). However, given the time frame we did not attempt to include this in the simulation at this stage. As far as we could tell, this information was not included in the model itself.
+* The plots for pJAK2, pEPOR and tSTAT5 (e.g., Fig3, Fig4) could not be generated since these parameters are missing from the model itself. This is most likely due to the fact that, for instance, pEPOR is composed of several model parameters - p1EpoRpJAK2, p2EpoRpJAK2, p12EpoRpJAK2. Information on how to derive these observables from existing model parameters is included in the supplementary material (e.g., [Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)). However, given the time frame we did not attempt to include this in the simulation at this stage.
+* In contrast to CIS and SOCS3, the overexpression of SHP1 could not be reproduced since the corresponding parameter (SHP1oe) was not included in the model (nor in any other Bachmann model files available online).
+* We did not modify the model in order to simulate different level of Epo as described in the paper. While the corresponding figure legends and supplementary material contain some information on Epo concentrations used for these experiments, it was not clear ho to simulate this in the model. 
 * Many figures (e.g. Figure 4) contain experimental data in addition to model simulations. Although this data is referenced as supplementary material in the online version of the paper, we did not include this in our plots.
-* The ranges of the y axes do not correspond to the plots included in the paper. This may be due to the fact that the paper shows model outputs based on observation functions ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)), but this information is not included in the model itself. 
+* The ranges of the y axes do not correspond to the figures in the paper. This may be due to the fact that the paper shows model outputs based on observation functions ([Supplementary Information, page 21](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf)), but this information is not included in the model itself. 
 
 ## References
 
