@@ -4,12 +4,14 @@ The goal was to create SED-ML files that could be used to reproduce [selected ex
 
 Following an initial review of available [tools for creating SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools) we decided on [two separate approaches](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML):
 
-1. default simulation in [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) as a basis for experiment-specific simulations in [COPASI](http://copasi.org/) (as described by Scharm & Waltemath [[2]](https://doi.org/10.12688/f1000research.9379.1))
-2. experiment-specific simulations in Tellurium, a Python platform for systems biology [[3]](https://doi.org/10.1101/054601)
+* default simulation in [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) as a basis for experiment-specific simulations in [COPASI](http://copasi.org/) (as described by Scharm & Waltemath [[2]](https://doi.org/10.12688/f1000research.9379.1))
+* experiment-specific simulations in Tellurium, a Python platform for systems biology [[3]](https://doi.org/10.1101/054601)
 
 The created SED-ML files were [validated](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Validation) in [SED-ML WebTools](http://sysbioapps.spdns.org/SED-ML_Web_Tools) and [integrated](https://github.com/ahodelin/Bachmann_Archive/wiki/Integration_COMBINE) into the COMBINE archive. 
 
-Subsequently, [output files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test) were created by (A) simulating all SED-ML files within the COMBINE archive using Tellurium and (B) loading individual SED-ML files in COPASI or SED-ML WebTools, and included in the COMBINE archive.
+Subsequently, [output files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Test) were created by
+* (A) simulating all SED-ML files within the COMBINE archive using Tellurium and 
+* (B) loading individual SED-ML files in COPASI or SED-ML WebTools, and included in the COMBINE archive.
 
 In summary, we were able to reproduce many, but not all experiments. Several parameters required to reproduce individual plots were not included in the model itself and would have to be added manually based on details provided in the supplementary material. The specific problems encountered while attempting to reproduce the experiments will be addressed in separate github issues for future reference. 
 
