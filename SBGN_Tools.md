@@ -15,7 +15,7 @@ Eventually, we used the web-based Newt Editor (v3.0.3) to create the SBGN networ
 To validate the generated map, we used the Newt Editor itself, as well as VANTED (v2.8) with the corresponding SGBN-ED plugin (v1.6) [[3](https://doi.org/10.1186/1752-0509-6-139), [4](https://doi.org/10.1186/1471-2105-7-109), [5](https://doi.org/10.1093/bioinformatics/btq407)], Krayon for SBGN (v1.0.1) [[6](https://github.com/wiese42/krayon4sbgn)] and  SBGNViz (v2.0) [[2](https://doi.org/10.1371/journal.pone.0128985)].
 
 
-### [Newt Editor (v3.0.3)](http://newteditor.org)
+### [Newt Editor](http://newteditor.org)
 * recently released web-based editor
 * offers integrated validation tool including guided fixing for SBGN PDs
 * allows loading of SBML, Simple Interaction Format (SIF) & CellDesigner files
@@ -26,7 +26,7 @@ To validate the generated map, we used the Newt Editor itself, as well as VANTED
 * Java-based desktop application
 * add-on for [VANTED](https://www.cls.uni-konstanz.de/software/vanted/)
 * import of SBGN-ML 0.2, SBML and various other formats
-* export of 
+* export of SBGN-ML 0.2, SIF, various graphic file formats, and other different graph describing formats
 * latest release 15/09/2016
 
 ### [Krayon for SBGN](https://github.com/draeger-lab/krayon4sbgn)
