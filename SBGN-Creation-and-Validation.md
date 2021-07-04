@@ -37,19 +37,19 @@ Next we tried the import into VANTED using the SGBN-ED add-on producing an even 
 
 _**Figure 3:** Screenshot SBML Import in VANTED Editor using SBGN-ED add-on_ 
 
-Since this step did not yield any satisfying results, the SBGN network was developed from scratch. 
+Also, the import of a Biopax Level 3 model found in the Biomodels Database to different SBGN-compliant tools did not produce a comprehensive SBGN map (results not shown). Since this step did not yield any satisfying results, the SBGN network was developed from scratch. 
 
 
 ## Drafting the SBGN network
 The web tool Newt was used to develop the SBGN network representing the Bachmann model [[1](https://doi.org/10.1093/bioinformatics/btaa850), [2](https://doi.org/10.1371/journal.pone.0128985)]. To facilitate the process and to improve the readability and reusability the 10 tips published by Touré et al. were used as a guideline [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)]. 
 
-To create the first draft of the Bachmann model as an SBGN network, all necessary biological components where identified and added to the map. Then, all important reactions where represented by adding appropriate arcs. 
+To create the first draft of the Bachmann model as an SBGN map, all necessary biological components were identified from the differential equations provided in the supplement to the Bachmann model publication and subseqently, they were added to the map. Then, all important reactions where represented by adding appropriate arcs. 
 
-While creating the diagram we encountered the problem that membrane-spanning macromolecules can only be assigned to one cell compartment, whereas their parts are actually located in different compartments. The current level 1 specification for Process Description language does not provide a solution and postponed this issue to a future specification level. However, the level 1 specification states three workaround all coming with a trade-off [[4](https://dx.doi.org/10.1515/jib-2019-0022)]. We decided to assign the receptor complexes to the cytoplasma compartment. Unfortunately, Newt didn't allow to place it on the compartment boundary.
+While creating the diagram we encountered the problem that membrane-spanning macromolecules can only be assigned to one cell compartment, whereas their parts are actually located in different compartments. The current level 1 specification for Process Description language does not provide a solution and postponed this issue to a future specification level. However, the level 1 specification states three workarounds all coming with a trade-off [[4](https://dx.doi.org/10.1515/jib-2019-0022)]. We decided to assign the receptor complexes to the cytoplasma compartment. Unfortunately, Newt didn't allow to place it on the compartment boundary.
 
 
 ## Validation of SBGN and SBGN-ML
-To check the validity and integrity of the drafted SBGN map, we first used the semantic validation feature of Newt. The semantic validity feature in Newt is based on the LibSBGN javascript library [[1](https://doi.org/10.1093/bioinformatics/btaa850), [5](https://doi.org/10.1093/bioinformatics/bts270)]. The validation feature declared the draft map as valid. We exported the SBGN map in SBGN-ML 0.2 format. Remarkably, despite declaring the SBGN map as valid, Newt was not able to export the map in CellDesigner format, returning the exception that the conversion service was not available.
+To check the validity and integrity of the drafted SBGN map, we first used the semantic validation feature of Newt. This feature is based on the LibSBGN javascript library [[1](https://doi.org/10.1093/bioinformatics/btaa850), [5](https://doi.org/10.1093/bioinformatics/bts270)]. The validation feature declared the draft map as valid. We exported the SBGN map in SBGN-ML 0.2 format. Remarkably, despite declaring the SBGN map as valid, Newt was not able to export the map in CellDesigner format, returning the exception that the conversion service was not available.
 
 To ensure the interoperability of the exported SBGN-ML file, we aimed at importing the file into three different tools supporting SBGN-ML (compare section on tools).
 The import of the Newt-exported SBGN-ML into VANTED with SBGN-ED plugin failed on the first attempt, returning that the file was not a valid SBGN file. The exception (_cvc-datatype-valid.1.2.1_) claimed that an issued string was not a valid value for 'NCName'. We found, that the issued string was a glyph ID automatically assigned by Newt. Therefore, we hypothesized that there is an issue with XML standards between the two platforms. As workaround, we renamed the corresponding glyph ID in the SBGN-ML code with 'manualID1' using Notepad++ (compare [Toolbox](https://github.com/ahodelin/Bachmann_Archive/wiki/Toolbox)). Iteratively, we renamed 20 glyph IDs manually to 'manualIDn' which was thereafter allowing the import into VANTED. The 20 glyph IDs returning the exception had in common, that the first digit was a number. Apparently, our replacing IDs had a character as first digit.
@@ -59,7 +59,7 @@ Next, the modified SBGN-ML was re-imported into Newt and the map was visually ch
 We recognized differences in the SBGN-ML code depending on the tool from which the SBGN-ML file exported. Especially, Krayon uses a specific notation with format extensions. A more precise comparison of tool specific characteristics of SBGN-ML would be of worth for the community, but was clearly above the scope of this work.     
 
 ## Beautification of SBGN map
-After the created SBGN network successfully passed validation with various tools (cf. above) visual attractiveness was still limited.
+After the created SBGN PD map successfully passed validation with various tools (cf. above) visual attractiveness was still limited.
 
 ![BachmannPD_newt](https://user-images.githubusercontent.com/86065680/124180198-2b476600-dab4-11eb-85a0-7ba5748e92ef.png)
 _**Figure 4:** SGBN map in Newt Editor after validation_
@@ -72,7 +72,7 @@ We decided to keep the comprehensive structure of the SBGN map without further r
 4) Adaptation of label sizes
 5) Redirection of connecting arcs
 
-As pointed out by Touré et al. [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question it aims to communicate. After alignment with the full team we decided to highlight the roles of the two transcriptional negative feedback regulators of the suppressor of cytokine signaling (SOCS) family, CIS and SOCS3, with color.
+As pointed out by Touré _et al._ [[3](https://doi.org/10.1371/journal.pcbi.1005740.g001)] the network design should be in line with the message and the scientific question it aims to communicate. After alignment with the full team we decided to highlight the roles of the two transcriptional negative feedback regulators of the suppressor of cytokine signaling (SOCS) family, CIS and SOCS3, with color.
 
 ![BachmannPD_beautified](https://user-images.githubusercontent.com/86065680/124358861-85663980-dc22-11eb-8089-51e30263a813.png)
 _**Figure 5:** SGBN map beautified in Newt Editor_ 
