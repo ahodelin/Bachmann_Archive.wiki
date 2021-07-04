@@ -40,9 +40,9 @@ We need teamwork to build the Bachmann Model as a fully featured COMBINE archive
 
 ***
 ## References  
-[1] the COMBINE community (2017): COMBINE archive. Online verfügbar unter [https://combinearchive.org/index/](https://combinearchive.org/index/).
+**[1]** the COMBINE community (2017): COMBINE archive. Online verfügbar unter [https://combinearchive.org/index/](https://combinearchive.org/index/).
 
-[2] Scharm, M. and Waltemath, D. A fully featured COMBINE archive of a simulation study on syncytial mitotic cycles in Drosophila embryos. F1000Research **5**, 2421 (2016). [https://doi.org/10.12688/f1000research.9379.1](https://doi.org/10.12688/f1000research.9379.1)
+**[2]** Scharm, M. and Waltemath, D. A fully featured COMBINE archive of a simulation study on syncytial mitotic cycles in Drosophila embryos. F1000Research **5**, 2421 (2016). [https://doi.org/10.12688/f1000research.9379.1](https://doi.org/10.12688/f1000research.9379.1)
 
 ***
 This project was created under the guidance, monitoring and continuous review of [Prof. Dr. Dagmar Waltemath](https://orcid.org/0000-0002-5886-5563)![](https://ndownloader.figshare.com/files/8439032/preview/8439032/preview.jpg)
