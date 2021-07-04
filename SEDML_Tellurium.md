@@ -160,7 +160,7 @@ Figure 6A (bottom) shows model simulations for npSTAT5 for two exemplary Epo con
 * Plots and reports for each molecule of interest were defined based on the plots presented in the Bachmann paper. 
 * We did not attempt to simulate the "extrinsic noise" described in the [Supplementary Information, page 12](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf).
 
-![ExamplePlot5STAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/SuppFig9/SuppFig9_STAT5.png)
+![ExamplePlot5STAT5](https://github.com/ahodelin/Bachmann_Archive/blob/main/result/SuppFig9/png_files/SuppFig9_pSTAT5.png)
 
 _Example plot showing pSTAT5 dynamics_
 
