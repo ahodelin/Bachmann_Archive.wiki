@@ -1,6 +1,6 @@
 ## Synopsis
 
-Our goal was to create SED-ML files that could be used to reproduce [selected experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente) from Bachmann _et al._ [[1]](https://doi.org/10.1038/msb.2011.50) in combination with the [model selected by Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version). 
+Our goal was to create SED-ML files that would reproduce [selected experiments](https://github.com/ahodelin/Bachmann_Archive/wiki/Experimente) from Bachmann _et al._ [[1]](https://doi.org/10.1038/msb.2011.50) in combination with the [model selected by Group 2](https://github.com/ahodelin/Bachmann_Archive/wiki/Best_version). 
 
 Following an initial review of available [tools for creating SED-ML files](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_Tools) we decided on [two separate approaches](https://github.com/ahodelin/Bachmann_Archive/wiki/SEDML_SBML):
 
