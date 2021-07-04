@@ -5,7 +5,7 @@ This public repository is the collaborative work of the participants of the modu
 Divided into work packages this project was delivered within 3 weeks. A [git-repository](https://github.com/ahodelin/Bachmann_Archive) was installed as a central information and documentation hub (group 1). You will find the detailed work packages and the respective results in the wiki below.
 
 ## pick one
-As the modelling information usually is wrapped in the standardized 'SBML'-format we searched for all publicly available model files of the Bachmann model and picked the most soothing on for our archive. Also a deeper understanding of the included metadata and its heredity was developed and can be found in the documentation of group 2.
+As the modelling information usually is wrapped in the 'SBML'-format we searched for all publicly available model files of the Bachmann model and picked the most soothing one for our archive. Also a deeper understanding of the included metadata and its heredity was developed and can be found in the documentation of group 2.
 
 ## pimp one
 To provide a graphical representation of the Bachmann model [[1](https://doi.org/10.1038/msb.2011.50)] consistent with the COMBINE-standards, we chose the Systems Biology Graphical Notation (SBGN) and created a SBGN map from scratch. 
@@ -16,9 +16,9 @@ Finally, we visually improved the map by cleaning it up and colouring the most i
 In conclusion, we were able to develop a SBGN-conform process diagram for the model published in Bachmann et al. The process diagram was validated by the built-in validation tool of Newt Editor and by importing it into to three other tools. Our process diagram was mainly compatible with different tools, minor changes of the SBGN-ML code were necessary after exporting it from Newt. Finally, the diagram was beautified to provide a more readable graphical representation.
  
 ## pack one
-In order to reproduce the figures presented in the original paper, we created SED-ML files using various tools (SED-ML WebTools, COPASI, Tellurium), adjusting parameters of the model as required, e.g. to simulate an overexpression. These files were validated, added to the COMBINE archive and can be used, in combination with the SBML model, to simulate the model and generate outputs, including plots and data files.
+To reproduce the figures from the original paper, we created experiment-specific SED-ML files using various tools (SED-ML WebTools, COPASI, Tellurium), adjusting parameters of the model as required, e.g. to simulate an overexpression. These files were validated, added to the COMBINE archive together with the corresponding output files and successfully used to simulate the SBML model.
 
-In summary, we were able to simulate many, but not all experiments included in the paper. Several parameters required to reproduce parts of the figures were missing from the model and could therefore not be simulated. Details of these parameters are provided in the supplementary material, however not in an easily accessible format, and could be added to the SBML model in the future with the help of the authors.
+In summary, we were able to reproduce many, but not all experiments included in the paper. Several parameters required to generate parts of the figures were missing from the model and could therefore not be used for simulations. Details of these parameters are provided in the supplementary material of the paper, however not in an easily accessible format. These could be added to the SBML model directly or via modified SED-ML files in the future with the help of the authors.
 
 ## perfect one
 The final [Bachmann COMBINE archive](https://cat.bio.informatik.uni-rostock.de/#archive/a4e1b6fe-94d9-410c-af36-c7048d92859a) is available online as will be this documentation.
