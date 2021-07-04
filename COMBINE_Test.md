@@ -17,6 +17,6 @@ The results of the different simulations and validations are in the folder resul
 We could upload all files from our repository, but report XML files for validations.  On this step, the CobineArchiveWeb interface throws the following error: **"Unknown Error: Cannot upload file"**. We have made a new [issue](https://github.com/SemsProject/CombineArchiveWeb/issues/146) in the repository from the [WebCAT](https://github.com/SemsProject/CombineArchiveWeb).
 
 ## Information of our COMBINE archive 
-- **id**: a4e1b6fe-94d9-410c-af36-c7048d92859a
+- **id**: 4b5639bf-a49c-468a-be16-36944f5143cf
 - **name**: bachmann
 - **url**: https://cat.bio.informatik.uni-rostock.de/rest/share/6b507398-c103-4b92-9c90-d6b105ff1372
