@@ -1,5 +1,7 @@
 ## Synopsis
 
+Figurative representation of data is a key factor to the rapid perception of information from it. The provision of the graphical representation of a model in a standardized, unambiguous form fosters the reusability and exchangeability of the model. The publication of the Bachmann model contains a process diagram of the model, which not uses a standard graphical notation. 
+
 One goal of our work was to provide a standardised graphical representation of the Bachmann model [[1](https://doi.org/10.1038/msb.2011.50)] based on the Systems Biology Graphical Notation (SBGN) [[2](https://doi.org/10.1038/nbt.1558)].
 
 Thus, we started by searching the web extensively. Since the search didn't yield the expected results, we tried to use the built-in conversion feature of some editors. Still, we couldn't produce a standardised graphical representation. Therefore, we decided to create our own SBGN map from scratch. 
