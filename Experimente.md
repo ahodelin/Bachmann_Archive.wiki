@@ -2,7 +2,7 @@
 
 To select experiments to be reproduced in the COMBINE archive, we initially reviewed the paper by Bachmann _et al._ [[1]](https://doi.org/10.1038/msb.2011.50). It contains six main figures as well as >60 figures in the [supplementary information](https://github.com/ahodelin/Bachmann_Archive/blob/main/documentation/bachmann_et_al_supp.pdf). Any figures showing only experimental data such as immunoblotting (e.g., Figure 1) or model maps (e.g., Figure 2) were immediately excluded. From the remaining (sub-)figures we selected those containing model simulations (e.g., Figure 4). 
 
-The following table lists the figures with experimental data which were (partially) reproduced:
+The following table lists the figures which were (partially) reproduced:
 
 | Figure  |  | Status | Comment/Problems |
 | ------------- | ------------- |---|---|
