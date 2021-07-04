@@ -15,7 +15,7 @@ In a first step, a default simulation with standard settings was created using S
 The generated default simulation was then used to create a SED-ML file in COPASI v4.33 to reproduce Supplementary Figure 9.
 
 1. open COPASI (COPASI 4.33 (Build 246))
-2. import SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml)
+2. import SBML file ([Bachmann2011.xml](https://github.com/ahodelin/Bachmann_Archive/blob/main/model/Bachmann2011.xml))
 3. import SED-ML file generated in SED-ML WebTools as described above ([DefaultSimulation.sedml](https://github.com/ahodelin/Bachmann_Archive/blob/main/experiment/DefaultSimulation.sedml))
 4. Plots: deleted default plot, added plots for all parameters included in [Supplementary Figure 9](https://www.embopress.org/action/downloadSupplement?doi=10.1038%2Fmsb.2011.50&file=msb201150-sup-0001.pdf)
 5. Tasks -> Time Course -> Run ([results](https://github.com/ahodelin/Bachmann_Archive/tree/main/result/SuppFig9_COPASI))
