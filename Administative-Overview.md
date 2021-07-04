@@ -10,5 +10,6 @@
   - Group 4: Provision of at least one SED-ML script (if necessary several)
 - Duration (start/end): 15.06.2021 - 04.07.2021
 - Research sponsor and program or self-financing: BIDS Study
+- License:  CC0-1.0
 - Coordination: Abel Hodelin Hernandez
 - Supervisor:  Prof. Dr. Dagmar Waltemath
